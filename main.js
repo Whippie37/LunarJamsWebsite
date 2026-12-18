@@ -46,7 +46,7 @@ function setLang(langID) {
 }
 
 function init() {
-    let activeJam = false;
+    let activeJam = true;
     loadCookies();
     setBackground();
     let section = document.getElementById('homepage-section-left');
@@ -100,7 +100,7 @@ function init() {
     else {
         section.append(messageSection);
         messageSection.append(messageMain);
-        messageMain.innerHTML = "Lunar Jam #4<br> Active Now";
+        messageMain.innerHTML = "Lunar Jam #5<br> Active Now";
 
         messageSection.append(messageSub);
         messageSub.innerHTML = "Time Remaining";
@@ -129,7 +129,7 @@ function init() {
 
         let themesLabel = document.createElement('p');
         themesLabel.className = "themes-label";
-        themesLabel.innerHTML = "Main Theme";
+        themesLabel.innerHTML = "Theme";
         themesLabel.style.fontSize = "1.5rem";
         let themesLabel2 = document.createElement('p');
         themesLabel2.className = "themes-label";
@@ -138,7 +138,7 @@ function init() {
         let mainTheme = document.createElement('p');
         mainTheme.className = "main-theme";
         mainTheme.id = "main-theme";
-        mainTheme.innerHTML = "Switch"; // CHANGE THIS TO THE MAIN THEME
+        mainTheme.innerHTML = "Balance"; // CHANGE THIS TO THE MAIN THEME
 
         let subThemesWrapper = document.createElement('div');
         subThemesWrapper.className = "wrapper";
@@ -163,11 +163,11 @@ function init() {
         mainThemeWrapper.append(themesLabel);
         mainThemeWrapper.append(mainTheme);
 
-        themesWrapper.append(subThemesWrapper);
-        subThemesWrapper.append(themesLabel2);
-        subThemesWrapper.append(subThemesContainer);
-        subThemesContainer.append(subTheme1);
-        subThemesContainer.append(subTheme2);
+        // themesWrapper.append(subThemesWrapper);
+        // subThemesWrapper.append(themesLabel2);
+        // subThemesWrapper.append(subThemesContainer);
+        // subThemesContainer.append(subTheme1);
+        // subThemesContainer.append(subTheme2);
 
 
     }
@@ -336,8 +336,8 @@ function main() {
 
 function getClockTime() {
     let currentTime = Math.floor(Date.now() / 1000);
-    let startTime = Math.floor(new Date('2026-08-07T18:00:00-05:00').getTime() / 1000) - 3600;
-    let endTime = Math.floor(new Date('2026-08-10T18:00:00-05:00').getTime() / 1000) - 3600;
+    let startTime = Math.floor(new Date('2026-12-18T16:00:00-05:00').getTime() / 1000) - 3600;
+    let endTime = Math.floor(new Date('2026-12-21T16:00:00-05:00').getTime() / 1000) - 3600;
     startDifference = (currentTime - startTime);
     let seconds = 0;
 
