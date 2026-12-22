@@ -1,572 +1,5 @@
 db = [
   {
-    "_id": "69091d0b2cbd6642fddad810",
-    "levelID": 127729004,
-    "levelName": "Skycog Express",
-    "creators": [
-      "seannnn",
-      "",
-      ""
-    ],
-    "discordUsername": "seannnn1523",
-    "judgeScores": [
-      [
-        "3",
-        "1",
-        "3",
-        "3.5",
-        "4"
-      ],
-      [
-        "3.75",
-        "4",
-        "4",
-        "4",
-        "4"
-      ],
-      [
-        "3",
-        "2",
-        "2",
-        "3.5",
-        "1.5"
-      ],
-      [
-        "4.5",
-        "3",
-        "4",
-        "4",
-        "4.5"
-      ],
-      [
-        "3",
-        "1",
-        "3",
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Really fun, I like this a lot. Just wish it was a bit more original.",
-      "awesome level. I CANT ESCAPE 67 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
-      "Visually appealing, but doesn't lean too hard into the theme and the gameplay is mostly just regular platforming.",
-      "Wonderful theming and gameplay, big fan of this one",
-      "Loco Motive vibes, but I liked how was executed at this level"
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 23948,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 62.5,
-    "placement": 7,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cea2cbd6642fddad7cb",
-    "levelID": 127696298,
-    "levelName": "Ball Transportation",
-    "creators": [
-      "Miel425",
-      "",
-      ""
-    ],
-    "discordUsername": "miel425",
-    "judgeScores": [
-      [
-        "3.5",
-        "1.5",
-        "5",
-        "1",
-        "3"
-      ],
-      [
-        "2.5",
-        "3",
-        "4",
-        "1",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1.5",
-        "1.5",
-        "1",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "1",
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Good theme execution, unfortunately the deco is a bit lackluster and the gimmick isn't the most original",
-      "Ballue. Wind section was hard to navigate. had some gameplay issues but overall very cool concept.",
-      "Cool concept, I have seen similar ideas but it's a neat level.",
-      "Neat idea, course could have been made more intuitive and fun",
-      ""
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 day",
-    "objectCount": 7255,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 42.4,
-    "placement": 22,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cf62cbd6642fddad7e6",
-    "levelID": 127717357,
-    "levelName": "Stuck in Cave HELP",
-    "creators": [
-      "robotnipper",
-      "",
-      ""
-    ],
-    "discordUsername": "robotnipper",
-    "judgeScores": [
-      [
-        "3.75",
-        "4",
-        "4",
-        "3.5",
-        "4"
-      ],
-      [
-        "3.99",
-        "4",
-        "4",
-        "2.75",
-        "2"
-      ],
-      [
-        "4",
-        "2",
-        "3",
-        "3",
-        "2"
-      ],
-      [
-        "4",
-        "2",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "3",
-        "1",
-        "2",
-        "3",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Really good game design, just wish I was told I had a double jump. Also should use points leaderboard.",
-      "use the points leaderboard. the multipliers and random gameplay made this enjoyable. very swag.",
-      "Neat clicker/tycoon game, would be nice to see even more theme representation here but it's cool still :)",
-      "Very fun tycoon level! The moving platforms add nice variety",
-      "I learned how to mine with this level... fun to play, tbh"
-    ],
-    "levelVersion": 3,
-    "updateDate": "5 hours",
-    "objectCount": 4536,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 65.78,
-    "placement": 4,
-    "showcase": ""
-  },
-  {
-    "_id": "695bddc9a6a746a9b2e71849",
-    "levelID": 130851301,
-    "levelName": "Static Energy",
-    "creators": [
-      "TheED706",
-      "",
-      ""
-    ],
-    "discordUsername": "theed706",
-    "finalScore": 61.5,
-    "placement": 19,
-    "judgeScores": [
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "2.5",
-        "3"
-      ],
-      [
-        "4",
-        "3",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "2.5",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "2.5",
-        "2",
-        "2",
-        "3",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "neat but some rooms feel much harder than others.",
-      "Very fun level. Cool puzzles and rooms.",
-      "Enjoyable and well thought out",
-      "Nice level, the gimmick works well and it was fun to play.",
-      "Good implementation of the theme, but I see things that could be polished further, such as level balancing and camera borders."
-    ],
-    "levelVersion": 1,
-    "updateDate": "6 hours",
-    "objectCount": 7170,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b162c04f0cfa21974f05f",
-    "levelID": 130807511,
-    "levelName": "battery charge sim",
-    "creators": [
-      "Iel3",
-      "",
-      ""
-    ],
-    "discordUsername": "iel3_3500000",
-    "finalScore": 32.8,
-    "placement": 43,
-    "judgeScores": [
-      [
-        "2.5",
-        "2",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "1",
-        "2",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "1.5",
-        "2",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "1.5",
-        "1.5",
-        "2",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Cool idea, wish it changed it up a little bit as it gets kinda repetitive after the first ~300 power",
-      "It would have been cool to have differetn ways to get more power instead of the same jump over and over. I wish there was more expanded onto it as well.",
-      "An interesting approach to the tycoon genre. just lacks effects or tactile feedback.",
-      "Fairly standard tycoon level, wish the theme was expanded on more.",
-      "Fun to play, but not my type of levels."
-    ],
-    "levelVersion": 1,
-    "updateDate": "7 hours",
-    "objectCount": 348,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cef2cbd6642fddad7d7",
-    "levelID": 127703627,
-    "levelName": "CAR FILLED JANK",
-    "creators": [
-      "fortayy",
-      "",
-      ""
-    ],
-    "discordUsername": "fortayy",
-    "judgeScores": [
-      [
-        "2",
-        "3",
-        "3",
-        "1",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        "3",
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "2.5",
-        "2.5",
-        "0"
-      ],
-      [
-        "1",
-        "2",
-        "2",
-        "1",
-        "1"
-      ],
-      [
-        "1.5",
-        "2",
-        "2",
-        "2",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Wish this was finished, has a really cool gimmick.",
-      "cool concept and unique style. seems unfinished but shows potential.",
-      "Pretty creative, and relatively neat, but the gameplay is a little bit 'jank', which may have been intentional given the name",
-      "Has unique ideas but doesn't execute them that well",
-      "Creative ideas, but I'd have liked to see more dynamism in the decoration"
-    ],
-    "levelVersion": 4,
-    "updateDate": "1 day",
-    "objectCount": 6496,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 40.4,
-    "placement": 23,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cf82cbd6642fddad7e9",
-    "levelID": 127717833,
-    "levelName": "astral Zone",
-    "creators": [
-      "DueConic",
-      "",
-      ""
-    ],
-    "discordUsername": "dueconic",
-    "judgeScores": [
-      [
-        "1",
-        "2",
-        "1",
-        "1",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "1",
-        "1.5",
-        "0"
-      ],
-      [
-        "2",
-        "0",
-        "1",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "1",
-        "1",
-        "0",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        "1",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Too short. Also offscreen gameplay.",
-      "short level, I wish it had a bit more. Also a bit unclear as to how the theme ties in.",
-      "Feels a bit too rushed, but I can appreciate the effort.",
-      "A little short and the decoration could use some work",
-      "Not a big fan because the final result could have been polished better, but it's improvable"
-    ],
-    "levelVersion": 1,
-    "updateDate": "15 hours",
-    "objectCount": 1307,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 23.2,
-    "placement": -2,
-    "showcase": ""
-  },
-  {
-    "_id": "695bddc6a6a746a9b2e71843",
-    "levelID": 130844801,
-    "levelName": "Closed Circuit",
-    "creators": [
-      "ratliffigd",
-      "",
-      ""
-    ],
-    "discordUsername": "ratliffi",
-    "finalScore": 61.7,
-    "placement": 18,
-    "judgeScores": [
-      [
-        "3.5",
-        "4",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "4",
-        "3.5",
-        0,
-        "3",
-        "2.5"
-      ],
-      [
-        "3.5",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "3.5",
-        "3",
-        0,
-        "3",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Very fun idea, wish it was longer.",
-      "Fun level. I wish it was a little longer. Very good tradeoff of opening doors vs having to return to power up.",
-      "Really fun and simple but effective gimmick, would love to see an expansion on it.",
-      "Nice level, It's a bit short but I like the gimmick, opening doors with power is a nice idea to make it a bit more challenging.",
-      "One of the most comfortable levels I've played in a long time, quite intuitive and easy to read."
-    ],
-    "levelVersion": 4,
-    "updateDate": "10 hours",
-    "objectCount": 12074,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b35011f1ba337416957c5",
-    "levelID": 130842957,
-    "levelName": "P W R",
-    "creators": [
-      "Hacepin",
-      "",
-      ""
-    ],
-    "discordUsername": "hacepin",
-    "finalScore": 20.6,
-    "placement": 49,
-    "judgeScores": [
-      [
-        "1.5",
-        "1",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1.5",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "0",
-        "0"
-      ],
-      [
-        "1.5",
-        "1",
-        0,
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Probably very fun but unfortuantely most of the level is offscreen making it REALLY frustrating to play.",
-      "Please fix the camera zoom. Many parts of the level are off screen. There is some cool movement with the orbs.",
-      "Solid gameplay but has camera faults and feels a little uncomfortable to play at times.",
-      "The level could use a lot of work, many unclear paths and confusing level design. Decoration could also be improved.",
-      "Quite improvable overall, although I would have taken camera borders into consideration."
-    ],
-    "levelVersion": 1,
-    "updateDate": "3 minutes",
-    "objectCount": 5186,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "695c4361eab25d62f8fc9a4f",
     "levelID": 130890742,
     "levelName": "Coral Caverns",
@@ -630,69 +63,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "69091d152cbd6642fddad825",
-    "levelID": 127729428,
-    "levelName": "Cave transport demo",
-    "creators": [
-      "NoLifeSadly2",
-      "",
-      ""
-    ],
-    "discordUsername": "NoLifeSadly",
-    "judgeScores": [
-      [
-        "4",
-        "4.5",
-        "3",
-        "3",
-        "5"
-      ],
-      [
-        "3.5",
-        "2.75",
-        "3",
-        "2.25",
-        "2"
-      ],
-      [
-        "4",
-        "3",
-        "3.5",
-        "3",
-        "2"
-      ],
-      [
-        "1",
-        "3",
-        "3",
-        "2",
-        "2"
-      ],
-      [
-        "2.5",
-        "1",
-        "2.5",
-        "2",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Really good ideas and game design, PLEASE expand this into a full level it has so much potential.",
-      "awesome demo. please finish and expand this into a full level. excellent celeste ch5 type gameplay.",
-      "Awesome stuff, wish it were longer.",
-      "Really nide idea, only flaw is the length, wish it was a bit longer",
-      "Good concept, if the level were longer would be great"
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 0,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 61.6,
-    "placement": 8,
-    "showcase": ""
-  },
-  {
     "_id": "69091d0d2cbd6642fddad813",
     "levelID": 127729166,
     "levelName": "Arachnophobia",
@@ -753,321 +123,6 @@ db = [
     "updateRestricted": 1,
     "finalScore": 62.7,
     "placement": 6,
-    "showcase": ""
-  },
-  {
-    "_id": "695bddc8a6a746a9b2e71846",
-    "levelID": 130846789,
-    "levelName": "Staff Training Cours",
-    "creators": [
-      "MiceEatCheese",
-      "",
-      ""
-    ],
-    "discordUsername": "ditchedmachine",
-    "finalScore": 59.6,
-    "placement": 21,
-    "judgeScores": [
-      [
-        "4",
-        "5",
-        "2",
-        "3.5",
-        "3"
-      ],
-      [
-        "2.25",
-        "3",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "2",
-        "4",
-        "2",
-        "3",
-        "0"
-      ],
-      [
-        "2.5",
-        "2.5",
-        "2",
-        "2.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "very funny, could use some balancing though.",
-      "It can be hard to line up dashes and also land on the guys but overall a cool idea executed well. Excellent metaphors.",
-      "Creative concept.",
-      "I love the aesthetic and the idea of this level but the gamplay is holding it back for me, it can be very confusing and inconsistent at times",
-      "A bit difficult to understand at first time, but once you get the hang of it, becomes very easy to understand."
-    ],
-    "levelVersion": 3,
-    "updateDate": "5 minutes",
-    "objectCount": 14057,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cfd2cbd6642fddad7f5",
-    "levelID": 127725271,
-    "levelName": "Last Ending",
-    "creators": [
-      "Zacbanette",
-      "playactionn",
-      ""
-    ],
-    "discordUsername": "\"zacban.\" or \"play.action\"",
-    "judgeScores": [
-      [
-        "3.6",
-        "4",
-        "3",
-        "4",
-        "3"
-      ],
-      [
-        "3.5",
-        "3.25",
-        "3",
-        "3",
-        "0"
-      ],
-      [
-        "3",
-        "2",
-        "3",
-        "3",
-        "2"
-      ],
-      [
-        "4",
-        "3",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "2",
-        "2",
-        "3",
-        "3",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Really good gimmick and gameplay, unfortunately held back by the main gimmick being a bit finnicky.",
-      "the grabbing mechanic is cool but is quite difficult to use.",
-      "Neat foddian with a solid gimmick- though not the most original idea, I do like the rope pulling mechanic. ",
-      "Good stuff, very nice take on a foddian style level, only complain is that its pretty easy to miss that you need to power the elevator",
-      "Despite being very difficult to play, I liked the final result"
-    ],
-    "levelVersion": 4,
-    "updateDate": "5 hours",
-    "objectCount": 8674,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 61.05,
-    "placement": 10,
-    "showcase": ""
-  },
-  {
-    "_id": "695c3b387f325ecd7ad09411",
-    "levelID": 130885937,
-    "levelName": "Mining Exchange ",
-    "creators": [
-      "GDcelta",
-      "",
-      ""
-    ],
-    "discordUsername": "Nuncacelta",
-    "finalScore": 28.8,
-    "placement": 44,
-    "judgeScores": [
-      [
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-      ],
-      [
-        "2.25",
-        "3",
-        "1",
-        "2",
-        "2"
-      ],
-      [
-        "0",
-        "0",
-        "1",
-        "0",
-        "0"
-      ],
-      [
-        "1",
-        "3",
-        "1",
-        "3",
-        "0"
-      ],
-      [
-        "2.5",
-        "2",
-        "1",
-        "2",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Level doesn't function",
-      "Fully broken on pc, but works on mobile. Cool concept. Please fix for pc.",
-      "Level is not on the servers",
-      "Really neat concept, unfortunately broken on PC",
-      "Not bad, but I would have liked the mechanic to be more dynamic or decisive in the level."
-    ],
-    "levelVersion": 1,
-    "updateDate": "56 minutes",
-    "objectCount": 0,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091d102cbd6642fddad819",
-    "levelID": 127729413,
-    "levelName": "Next Stop",
-    "creators": [
-      "RealStyx",
-      "ViperArctarus",
-      ""
-    ],
-    "discordUsername": "realstyx",
-    "judgeScores": [
-      [
-        "2",
-        "4",
-        "3",
-        "5",
-        "2"
-      ],
-      [
-        "3.5",
-        "3",
-        "3",
-        "4.1",
-        "2.5"
-      ],
-      [
-        "2.5",
-        "2",
-        "2",
-        "3.5",
-        "1"
-      ],
-      [
-        "1.5",
-        "3",
-        "3",
-        "5",
-        "2"
-      ],
-      [
-        "4",
-        "4",
-        "4",
-        "4",
-        "4.5"
-      ]
-    ],
-    "judgeComments": [
-      "Incredible deco, unfortunately feels like the gameplay was a bit of an afterthought.",
-      "outstanding visuals. level plays alright. I raged at the ball section.",
-      "Pretty good looking, but brief and a little bit awkward in some of the gameplay.",
-      "The decoration is fantastic but gameplay could really use some cleaning up, lots of confusing sections and hard to see obstacles, very nice looking level though!",
-      "Truly incredible, I really liked the final result."
-    ],
-    "levelVersion": 3,
-    "updateDate": "4 hours",
-    "objectCount": 27685,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 60.04,
-    "placement": 12,
-    "showcase": ""
-  },
-  {
-    "_id": "695c3b357f325ecd7ad0940b",
-    "levelID": 130825985,
-    "levelName": "POWER CONCEPT",
-    "creators": [
-      "greggoEgg0",
-      "",
-      ""
-    ],
-    "discordUsername": "greggo_eggo",
-    "finalScore": 12.75,
-    "placement": -2,
-    "judgeScores": [
-      [
-        "1",
-        "0",
-        0,
-        "3",
-        "0"
-      ],
-      [
-        "0.5",
-        "1",
-        0,
-        "1.25",
-        "0"
-      ],
-      [
-        "0.5",
-        "0",
-        0,
-        "0.5",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "1.5",
-        "0",
-        0,
-        "1.5",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Too short, disqualified.",
-      "Unfinished demo. Hitboxes do not align with obstacles.",
-      "Unfinished",
-      "Very short and unfinished",
-      "Too short to really have an experience at that level."
-    ],
-    "levelVersion": 3,
-    "updateDate": "1 day",
-    "objectCount": 413,
-    "jamNumber": 2,
-    "updateRestricted": 1,
     "showcase": ""
   },
   {
@@ -1386,447 +441,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "69091d122cbd6642fddad81f",
-    "levelID": 127729461,
-    "levelName": "Orb Deliverman",
-    "creators": [
-      "Tiga3000",
-      "",
-      ""
-    ],
-    "discordUsername": "Tiga_3000",
-    "judgeScores": [
-      [
-        "3",
-        "2",
-        "2",
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "2",
-        "3",
-        "1.5",
-        "1"
-      ],
-      [
-        "2",
-        "3",
-        "3",
-        "1",
-        "1.5"
-      ],
-      [
-        "1",
-        "2",
-        "2",
-        "1",
-        "1"
-      ],
-      [
-        "1.5",
-        "2",
-        "2.5",
-        "1",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Cool ideas, just wish that the level was a little longer and had some more unique uses for the orbs.",
-      "solid concept",
-      "Cool gimmick, just needs more expansion on the gameplay and more decoration.",
-      "Fun idea, I like the concept of delivering the different orbs, the player feels a bit too fast to control sometimes though. Gameplay and deco could also use some work",
-      "I liked the ideas"
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 3115,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 36.5,
-    "placement": 26,
-    "showcase": ""
-  },
-  {
-    "_id": "695c4363eab25d62f8fc9a52",
-    "levelID": 130890779,
-    "levelName": "Power Temple",
-    "creators": [
-      "MkoMegzz",
-      "",
-      ""
-    ],
-    "discordUsername": "mkomeg",
-    "finalScore": 62.8,
-    "placement": 17,
-    "judgeScores": [
-      [
-        "3",
-        "2.5",
-        "2",
-        "4",
-        "2"
-      ],
-      [
-        "4",
-        "3.5",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "3.5",
-        "4",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "3.5",
-        "3",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "2.5",
-        "2",
-        "2",
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool level, some of the orb/wall colors might be a bit too close together though.",
-      "Only issue is that the colors were similar for the orbs and that made it confusing. Cool rooms and autoscroller at the end. Enjoyed.",
-      "Fun mechanic with engaging gameplay",
-      "Enjoyable entry, it can be a bit confusing to tell which orb does what in the early sections when they share the same color, but still fun.",
-      "Good idea, but I didn't find it that comfortable to play in some sections."
-    ],
-    "levelVersion": 1,
-    "updateDate": "4 minutes",
-    "objectCount": 0,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c353f5e974b437653e2ce",
-    "levelID": 130883200,
-    "levelName": "Shiver King",
-    "creators": [
-      "carrotdrizzle",
-      "",
-      ""
-    ],
-    "discordUsername": "carrotdrizzle",
-    "finalScore": 39.3,
-    "placement": 41,
-    "judgeScores": [
-      [
-        "2.5",
-        "3",
-        0,
-        "1.5",
-        "2"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "1.5",
-        "1"
-      ],
-      [
-        "2.5",
-        "2.5",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "1.5",
-        0,
-        "1.5",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Neat gimmick, feels very unfinished unfortunately.",
-      "Has some cool ideas, but sadly is unfinished. Has potential to be finished.",
-      "",
-      "Feels a bit unfinished but ther are a lot of nice ideas here. Going into the background was pretty cool.",
-      "Not bad, although I would have liked more detail in the decoration and theme."
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 hour",
-    "objectCount": 11105,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c35475e974b437653e2d7",
-    "levelID": 130883830,
-    "levelName": "Night Shift",
-    "creators": [
-      "Xeronin",
-      "",
-      ""
-    ],
-    "discordUsername": "xeronit",
-    "finalScore": 48.25,
-    "placement": 36,
-    "judgeScores": [
-      [
-        "3",
-        "4",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2.5",
-        "4",
-        0,
-        "2.25",
-        "4"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "2.5",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "3",
-        "0"
-      ],
-      [
-        "3",
-        "2.5",
-        0,
-        "2",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Very fun idea but the power drains way too quickly.",
-      "I enjoyed this quite a bit. The level would be easier with a better power crank as well as maybe randomized tasks. Overall a solid level.",
-      "",
-      "The window to get all the tasks done is very tight and having to constantly return to the generator was not the most fun, needs some balancing.",
-      "Good ideas implemented, both in decoration and theme."
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 hour",
-    "objectCount": 3734,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091ce82cbd6642fddad7c8",
-    "levelID": 127645285,
-    "levelName": "Gravity Hammer",
-    "creators": [
-      "12345poop",
-      "",
-      ""
-    ],
-    "discordUsername": "12345poop",
-    "judgeScores": [
-      [
-        "1.5",
-        "3.5",
-        "1.5",
-        "1",
-        "4"
-      ],
-      [
-        "1",
-        "3",
-        "2",
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "0",
-        "0",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        "0",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "1",
-        "0",
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "I have no idea what I just played, but I think it's cinema?",
-      "I see the vision of this level. enjoyed. buggy at the end sadly.",
-      "Unfortunately doesn't really go by the theming of the contest, I commend the effort though.",
-      "Confusing but the robot was funny",
-      ""
-    ],
-    "levelVersion": 6,
-    "updateDate": "23 hours",
-    "objectCount": 5889,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 22.9,
-    "placement": 35,
-    "showcase": ""
-  },
-  {
-    "_id": "695c429f843828becdb9cd55",
-    "levelID": 130890669,
-    "levelName": "ROYAL FLUSH",
-    "creators": [
-      "niosy",
-      "xdjoa",
-      ""
-    ],
-    "discordUsername": "zjoa",
-    "finalScore": 58.2,
-    "placement": 25,
-    "judgeScores": [
-      [
-        "3",
-        "4",
-        "2",
-        "3",
-        "1"
-      ],
-      [
-        "2",
-        "3",
-        "2",
-        "2.5",
-        "3"
-      ],
-      [
-        "3",
-        "4",
-        "2",
-        "3.5",
-        "3.5"
-      ],
-      [
-        "2",
-        "4",
-        "2",
-        "3",
-        "1"
-      ],
-      [
-        "2.5",
-        "3.5",
-        "2",
-        "2.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Neat ideas but could use a bit more fleshing out",
-      "Very cool concept, but very confusing to understand and has some bugs. This concept has a lot of potential with stuff like picking which cards to keep, etc.",
-      "",
-      "Interesting idea for an entry, can be very confusing what to do and the gameplay is a bit stale with the same few enemies, but neat ideas.",
-      "Quite creative ideas, although it's a bit hard to read due to the small letters."
-    ],
-    "levelVersion": 2,
-    "updateDate": "57 seconds",
-    "objectCount": 9573,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091d112cbd6642fddad81c",
-    "levelID": 127729422,
-    "levelName": "lunarham COW",
-    "creators": [
-      "cutefemboyOWO",
-      "",
-      ""
-    ],
-    "discordUsername": "cockmaster4784",
-    "judgeScores": [
-      [
-        "1",
-        "3.5",
-        "2.5",
-        "2",
-        "1"
-      ],
-      [
-        "1",
-        "2",
-        "3",
-        "2",
-        "2"
-      ],
-      [
-        "2",
-        "2",
-        "1",
-        "1",
-        "0"
-      ],
-      [
-        "0",
-        "1",
-        "1",
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        "1",
-        "2",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Cutscenes take way too long to play out, and also softlock the player half the time.",
-      "cow",
-      "Unusual experience, but entertaining",
-      "Softlocked during two cutscenes, level could use some bugfixing, funny ideas though",
-      "Interesting to play def"
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 3156,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 28.9,
-    "placement": 31,
-    "showcase": ""
-  },
-  {
     "_id": "69091d032cbd6642fddad801",
     "levelID": 127728342,
     "levelName": "Star Chaser",
@@ -1953,132 +567,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "695c429c843828becdb9cd4f",
-    "levelID": 130890750,
-    "levelName": "chernobyl",
-    "creators": [
-      "ArrowSlashArrow",
-      "",
-      ""
-    ],
-    "discordUsername": "arrowslasharrow",
-    "finalScore": 46.2,
-    "placement": 39,
-    "judgeScores": [
-      [
-        "2.5",
-        "5",
-        "2",
-        "1.5",
-        "4"
-      ],
-      [
-        "1",
-        "4",
-        "2",
-        "0.5",
-        "2"
-      ],
-      [
-        "2",
-        "3",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "4",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "1.5",
-        "2",
-        "2",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Really really awesome idea, just needs more time and polish to be executed properly. Hope to see this turned into a fully fleshed out level sometime.",
-      "Very cool concept, but very buggy and unfinished. Has potential for sure.",
-      "",
-      "Creative idea but needs some more work.",
-      "Interesting idea, but I didn't really like the execution."
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 minute",
-    "objectCount": 3795,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c4360eab25d62f8fc9a4c",
-    "levelID": 130908297,
-    "levelName": "The Lightning Rods",
-    "creators": [
-      "TNTking531",
-      "",
-      ""
-    ],
-    "discordUsername": "tntking531",
-    "finalScore": 67.4,
-    "placement": 12,
-    "judgeScores": [
-      [
-        "3.5",
-        "3",
-        "1",
-        "4.5",
-        "2"
-      ],
-      [
-        "4.5",
-        "4",
-        "1",
-        "3.5",
-        "4"
-      ],
-      [
-        "4",
-        "3",
-        "1",
-        "3.5",
-        "3"
-      ],
-      [
-        "2",
-        "4",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "4",
-        "2.5",
-        "1",
-        "3.5",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Cool but unfortunately a bit unfinished.",
-      "rod hahahahahahahahahahahaha",
-      "",
-      "Very nice gimmick, but the level is held back by a few sections containing invisible platforms, which make the playing experience very confusing",
-      "Quite entertaining to play, and I really liked the deco. I hope to see the full level soon."
-    ],
-    "levelVersion": 2,
-    "updateDate": "10 seconds",
-    "objectCount": 7553,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "695c354b5e974b437653e2dd",
     "levelID": 130885592,
     "levelName": "wireframe",
@@ -2137,195 +625,6 @@ db = [
     "levelVersion": 2,
     "updateDate": "14 minutes",
     "objectCount": 10642,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c1500b3cf2e504b892ef6",
-    "levelID": 130879797,
-    "levelName": "VOLITION",
-    "creators": [
-      "mag",
-      "",
-      ""
-    ],
-    "discordUsername": "magboom.",
-    "finalScore": 73.9,
-    "placement": 8,
-    "judgeScores": [
-      [
-        "4",
-        "5",
-        "2",
-        "2.5",
-        "4"
-      ],
-      [
-        "4.75",
-        "4",
-        "2",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "4",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "5",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "3",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Very very cool and unique gimmick.",
-      "Very unique, and very replayable. Did not have any issues.",
-      "",
-      "I enjoyed this a lot but the gameplay can get a bit confusing sometimes, my first playthrough I found myself taking the wrong path and ending up softlocked but still a pretty enjoyable level, very nice concept as well.",
-      "Interesting mechanics and excellent ideas."
-    ],
-    "levelVersion": 1,
-    "updateDate": "3 minutes",
-    "objectCount": 15956,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c414e038bc2bf6ee0b451",
-    "levelID": 130890333,
-    "levelName": "Pawsome Recruitment",
-    "creators": [
-      "TeamPawsome",
-      "",
-      ""
-    ],
-    "discordUsername": "spycold",
-    "finalScore": 45.3,
-    "placement": 40,
-    "judgeScores": [
-      [
-        "3",
-        "2",
-        "2",
-        "2.5",
-        "1"
-      ],
-      [
-        "1.5",
-        "1.5",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "3",
-        "2",
-        "2",
-        "2.5",
-        "2"
-      ],
-      [
-        "3",
-        "2",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "2.5",
-        "1",
-        "2",
-        "2.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Nice well balanced clicker level.",
-      "YYYYAAAAAAAAAAAYYYY",
-      "Solid tycoon.",
-      "Funny entry but a bit tedious at times.",
-      "The way one of the themes is implemented here is interesting; it's entertaining."
-    ],
-    "levelVersion": 1,
-    "updateDate": "4 minutes",
-    "objectCount": 0,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c429b843828becdb9cd4c",
-    "levelID": 130890655,
-    "levelName": "electricity rooms",
-    "creators": [
-      "dumplyn",
-      "",
-      ""
-    ],
-    "discordUsername": "dumplyn7",
-    "finalScore": 21.7,
-    "placement": 47,
-    "judgeScores": [
-      [
-        "2",
-        "1",
-        0,
-        "2",
-        "0"
-      ],
-      [
-        "1",
-        "1",
-        0,
-        "1",
-        "2"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "0",
-        0,
-        "2",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "1.5",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Cool room level",
-      "yuh",
-      "",
-      "They sure are electricity rooms",
-      "Good level rooms, but I don't see much creativity or originality."
-    ],
-    "levelVersion": 1,
-    "updateDate": "2 minutes",
-    "objectCount": 3018,
     "jamNumber": 2,
     "updateRestricted": 1,
     "showcase": ""
@@ -2394,321 +693,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "695c4299843828becdb9cd49",
-    "levelID": 130890340,
-    "levelName": "Carnelian",
-    "creators": [
-      "AzurianFX",
-      "OWOSI",
-      "ekisacik"
-    ],
-    "discordUsername": "azurianfx",
-    "finalScore": 87.1,
-    "placement": 1,
-    "judgeScores": [
-      [
-        "4.5",
-        "5",
-        "2",
-        "4",
-        "5"
-      ],
-      [
-        "4.5",
-        "5",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "5",
-        "4.5",
-        "2",
-        "3.5",
-        "5"
-      ],
-      [
-        "5",
-        "5",
-        "2",
-        "4",
-        "5"
-      ],
-      [
-        "4.5",
-        "4",
-        "2",
-        "4.5",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "I LOVE SHELL JUMPING",
-      "Plays super well. Very awesome.",
-      "Amazing gimmick, amazing gameplay, no issues here.",
-      "Absolutely amazing gimmick platformer, one of my favorite gimmick pemons I have ever played, super creative!",
-      "Pretty peak, incredible work!"
-    ],
-    "levelVersion": 1,
-    "updateDate": "9 minutes",
-    "objectCount": 39311,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695bddcfa6a746a9b2e71855",
-    "levelID": 130865928,
-    "levelName": "Watch Out",
-    "creators": [
-      "Torchi20",
-      "",
-      ""
-    ],
-    "discordUsername": "aoyuki9999",
-    "finalScore": 54.8,
-    "placement": 29,
-    "judgeScores": [
-      [
-        "3",
-        "4",
-        "1",
-        "3",
-        "0"
-      ],
-      [
-        "2.5",
-        "4",
-        "1",
-        "2",
-        "3"
-      ],
-      [
-        "3",
-        "3.5",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "2",
-        "4",
-        "1",
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "1",
-        "2",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Having to wait for the cycles on every checkpoint respawn is really annoying. Also last checkpoint is way too long.",
-      "Quite cool! Maybe make the player start on screen.",
-      "Solid gimmick and gameplay.",
-      "Neat level, I like the ideas just wish it was explored a bit more.",
-      "This type of mechanics is somewhat conventional, but it's not bad, although some sections have been uncomfortable to play."
-    ],
-    "levelVersion": 1,
-    "updateDate": "24 minutes",
-    "objectCount": 3891,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c020208deaafe85d18c2d",
-    "levelID": 130873707,
-    "levelName": "Mirwoar",
-    "creators": [
-      "Zacbanette",
-      "AstraliGD",
-      ""
-    ],
-    "discordUsername": "zacban.",
-    "finalScore": 78.1,
-    "placement": 5,
-    "judgeScores": [
-      [
-        "4.5",
-        "5",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "4.5",
-        "4.5",
-        "2",
-        "3",
-        "5"
-      ],
-      [
-        "4.5",
-        "4",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "3",
-        "4",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "4.5",
-        "2",
-        "3.5",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Incredibly well designed puzzles. Also ending is funny.",
-      "Exceptional puzzles. A decent bit buggy right now, with some softlocks. Please fix, amazing work.",
-      "Incredibly creative gameplay paired with good visuals and effect work.",
-      "Very nice puzzle level, other than one invisible block making a puzzle a bit needlessly confusing I really enjoyed this.",
-      "This is so insane, excellent job!"
-    ],
-    "levelVersion": 1,
-    "updateDate": "31 minutes",
-    "objectCount": 20581,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091ceb2cbd6642fddad7ce",
-    "levelID": 127696892,
-    "levelName": "interrail incident",
-    "creators": [
-      "Iel3",
-      "",
-      ""
-    ],
-    "discordUsername": "Iel3 (iel3_3500000)",
-    "judgeScores": [
-      [
-        "3",
-        "1",
-        "2",
-        "3",
-        "0"
-      ],
-      [
-        "3.5",
-        "2.5",
-        "3",
-        "3",
-        "1"
-      ],
-      [
-        "1",
-        "0",
-        "1",
-        "3",
-        "0"
-      ],
-      [
-        "1",
-        "1",
-        "1.5",
-        "2",
-        "1"
-      ],
-      [
-        "1",
-        "1",
-        "1",
-        "2",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "I wish the attacks related more to the theme, and a lot of the attacks feel really unfair to dodge",
-      "the homing ball attacks and spike attack appear really quick and don't give the player a lot of time to react. polished and looks cool, I like how there is more than one part with the space and night sections but wish there were a few more attacks.",
-      "Super solid visuals but doesn't relate to the theme too well, and just plays functionally as a bossfight.",
-      "A lot of attacks were very hard to read. Constant shaking was also a bit much",
-      ""
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 day",
-    "objectCount": 2400,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 33.5,
-    "placement": 28,
-    "showcase": ""
-  },
-  {
-    "_id": "69091d172cbd6642fddad828",
-    "levelID": 127729464,
-    "levelName": "Space Pilot",
-    "creators": [
-      "Redmond3",
-      "",
-      ""
-    ],
-    "discordUsername": "redmondgd",
-    "judgeScores": [
-      [
-        "3",
-        "2",
-        "2",
-        "2.5",
-        "1"
-      ],
-      [
-        "3",
-        "3",
-        "3.5",
-        "2",
-        "1"
-      ],
-      [
-        "3",
-        "2.5",
-        "2.5",
-        "2.5",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "2",
-        "1",
-        "1"
-      ],
-      [
-        "2.5",
-        "0",
-        "2",
-        "2",
-        "1.5"
-      ]
-    ],
-    "judgeComments": [
-      "Cool ideas, the boosters are a neat concept. Ending is a bit abrupt though.",
-      "has some cool ideas. cool level.",
-      "Solid, would be good to see it expanded on, and with some of the bugs ironed out too.",
-      "Not a bad idea, just needs a bit more polishing and could be expanded upon a bit more",
-      "Not bad; the gameplay is decent, although I'd like more originality "
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 4631,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 46.4,
-    "placement": 21,
-    "showcase": ""
-  },
-  {
     "_id": "69091ced2cbd6642fddad7d1",
     "levelID": 127699904,
     "levelName": "speedy delivery",
@@ -2769,384 +753,6 @@ db = [
     "updateRestricted": 1,
     "finalScore": 49.7,
     "placement": 18,
-    "showcase": ""
-  },
-  {
-    "_id": "695c35425e974b437653e2d4",
-    "levelID": 130883784,
-    "levelName": "Mechanical Desert",
-    "creators": [
-      "FakeHATETAG",
-      "",
-      ""
-    ],
-    "discordUsername": "HATETAG",
-    "finalScore": 74.1,
-    "placement": 7,
-    "judgeScores": [
-      [
-        "2.5",
-        "3",
-        "1",
-        "2.5",
-        "1"
-      ],
-      [
-        "5",
-        "3.5",
-        "1",
-        "3",
-        "4"
-      ],
-      [
-        "4.5",
-        "4",
-        "1",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "4",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "5",
-        "4.5",
-        "1",
-        "4",
-        "5"
-      ]
-    ],
-    "judgeComments": [
-      "Neat idea, unfortunately very unbalanced.",
-      "Very fun! Has good gameplay and a good gimmick.",
-      "Very well rounded.",
-      "Very fun entry, the gimmick is really well done, wish it was a bit lomger but still really fun.",
-      "Personally, one of my favorite entries, so good and fun!"
-    ],
-    "levelVersion": 3,
-    "updateDate": "57 minutes",
-    "objectCount": 3999,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b162b04f0cfa21974f05c",
-    "levelID": 130774201,
-    "levelName": "robot power plant",
-    "creators": [
-      "chickennoob3",
-      "",
-      ""
-    ],
-    "discordUsername": "chickennoob3",
-    "finalScore": 22,
-    "placement": 46,
-    "judgeScores": [
-      [
-        "1.5",
-        "2",
-        0,
-        "0.5",
-        "0"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "0.5",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "0",
-        "0"
-      ],
-      [
-        "1.5",
-        "0.5",
-        0,
-        "0",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Cool needle gameplay, not really my thing personally. Colors and object usage needs work.",
-      "I see the vision and I like what you were going for. The needle gameplay was actually pretty fun.",
-      "",
-      "Gameplay was not bad, I wish the lower power on the robot was a gimmick and not a cutscene.",
-      "Interesting idea to use the main theme, but I'm not a big fan of the final result."
-    ],
-    "levelVersion": 1,
-    "updateDate": "18 hours",
-    "objectCount": 967,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cfb2cbd6642fddad7ef",
-    "levelID": 127721300,
-    "levelName": "Lokomotsiya",
-    "creators": [
-      "StyphonTV",
-      "",
-      ""
-    ],
-    "discordUsername": "styphontv",
-    "judgeScores": [
-      [
-        "3",
-        "1",
-        "2",
-        "4",
-        "1"
-      ],
-      [
-        "3.5",
-        "3",
-        "3",
-        "3.5",
-        "2"
-      ],
-      [
-        "3",
-        "1",
-        "2",
-        "4",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        "1",
-        "4",
-        "2"
-      ],
-      [
-        "3",
-        "2",
-        "2.5",
-        "3",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Deco is really good but gameplay unfortunately feels like an afterthought",
-      "looks awesome. theme is loose but works. normal gameplay.",
-      "Visually really solid, but the gameplay doesn't really represent the theme, just the visuals.",
-      "Decoration is great, wish the gameplay deviated more from just being rooms. The foreground was also a bit nauseating",
-      "The decoration is fire, and the gameplay even if it's purely jetpack-based is still good"
-    ],
-    "levelVersion": 1,
-    "updateDate": "11 hours",
-    "objectCount": 15000,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 50.2,
-    "placement": 17,
-    "showcase": ""
-  },
-  {
-    "_id": "690a891925f8088c030dd6af",
-    "levelID": 127726781,
-    "levelName": "Missionterpretation",
-    "creators": [
-      "ChainCh0mp",
-      "nNoctiluca",
-      ""
-    ],
-    "discordUsername": "kall_me_kazz",
-    "judgeScores": [
-      [
-        "3.5",
-        "3.75",
-        "4",
-        "1",
-        "3"
-      ],
-      [
-        "3.5",
-        "4",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "3",
-        "3",
-        "0",
-        "3"
-      ],
-      [
-        "3.5",
-        "2.5",
-        "2.5",
-        "0.5",
-        "3"
-      ],
-      [
-        "2",
-        "1",
-        "2",
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Great puzzle design, although I feel like the balancing is a bit off as the last few rooms are considerably harder than the rest of the level.",
-      "really enjoyed this! not much else to say. awesome level.",
-      "Really cool, could be improved with more expansion on the gimmick and deco.",
-      "Pretty fun, I did unfortunately softlock once and got stuck ina death loop, but I really like the gameplay, would be nice to see it more decorated!",
-      ""
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 day",
-    "objectCount": 8143,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 57.85,
-    "placement": 13,
-    "showcase": ""
-  },
-  {
-    "_id": "695c4097a04639c8ebd24f54",
-    "levelID": 130889533,
-    "levelName": "NEON CRUSHER",
-    "creators": [
-      "YoStarYeahya",
-      "",
-      ""
-    ],
-    "discordUsername": ".ysy.",
-    "finalScore": 74.3,
-    "placement": 6,
-    "judgeScores": [
-      [
-        "4.5",
-        "5",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "4",
-        "1",
-        "2.5",
-        "3"
-      ],
-      [
-        "4",
-        "4",
-        "1",
-        "3",
-        "2.5"
-      ],
-      [
-        "3",
-        "4",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "5",
-        "3.5",
-        "1",
-        "3.5",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Very fun arcade-style minigame, could probably do with a bit more i-frames for the player though.",
-      "Very fun minigame.",
-      "",
-      "Very unique and fun gameplay, it can be a bit too flashy and hectic at times but still enjoyable.",
-      "I really liked the visual effects, a very good way to implement both the main theme and sub-theme."
-    ],
-    "levelVersion": 1,
-    "updateDate": "18 minutes",
-    "objectCount": 3359,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695bddcca6a746a9b2e7184f",
-    "levelID": 130864039,
-    "levelName": "I Wanna Be A QUANT",
-    "creators": [
-      "GDvesuvius",
-      "",
-      ""
-    ],
-    "discordUsername": "gdvesuvius",
-    "finalScore": 58.4,
-    "placement": 23,
-    "judgeScores": [
-      [
-        "4.5",
-        "5",
-        "2",
-        "3",
-        "4"
-      ],
-      [
-        "2.5",
-        "4",
-        "2",
-        "2",
-        "4"
-      ],
-      [
-        "3.5",
-        "3",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "0",
-        "3.5",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "1",
-        "4",
-        "2",
-        "3",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "i made BANK",
-      "LOL",
-      "Stocks",
-      "Cute little auto minigame, was fun to get the coins",
-      "I also wanna to be a QUANT."
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 hour",
-    "objectCount": 2687,
-    "jamNumber": 2,
-    "updateRestricted": 1,
     "showcase": ""
   },
   {
@@ -3402,699 +1008,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "69091ce62cbd6642fddad7c2",
-    "levelID": 127670091,
-    "levelName": "GRINDRAIL CITY",
-    "creators": [
-      "Chrispbcn",
-      "",
-      ""
-    ],
-    "discordUsername": "baconinatube",
-    "judgeScores": [
-      [
-        "3.6",
-        "4.5",
-        "3",
-        "2.5",
-        "3"
-      ],
-      [
-        "3",
-        "3",
-        "4",
-        "2",
-        "1"
-      ],
-      [
-        "3",
-        "4",
-        "3",
-        "2",
-        "2"
-      ],
-      [
-        "3",
-        "2.5",
-        "3",
-        "2",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        "3",
-        "2",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Really fun gimmick, just wish it was expanded on a little bit more.",
-      "really cool gimmick. could use more checkpoints. enjoyed quite a bit.",
-      "Really solid gimmick, held back by the visuals but a good level regardless.",
-      "Nice gimmick, gameplay can be a bit janky at times however but still fun",
-      "Really cool mechanic, although could have been even better with more dynamism"
-    ],
-    "levelVersion": 1,
-    "updateDate": "7 hours",
-    "objectCount": 2145,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 61,
-    "placement": 11,
-    "showcase": ""
-  },
-  {
-    "_id": "69091d182cbd6642fddad82b",
-    "levelID": 127729537,
-    "levelName": "BuildoStroy",
-    "creators": [
-      "itzcybercube",
-      "itztoret",
-      ""
-    ],
-    "discordUsername": "itzcybercube",
-    "judgeScores": [
-      [
-        "2",
-        "5",
-        "5",
-        "4.5",
-        "1"
-      ],
-      [
-        "3",
-        "4.5",
-        "3.5",
-        "3.5",
-        "3"
-      ],
-      [
-        "5",
-        "4.5",
-        "5",
-        "3.5",
-        "4"
-      ],
-      [
-        "5",
-        "4",
-        "5",
-        "4",
-        "5"
-      ],
-      [
-        "4",
-        "5",
-        "4",
-        "4",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Really unique ideas and cool gameplay mechanic, unfortunately held back by a lot of softlocks and bugs. Has a lot of potential if updated to fix the issues.",
-      "quite buggy but very very cool concept. controls take some getting used to but function well for gd. good puzzles but seems easy to softlock in many cases.",
-      "Fantastic.",
-      "Amazing level, very well made puzzles and amazing mechanic implementation, I love it!",
-      "Simply splendid in every way, excellent work"
-    ],
-    "levelVersion": 5,
-    "updateDate": "5 hours",
-    "objectCount": 29782,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 81.2,
-    "placement": 2,
-    "showcase": "kh_4V4ddXeQ"
-  },
-  {
-    "_id": "695bddcba6a746a9b2e7184c",
-    "levelID": 130856583,
-    "levelName": "SLOPBOOST",
-    "creators": [
-      "JayGol",
-      "",
-      ""
-    ],
-    "discordUsername": "jaygol416",
-    "finalScore": 15.92,
-    "placement": 51,
-    "judgeScores": [
-      [
-        "1",
-        "1",
-        0,
-        "1",
-        "2"
-      ],
-      [
-        "2",
-        "1.1",
-        0,
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "slopboost",
-      "slope",
-      "my forearm burns",
-      "Funny challenge level",
-      "I love Slopboosts, but I'm not entirely convinced at this level."
-    ],
-    "levelVersion": 2,
-    "updateDate": "3 hours",
-    "objectCount": 4244,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b2617f0bedd13768b9d23",
-    "levelID": 130839875,
-    "levelName": "Reach For Greatness",
-    "creators": [
-      "nexter",
-      "",
-      ""
-    ],
-    "discordUsername": "nnexterr",
-    "finalScore": 71.8,
-    "placement": 9,
-    "judgeScores": [
-      [
-        "4",
-        "5",
-        0,
-        "4",
-        "3"
-      ],
-      [
-        "4.5",
-        "5",
-        0,
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "4",
-        0,
-        "3.5",
-        "3"
-      ],
-      [
-        "4.5",
-        "4",
-        0,
-        "3.5",
-        "4"
-      ],
-      [
-        "3.5",
-        "3",
-        0,
-        "3",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Very unique idea, unfortunately suffers from some clicks feeling WAY harder than others.",
-      "Very fun. Good puzzles and exceptionally unique gimmick that adds onto the base gd feel. Swag money.",
-      "Creative and plays very well.",
-      "Very nice level, the gimmick is well executed and the puzzle solving is very fun.",
-      "A good way to use an uncommon mechanic in current levels; I liked the final result."
-    ],
-    "levelVersion": 1,
-    "updateDate": "18 minutes",
-    "objectCount": 24054,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091d142cbd6642fddad822",
-    "levelID": 127729520,
-    "levelName": "Lunar Train",
-    "creators": [
-      "DebicaGames",
-      "",
-      ""
-    ],
-    "discordUsername": "superbartus69",
-    "judgeScores": [
-      [
-        "2",
-        "1",
-        "1",
-        "1.5",
-        "0"
-      ],
-      [
-        "3",
-        "2.5",
-        "3",
-        "1.5",
-        "1"
-      ],
-      [
-        "1",
-        "0.5",
-        "1.5",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "1",
-        "1",
-        "1",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        "1.5",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Feels very unoriginal and repetitive, boss could've used more attacks and the actual rooms are very bland and uninspired to play.",
-      "room plat on a train. I enjoyed. I wish the boss had more attacks or some random to it.",
-      "Not a bad start so far, just needs more creativity in terms of gameplay.",
-      "Not bad, just a bit underdeveloped",
-      "More variation would be great in this entry, has a lot of potential."
-    ],
-    "levelVersion": 3,
-    "updateDate": "59 minutes",
-    "objectCount": 6261,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 30.2,
-    "placement": 30,
-    "showcase": ""
-  },
-  {
-    "_id": "695c4298843828becdb9cd46",
-    "levelID": 130890566,
-    "levelName": "Havoc Hollow",
-    "creators": [
-      "justasadgamer",
-      "",
-      ""
-    ],
-    "discordUsername": "kratkoyeh",
-    "finalScore": 47.45,
-    "placement": 38,
-    "judgeScores": [
-      [
-        "1.5",
-        "4",
-        "1",
-        "3",
-        "0"
-      ],
-      [
-        "2",
-        "4",
-        "1",
-        "1.75",
-        "2"
-      ],
-      [
-        "2",
-        "3",
-        "1",
-        "3",
-        "1"
-      ],
-      [
-        "2",
-        "3",
-        "1",
-        "3",
-        "0"
-      ],
-      [
-        "2",
-        "1.5",
-        "1",
-        "2",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Good idea but feels very very unpolished and buggy. Needs a lot of work.",
-      "Has some cool concepts, but the level lacks polish. Super awesome ideas. The axe feels inconsistent to use.",
-      "",
-      "Nice ideas but very buggy, the axe behaves very unpredictably at times, I would suggest disabling player 2 controls while an attack is happening.",
-      "Not bad, but the execution of the mechanics could have been much better."
-    ],
-    "levelVersion": 1,
-    "updateDate": "4 minutes",
-    "objectCount": 11050,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091d022cbd6642fddad7fe",
-    "levelID": 127689065,
-    "levelName": "transportation devic",
-    "creators": [
-      "jorisen",
-      "",
-      ""
-    ],
-    "discordUsername": "joar0229",
-    "judgeScores": [
-      [
-        "3",
-        "3",
-        "2",
-        "2",
-        "0"
-      ],
-      [
-        "2",
-        "3",
-        "3",
-        "2",
-        "0"
-      ],
-      [
-        "2",
-        "2.5",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "2",
-        "1",
-        "1",
-        "1"
-      ],
-      [
-        "1.5",
-        "0",
-        "1",
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "A bit on the shorter side, but the gimmick is cool. Definitely could've given a better tutorial for it, as well as expanded on it a bit more.",
-      "hard to navigate with the large amount of spikes and the sliding of the dash orbs. I see the vision though.",
-      "Not bad, but quite simple and quite short.",
-      "Cool idea but the gameplay is a bit rough",
-      ""
-    ],
-    "levelVersion": 2,
-    "updateDate": "6 hours",
-    "objectCount": 2548,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 36.1,
-    "placement": 27,
-    "showcase": ""
-  },
-  {
-    "_id": "695bddcea6a746a9b2e71852",
-    "levelID": 130866020,
-    "levelName": "painted factory",
-    "creators": [
-      "Leoalas2011",
-      "",
-      ""
-    ],
-    "discordUsername": "leoalas2011",
-    "finalScore": 37.05,
-    "placement": 42,
-    "judgeScores": [
-      [
-        "2",
-        "3",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "1.75",
-        "2"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "0.5",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "1.5",
-        "2",
-        0,
-        "1.5",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Could do with the camera being more zoomed out in some parts. Also the blocks were kind of confusing at first but that might just be me being dumb.",
-      "fun level!",
-      "Strong gameplay and mechanics but held back by the visuals.",
-      "Nice ideas but needs some polishing, gameplay can be a bit annoying and deco needs some work.",
-      "Not a big fan of the gameplay execution."
-    ],
-    "levelVersion": 1,
-    "updateDate": "22 minutes",
-    "objectCount": 6931,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c353e5e974b437653e2cb",
-    "levelID": 130880238,
-    "levelName": "ExplodaBomb",
-    "creators": [
-      "cardiogrammar",
-      "",
-      ""
-    ],
-    "discordUsername": "oliversveryverytrustableaccount",
-    "finalScore": 59.1,
-    "placement": 22,
-    "judgeScores": [
-      [
-        "3",
-        "3.5",
-        "1",
-        "2.5",
-        "2"
-      ],
-      [
-        "3.5",
-        "4",
-        "1",
-        "2.5",
-        "3"
-      ],
-      [
-        "3",
-        "3",
-        "1",
-        "2.5",
-        "1.5"
-      ],
-      [
-        "3",
-        "3",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "2.5",
-        "1",
-        "2.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool gimmick, wish the hitbox on the explosion was a bit more clear",
-      "Very enjoyable. I found it clear as what to do. Actually decent difficulty curve as well imo.",
-      "Relatively simple but effective.",
-      "Nice level, I enjoyed the gimmick, wish it was explored a bit further.",
-      "Bomberman mode"
-    ],
-    "levelVersion": 1,
-    "updateDate": "2 hours",
-    "objectCount": 2250,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b162e04f0cfa21974f062",
-    "levelID": 130817700,
-    "levelName": "lit by battery",
-    "creators": [
-      "MatejWGD",
-      "",
-      ""
-    ],
-    "discordUsername": "matej._j",
-    "finalScore": 57,
-    "placement": 26,
-    "judgeScores": [
-      [
-        "3",
-        "2.5",
-        0,
-        "3",
-        "1"
-      ],
-      [
-        "4.25",
-        "4",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "3.5",
-        "3",
-        0,
-        "3.5",
-        "2.5"
-      ],
-      [
-        "4",
-        "2",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "2.5",
-        0,
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Fun, could benefit from having some more checkpoints though in my opinion. Also adding p2 controls for a minimap isn't worth the tradeoff.",
-      "Really fun level. Cool to figure out where to go, and very unique gimmick.",
-      "Well put together",
-      "Pretty nice entry, the gimmick was one I had seen before but it was executed fairly well.",
-      "I've seen this concept before, but it definitely has creativity."
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 12783,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c354d5e974b437653e2e0",
-    "levelID": 130887655,
-    "levelName": "flux",
-    "creators": [
-      "skyeboxuwu",
-      "",
-      ""
-    ],
-    "discordUsername": "skyebox_",
-    "finalScore": 68.4,
-    "placement": 11,
-    "judgeScores": [
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "4",
-        "3"
-      ],
-      [
-        "4",
-        "4",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "3.5",
-        "3",
-        "2",
-        "3",
-        "2.5"
-      ],
-      [
-        "4",
-        "3",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "3",
-        "2",
-        "3",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Very neat, unfortunately a few bugged hitboxes that make it a bit awkward",
-      "Very fun, and awesome deco. Last room was a bit confusing but overall well made.",
-      "",
-      "Very nice entry, enjoyed the gimmick of this one, the puzzles were fun to solve.",
-      "Quite clean and easy to read, very enjoyable to play."
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 minutes",
-    "objectCount": 36808,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "69091cf12cbd6642fddad7da",
     "levelID": 127703785,
     "levelName": "Orb Bypass",
@@ -4158,69 +1071,6 @@ db = [
     "showcase": "lgKSwvgFcPk"
   },
   {
-    "_id": "69091d042cbd6642fddad804",
-    "levelID": 127728652,
-    "levelName": "i like trains",
-    "creators": [
-      "tmoplays",
-      "",
-      ""
-    ],
-    "discordUsername": "tmoplays_62039",
-    "judgeScores": [
-      [
-        "1",
-        "1",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "2",
-        "3",
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "0",
-        "1",
-        "1",
-        "0"
-      ],
-      [
-        "0",
-        "0",
-        "0",
-        "0",
-        "0"
-      ],
-      [
-        "1",
-        "0",
-        "1",
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Feels extremely unfinished. Also missing an end trigger.",
-      "no end to the level, but I like where this is going.",
-      "Not a bad start, but unfortunately unfinished.",
-      "Level does not have an end trigger",
-      ""
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 3637,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 15.6,
-    "placement": -2,
-    "showcase": ""
-  },
-  {
     "_id": "695c439fdb4643b41536425d",
     "levelID": 130890482,
     "levelName": "Bloom The Area",
@@ -4279,321 +1129,6 @@ db = [
     "levelVersion": 1,
     "updateDate": "10 minutes",
     "objectCount": 7690,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cf92cbd6642fddad7ec",
-    "levelID": 127719354,
-    "levelName": "Food For Thought",
-    "creators": [
-      "TNTking531",
-      "",
-      ""
-    ],
-    "discordUsername": "",
-    "judgeScores": [
-      [
-        "3",
-        "1",
-        "2",
-        "4",
-        "3"
-      ],
-      [
-        "4.5",
-        "4",
-        "2",
-        "4.67",
-        "4"
-      ],
-      [
-        "4",
-        "2",
-        "3",
-        "4",
-        "3"
-      ],
-      [
-        "3",
-        "2",
-        "1",
-        "4",
-        "2"
-      ],
-      [
-        "4",
-        "2.5",
-        "3",
-        "3",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Wish the gimmicks were worked into the theme a little bit more. Also would be nice to have more original gimmicks rather than reusing old ones.",
-      "the fantastic deco we all know and love? and love? we all know and love? no gameplay issues, amazing atmosphere. only pitfall is the loose theme.",
-      "Good stuff, decoratively and gameplay wise. Could benefit from more originality in the gimmicks though.",
-      "Nice celeste themed level, difficulty was a bit inconsistent between checkpoints",
-      "The atmosphere is phenomenal, I loved the work put into the decoration."
-    ],
-    "levelVersion": 1,
-    "updateDate": "13 hours",
-    "objectCount": 13480,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 63.568,
-    "placement": 5,
-    "showcase": ""
-  },
-  {
-    "_id": "69091cff2cbd6642fddad7f8",
-    "levelID": 127727708,
-    "levelName": "Stardash tunnels",
-    "creators": [
-      "Taguo",
-      "",
-      ""
-    ],
-    "discordUsername": "taguocintam",
-    "judgeScores": [
-      [
-        "2",
-        "2",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "3",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "2",
-        "1",
-        "1",
-        "0"
-      ],
-      [
-        "2.5",
-        "3",
-        "1",
-        "0",
-        "2.5"
-      ],
-      [
-        "2.5",
-        "1",
-        "2",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Fun gimmick unfortunately really held back by poor balancing and confusing gameplay. Also the custom orbs make it way more confusing than it needs to be in my opinion, coloring regular dash orbs probably would have worked better.",
-      "cool orb concepts.",
-      "Cool dash orb mechanics, just needs a bit more fluid gameplay and some better visuals.",
-      "Pretty fun gameplay once you figure things out although it can be a it unbalanced, deco could also use some work.",
-      "I saw this concept at qalli's level. The result is interesting, but I'd have worked more on the decoration"
-    ],
-    "levelVersion": 1,
-    "updateDate": "6 hours",
-    "objectCount": 7328,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 38.5,
-    "placement": 25,
-    "showcase": ""
-  },
-  {
-    "_id": "695b162f04f0cfa21974f065",
-    "levelID": 130818881,
-    "levelName": "what a heavy feeling",
-    "creators": [
-      "2ItalianCats",
-      "",
-      ""
-    ],
-    "discordUsername": "2ItalianCats",
-    "finalScore": 47.7,
-    "placement": 37,
-    "judgeScores": [
-      [
-        "3",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "2.5",
-        "3"
-      ],
-      [
-        "3",
-        "2",
-        0,
-        "2.5",
-        "1"
-      ],
-      [
-        "3",
-        "1",
-        0,
-        "2.5",
-        "1"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Neat level, definitely too hard for 9 moons though.",
-      "Very cool ideas. I think it should be a little more clear where to go at times. Cool style. Also turn attempt counter off please lol.",
-      "Interesting ideas, would be nice to see some kind of gameplay gimmick, but I do like the reversal section.",
-      "Not bad, sometimes a bit vague, and theming could be a bit more integrated",
-      "Very good way to apply the main theme. I'm not a big fan of the atmosphere, but the rest is decent."
-    ],
-    "levelVersion": 2,
-    "updateDate": "2 hours",
-    "objectCount": 10593,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b163304f0cfa21974f06e",
-    "levelID": 130835029,
-    "levelName": "Recharged",
-    "creators": [
-      "thearmyants",
-      "",
-      ""
-    ],
-    "discordUsername": "thearmyants",
-    "finalScore": 56,
-    "placement": 27,
-    "judgeScores": [
-      [
-        "3.5",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "3.5",
-        "3",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "2.5",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "4",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool idea with good execution. Last part feels a bit rushed though.",
-      "Balancing is wild but level is fun and gimmick is cool.",
-      "Straight forward, but fun.",
-      "Nice level, gimmick is executed well and the gameplay is fun.",
-      "Very creative overall, quite intuitive, and fun to play."
-    ],
-    "levelVersion": 1,
-    "updateDate": "55 minutes",
-    "objectCount": 16379,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c408fa04639c8ebd24f51",
-    "levelID": 130889512,
-    "levelName": "robot exchangeation",
-    "creators": [
-      "Miel425",
-      "",
-      ""
-    ],
-    "discordUsername": "miel425",
-    "finalScore": 53.4,
-    "placement": 31,
-    "judgeScores": [
-      [
-        "3",
-        "2",
-        "2",
-        "2",
-        "0"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "1.5",
-        "3"
-      ],
-      [
-        "3",
-        "3.5",
-        "2",
-        "2",
-        "2.5"
-      ],
-      [
-        "3",
-        "4",
-        "2",
-        "1",
-        "2"
-      ],
-      [
-        "2",
-        "2",
-        "2",
-        "2",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool idea, a bit unbalanced unfortunately. Some puzzles are really well designed, some need some work though.",
-      "Very cool concept. Once you understand how it works it makes for some cool puzzles. A little buggy but I blame gd.",
-      "Super creative but held back by visuals and some slight bugs/gameplay quirks.",
-      "The gimmick is very fun, definitely fits the theme and subthemes.",
-      "An interesting way to use one of the sub-theme, but I would have preferred a bit more originality. Still, it's not bad."
-    ],
-    "levelVersion": 2,
-    "updateDate": "10 minutes",
-    "objectCount": 6281,
     "jamNumber": 2,
     "updateRestricted": 1,
     "showcase": ""
@@ -4662,69 +1197,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "69091ce72cbd6642fddad7c5",
-    "levelID": 127673833,
-    "levelName": "Unicyclist",
-    "creators": [
-      "Yestezz",
-      "",
-      ""
-    ],
-    "discordUsername": "yestez",
-    "judgeScores": [
-      [
-        "2",
-        "3",
-        "3",
-        "1",
-        "0"
-      ],
-      [
-        "2.5",
-        "3",
-        "2",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "1",
-        "1",
-        "1",
-        "0"
-      ],
-      [
-        "1",
-        "2",
-        "1.5",
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "1",
-        "1",
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "the hitboxes on what actually kills the player felt really unclear to me, might be bugged",
-      "simple deco with a funny gimmick. needs a lot of polish but has potential.",
-      "Interesting mechanic, but unfortunately unenjoyable to play, decoration wasn't too bad",
-      "Pretty funny idea but the gameplay drags it down",
-      "Quite an interesting idea, but needs a lot more refinement in general terms"
-    ],
-    "levelVersion": 2,
-    "updateDate": "1 day",
-    "objectCount": 5968,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 30.6,
-    "placement": 29,
-    "showcase": ""
-  },
-  {
     "_id": "69091d062cbd6642fddad807",
     "levelID": 127728758,
     "levelName": "Last Stop",
@@ -4785,69 +1257,6 @@ db = [
     "updateRestricted": 1,
     "finalScore": 9.2,
     "placement": -2,
-    "showcase": ""
-  },
-  {
-    "_id": "695c72e191453b2a14c74e83",
-    "levelID": 130884037,
-    "levelName": "PRSRV",
-    "creators": [
-      "LongNub",
-      "",
-      ""
-    ],
-    "discordUsername": "longnub",
-    "finalScore": 58.25,
-    "placement": 24,
-    "judgeScores": [
-      [
-        "3",
-        "2.5",
-        "2",
-        "2.5",
-        "1"
-      ],
-      [
-        "3",
-        "3",
-        "2",
-        "2.75",
-        "2"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "3.5",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "2.5",
-        "2",
-        "2.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool idea and good execution, could use some better balancing though. Also the solid blocks being on different parallax layers is really disorienting",
-      "Fun level, but a bit buggy (softlocked on the code part a few times).",
-      "",
-      "Neat level, there is a bug that allows the player to do all of the units at the end at once making it significantly easier, still a cool level though.",
-      "I would have loved more elements in terms of decoration and the main theme, but I found it fun."
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 hours",
-    "objectCount": 20001,
-    "jamNumber": 2,
-    "updateRestricted": 1,
     "showcase": ""
   },
   {
@@ -4977,69 +1386,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "695c429d843828becdb9cd52",
-    "levelID": 130890728,
-    "levelName": "Night Life",
-    "creators": [
-      "dpoopoop",
-      "",
-      ""
-    ],
-    "discordUsername": "twinkx_",
-    "finalScore": 64.45,
-    "placement": 13,
-    "judgeScores": [
-      [
-        "3",
-        "5",
-        "1",
-        "5",
-        "4"
-      ],
-      [
-        "2",
-        "5",
-        "1",
-        "3.75",
-        "3"
-      ],
-      [
-        "0.5",
-        "3",
-        "1",
-        "4",
-        "3.5"
-      ],
-      [
-        "3",
-        "4",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "3.5",
-        "4",
-        "1",
-        "3.5",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "I HAVE 15 MILLION POWER IN GEOMETRY DASH",
-      "She lunar on my jam till I build",
-      "Really strong visuals but held back by the lack of gameplay",
-      "Very funny entry, enjoyed watching it",
-      "Creative in every sense of the word, I absolutely love the final result!"
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 minute",
-    "objectCount": 0,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": "abtFrlrYnbs"
-  },
-  {
     "_id": "69091d0e2cbd6642fddad816",
     "levelID": 127729289,
     "levelName": "Displacement",
@@ -5103,573 +1449,6 @@ db = [
     "showcase": "oD5TUHw9h1w"
   },
   {
-    "_id": "695c35405e974b437653e2d1",
-    "levelID": 130882064,
-    "levelName": "When i can do a",
-    "creators": [
-      "Ruletoedus",
-      "",
-      ""
-    ],
-    "discordUsername": "ruletoedus",
-    "finalScore": 49.1,
-    "placement": 35,
-    "judgeScores": [
-      [
-        "2",
-        "3.5",
-        "2",
-        "3",
-        "1"
-      ],
-      [
-        "2.5",
-        "3",
-        "2",
-        "1.5",
-        "1"
-      ],
-      [
-        "3",
-        "2.5",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "2",
-        "3",
-        "2",
-        "3",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        "2",
-        "2",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Very cool ideas but unfortunately very unintuitive. Wish there were icons for all the currencies + had the first page on UI instead of being a page you have to scroll to.",
-      "Could be more clear what to do. Also, the menus are unclear when you hit buttons. Having more UI feedback when the player buys something such as sfx or pulses would be very useful.",
-      "Decent town builder/tycoon game",
-      "Cool entry, would be nice if you could see the map at all times and the currencies were a UI element instead, nice level tho.",
-      "It's a bit hard to understand the dynamics of the level at first time, but it's not bad."
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 hour",
-    "objectCount": 6156,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c3b377f325ecd7ad0940e",
-    "levelID": 130887287,
-    "levelName": "tears in the snow",
-    "creators": [
-      "NoLifeSadly",
-      "",
-      ""
-    ],
-    "discordUsername": "NoLifeSadly",
-    "finalScore": 50.95,
-    "placement": 33,
-    "judgeScores": [
-      [
-        "3.5",
-        "2.5",
-        0,
-        "4",
-        "3"
-      ],
-      [
-        "4",
-        "2",
-        0,
-        "3.25",
-        "3"
-      ],
-      [
-        "3",
-        "2.5",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2.5",
-        "2",
-        0,
-        "2",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Fun gimmick, ships might be a bit unbalanced though",
-      "I found this very fun. The fast ship is difficult at first but gets consistent. I wish there were more wall jumps between the ships to break it up, as towards the end the level felt like only ship.",
-      "",
-      "Fun ideas, the ship timing was a bit tight and the double jump seems to have broken near the end but still neat.",
-      "Has some very entertaining sections, as well as others that are somewhat uncomfortable to play."
-    ],
-    "levelVersion": 1,
-    "updateDate": "35 minutes",
-    "objectCount": 6399,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695b163004f0cfa21974f068",
-    "levelID": 130821464,
-    "levelName": "Slam Power",
-    "creators": [
-      "GDnewfie",
-      "",
-      ""
-    ],
-    "discordUsername": "gdnewfie",
-    "finalScore": 51.7,
-    "placement": 32,
-    "judgeScores": [
-      [
-        "3.5",
-        "4",
-        "1",
-        "2",
-        "1"
-      ],
-      [
-        "2.5",
-        "3",
-        "1",
-        "1.5",
-        "1"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "1",
-        "1.5",
-        "2.5"
-      ],
-      [
-        "2",
-        "2",
-        "1",
-        "2",
-        "0"
-      ],
-      [
-        "2.5",
-        "2",
-        "1",
-        "2",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool idea, feels a bit too short though",
-      "Cool ideas, I wish it as longer. Slamming into the bats was cool.",
-      "Very fun, wish it was expanded on further.",
-      "Nice entry, the gameplay can get a bit annoying at times because killing enemies is a bit confusiing and not being able to buffer jumps is an unfortunate side effect of the gimmick, not bad though.",
-      "I genuinely liked the mechanics used here, the decoration is acceptable, but in terms of gp it's nice."
-    ],
-    "levelVersion": 1,
-    "updateDate": "4 hours",
-    "objectCount": 4650,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695bfd7463b42f40152f2a03",
-    "levelID": 130872998,
-    "levelName": "Jaj ne",
-    "creators": [
-      "NotDarpy",
-      "",
-      ""
-    ],
-    "discordUsername": "darpy__",
-    "finalScore": 61.1,
-    "placement": 20,
-    "judgeScores": [
-      [
-        "3",
-        "3.5",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "3.5",
-        "3",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        "1",
-        "3",
-        "2.5"
-      ],
-      [
-        "3.5",
-        "2.5",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "2",
-        "1",
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool gimmick",
-      "Really cool. The force from the orbs can be inconsistent, but overall good gameplay and deco.",
-      "Creative and well put together",
-      "Nice entry, the gameplay was pretty fun.",
-      "Very fun, it's not something I haven't seen before, but it's still a good job."
-    ],
-    "levelVersion": 1,
-    "updateDate": "24 minutes",
-    "objectCount": 15306,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c1483b631c223fa1444dc",
-    "levelID": 130879706,
-    "levelName": "Spider Smash",
-    "creators": [
-      "panap",
-      "",
-      ""
-    ],
-    "discordUsername": "panap",
-    "finalScore": 63.8,
-    "placement": 15,
-    "judgeScores": [
-      [
-        "2",
-        "3",
-        "1",
-        "2.5",
-        "1"
-      ],
-      [
-        "4",
-        "3.5",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "4",
-        "1",
-        "2.5",
-        "2"
-      ],
-      [
-        "4",
-        "3.5",
-        "1",
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Cool gimmick but there should really be a checkpoint after every puzzle. Having to re-do puzzles after already solving them is really annoying.",
-      "Good puzzles and good gimmick. Fun level!",
-      "",
-      "Fun level, deco can improved a bit and the gameplay can get a bit annoying in some areas.",
-      "I have rarely seen this type of mechanic implemented in this way, quite entertaining overall!"
-    ],
-    "levelVersion": 1,
-    "updateDate": "2 minutes",
-    "objectCount": 25432,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "690c1cf7c210eb34e0e00c32",
-    "levelID": 127728736,
-    "levelName": "Waybeam",
-    "creators": [
-      "YESEvoi",
-      "GHHH",
-      "Cironix"
-    ],
-    "discordUsername": "yesevoi",
-    "judgeScores": [
-      [
-        "2.9",
-        "4.5",
-        "4",
-        "4",
-        "2"
-      ],
-      [
-        "3",
-        "4.25",
-        "4",
-        "3.75",
-        "3"
-      ],
-      [
-        "4",
-        "4",
-        "4",
-        "3.5",
-        "4"
-      ],
-      [
-        "0",
-        "3",
-        "4",
-        "2.5",
-        "2.5"
-      ],
-      [
-        "3",
-        "3",
-        "3.5",
-        "2.5",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Awesome gimmick, gameplay score would be higher if not for the balancing being a bit subpar",
-      "takes a while to get used to the controls. three very well decorated parts. lengthy and cool.",
-      "Amazing stuff with some very minor bugs, I have basically no critiques here.",
-      "Really neat and fun idea, unfortunately there are a lot major skips, especially in the first part of the level that allow you to skip the entire section, because of that I scored the gameplay significantly lower, still neat though",
-      "I'm not really good at this kind of mechanics, but overall it's good def"
-    ],
-    "levelVersion": 1,
-    "updateDate": "2 days",
-    "objectCount": 29423,
-    "jamNumber": 1,
-    "updateRestricted": 1,
-    "finalScore": 61.55,
-    "placement": 9,
-    "showcase": "ma39aCW51V8"
-  },
-  {
-    "_id": "695c414b038bc2bf6ee0b44e",
-    "levelID": 130890268,
-    "levelName": "Geometry Workshop",
-    "creators": [
-      "Arcadiac",
-      "",
-      ""
-    ],
-    "discordUsername": "arcadiacmaniac",
-    "finalScore": 85.2,
-    "placement": 2,
-    "judgeScores": [
-      [
-        "4.5",
-        "5",
-        "2",
-        "4.5",
-        "4"
-      ],
-      [
-        "4.5",
-        "5",
-        "2",
-        "3",
-        "4"
-      ],
-      [
-        "4.5",
-        "4",
-        "2",
-        "4",
-        "4"
-      ],
-      [
-        "4.5",
-        "5",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "4.5",
-        "5",
-        "2",
-        "4",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Incredible.",
-      "Ok yeah this is pretty cool.",
-      "",
-      "Very good entry, loved the puzzle solving and coming up with unique ways to clear the levels, excellent work!",
-      "Absolutely creative!"
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 minutes",
-    "objectCount": 55783,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c35485e974b437653e2da",
-    "levelID": 130884516,
-    "levelName": "Infinite Power",
-    "creators": [
-      "k0rdian",
-      "",
-      ""
-    ],
-    "discordUsername": "itskordian",
-    "finalScore": 22.4,
-    "placement": 45,
-    "judgeScores": [
-      [
-        "1",
-        "1",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "1",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "0",
-        "0"
-      ],
-      [
-        "1.5",
-        "0",
-        0,
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "unfinished",
-      "A solid start, hope to see this finished.",
-      "Cool speedrun level that is unfortunately unfinished",
-      "Could be a nice entry if finished.",
-      "Has potential, but I would have liked to see more work put into both the deco and gameplay."
-    ],
-    "levelVersion": 1,
-    "updateDate": "56 minutes",
-    "objectCount": 5665,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "695c4297843828becdb9cd43",
-    "levelID": 130890500,
-    "levelName": "Sacrifice",
-    "creators": [
-      "Astralgi",
-      "",
-      ""
-    ],
-    "discordUsername": "astralgi",
-    "finalScore": 64.3,
-    "placement": 14,
-    "judgeScores": [
-      [
-        "3",
-        "4",
-        "1",
-        "3.5",
-        "2"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "1",
-        "4",
-        "3"
-      ],
-      [
-        "3",
-        "3.5",
-        "1",
-        "3",
-        "2"
-      ],
-      [
-        "4",
-        "4",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "2",
-        "1",
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Neat, feels a little short though.",
-      "Looks really good, and plays good too.",
-      "",
-      "Great entry, really enjoyed the gimmick of this one",
-      "The atmosphere is phenomenal."
-    ],
-    "levelVersion": 1,
-    "updateDate": "5 minutes",
-    "objectCount": 15766,
-    "jamNumber": 2,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "6a08efb6dc36c273e8d61b9a",
     "levelID": 140522459,
     "levelName": "factory attack",
@@ -5728,69 +1507,6 @@ db = [
     "levelVersion": 1,
     "updateDate": "20 minutes",
     "objectCount": 15209,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a08f592dc36c273e8d61b9d",
-    "levelID": 140509153,
-    "levelName": "HIDRAULIC PACMAN",
-    "creators": [
-      "HYPERTR0LLER",
-      "",
-      ""
-    ],
-    "discordUsername": "hypertr0ller",
-    "finalScore": 44.95,
-    "placement": 35,
-    "judgeScores": [
-      [
-        "3.5",
-        "3.5",
-        0,
-        "2.5",
-        "2"
-      ],
-      [
-        "1",
-        "2.5",
-        0,
-        "2.25",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2",
-        "1.5",
-        0,
-        "2",
-        "1.5"
-      ]
-    ],
-    "judgeComments": [
-      "Very unique idea for a clicker game, unfortunately gets stale very quickly.",
-      "Usual clicker game but plays as you'd expect. No problems.",
-      "Funky tycoon with an interesting gameplay mechanic",
-      "Really fun idea. Just a bit tedious, particularly near the end.",
-      "Didn’t expect a combination of Pac-Man with the current theme of this Jam… very interesting"
-    ],
-    "levelVersion": 4,
-    "updateDate": "3 hours",
-    "objectCount": 1528,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
@@ -5985,447 +1701,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "6a0a1a33aac7d00c87c409ed",
-    "levelID": 140598066,
-    "levelName": "force and demand",
-    "creators": [
-      "sourlimescore",
-      "",
-      ""
-    ],
-    "discordUsername": "speedar435",
-    "finalScore": 45.9,
-    "placement": 31,
-    "judgeScores": [
-      [
-        "3",
-        "2.5",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2.25",
-        "2.5",
-        0,
-        "2",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "2",
-        "1.5",
-        0,
-        "1.5",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Would feel way better if the steam particles weren't invisible 80% of the time. Feels very unfair because of it.",
-      "cool concept! I wish the timed section had an on screen timer, and that the levers to open the doors were more clear.",
-      "Relatively fun level with a pretty solid gimmick.",
-      "Pretty fun! I think the steam lingers for a bit longer than expected and the hitbox is also a bit larger than expected but it was overall a fun level, I enjoyed it!",
-      "Really enjoyable overall, though I don’t really see it as a Harder 7 personally."
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 hour",
-    "objectCount": 7152,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0a1a6ff0c18265b5ea47d1",
-    "levelID": 140572275,
-    "levelName": "Cloud Harbour",
-    "creators": [
-      "LeonXSTP",
-      "",
-      ""
-    ],
-    "discordUsername": "leonxstp",
-    "finalScore": 49.15,
-    "placement": 29,
-    "judgeScores": [
-      [
-        "3.5",
-        "3",
-        0,
-        "4",
-        "2"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "3.25",
-        "2"
-      ],
-      [
-        "3",
-        "3.5",
-        0,
-        "3",
-        "2"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "3",
-        "1"
-      ],
-      [
-        "3",
-        "2",
-        0,
-        "2.5",
-        "2.5"
-      ]
-    ],
-    "judgeComments": [
-      "Would benefit a lot from some checkpoints in my opinion, especially after the tutorial section.",
-      "very awesome deco. The gimmick was a bit confusing to me.",
-      "Solid gimmick, strong visuals.",
-      "I like the idea but having three propellers that all serve different functions while looking very similar is a bit confusing and leads to some sections not feeling very intuitive.",
-      "I would’ve liked to see more variety in the deco, but everything else feels really fresh."
-    ],
-    "levelVersion": 1,
-    "updateDate": "6 hours",
-    "objectCount": 5843,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0a1a70f0c18265b5ea47d4",
-    "levelID": 140494121,
-    "levelName": "WHIZKID ADVENTURES",
-    "creators": [
-      "hoxxx",
-      "",
-      ""
-    ],
-    "discordUsername": "",
-    "finalScore": 20.3,
-    "placement": 52,
-    "judgeScores": [
-      [
-        "1",
-        "1",
-        0,
-        "1",
-        "4"
-      ],
-      [
-        "1",
-        "2",
-        0,
-        "1.5",
-        "3"
-      ],
-      [
-        "1",
-        "1",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "1.5",
-        "2",
-        0,
-        "1",
-        "1"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "0",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "this is really funny",
-      "hell yeah brother",
-      "Interesting premise for a tycoon but a little too basic.",
-      "It gave me a laugh",
-      "Not really a fan"
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 day",
-    "objectCount": 3062,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0a1a72f0c18265b5ea47d7",
-    "levelID": 140593925,
-    "levelName": "Pressure Roomslop",
-    "creators": [
-      "Kalash99Kpc",
-      "",
-      ""
-    ],
-    "discordUsername": "kalash99k_yes_its_me",
-    "finalScore": 34.7,
-    "placement": 43,
-    "judgeScores": [
-      [
-        "3",
-        "2",
-        0,
-        "2.5",
-        "2"
-      ],
-      [
-        "2",
-        "2.25",
-        0,
-        "2",
-        "2"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "2.5",
-        "1"
-      ],
-      [
-        "2.5",
-        "2",
-        0,
-        "2",
-        "2"
-      ],
-      [
-        "2",
-        "0",
-        0,
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "pressure roomslop",
-      "solid. I wish it had some color or deco changes but overall cool ideas.",
-      "Regular room plat with loose correlation to the theme",
-      "Fairly fun, the plates in room 9 should be fixed so it does not automatically kill you for standing still too long. Nice ideas though.",
-      "Interesting ideas despite being a room level, but it doesn’t really stand out much beyond the decoration and gimmicks."
-    ],
-    "levelVersion": 2,
-    "updateDate": "1 hour",
-    "objectCount": 3572,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0a1a77f0c18265b5ea47da",
-    "levelID": 140596053,
-    "levelName": "Thalassionaire",
-    "creators": [
-      "robotnipper",
-      "",
-      ""
-    ],
-    "discordUsername": "robotnipper",
-    "finalScore": 67.3,
-    "placement": 10,
-    "judgeScores": [
-      [
-        "4",
-        "4.5",
-        "1",
-        "4",
-        "4"
-      ],
-      [
-        "3",
-        "3",
-        "1",
-        "4",
-        "3"
-      ],
-      [
-        "3.5",
-        "2.5",
-        "1",
-        "3.5",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        "1",
-        "3.5",
-        "4"
-      ],
-      [
-        "3",
-        "3",
-        "1",
-        "3.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Very fun tycoon/clicker level, just feel like some of the UI could use a bit more contrast.",
-      "awesome! a bit confuising at the start but quickly learnable. really awesome unique art style.",
-      "Fun flashy clicker game",
-      "Very fun tycoon level. Having to travel between several points on different layers of the ocean break up the monotonous feeling a lot of tycoon levels have, the art style is also fantastic.",
-      "This is genuinely really good in terms of subtheme implementation, gameplay, and decoration. Really creative overall!"
-    ],
-    "levelVersion": 1,
-    "updateDate": "1 hour",
-    "objectCount": 14362,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "PuNbCqs1wZ8"
-  },
-  {
-    "_id": "6a0a4123f0c18265b5ea47e1",
-    "levelID": 140613072,
-    "levelName": "Mythical Seal Cave",
-    "creators": [
-      "Weegio",
-      "",
-      ""
-    ],
-    "discordUsername": "weegio",
-    "finalScore": 32.3,
-    "placement": 44,
-    "judgeScores": [
-      [
-        "3",
-        "3",
-        0,
-        "2",
-        "2"
-      ],
-      [
-        "1.5",
-        "1.5",
-        0,
-        "1.5",
-        "1"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "1.5",
-        "1",
-        0,
-        "1",
-        "0"
-      ]
-    ],
-    "judgeComments": [
-      "Cool classic platforming level, colors could use some work in my opinion though. Also wish the outside water gimmick was used a bit more.",
-      "seals :)",
-      "Interesting level with some cool basic mechanics.",
-      "The pressure gauge feels a bit like a glorified timer. I think having some way to regain durability or lose it would make it feel a bit more interactive rather than just being a timed level.",
-      "Decent level overall, but it doesn’t really stand out much to me in terms of gameplay and deco."
-    ],
-    "levelVersion": 1,
-    "updateDate": "23 minutes",
-    "objectCount": 12294,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "v81znrgUDOM"
-  },
-  {
-    "_id": "6a0a8fa7f0c18265b5ea47e4",
-    "levelID": 140629142,
-    "levelName": "A meowty Rescue",
-    "creators": [
-      "leoalas2011",
-      "",
-      ""
-    ],
-    "discordUsername": "leoalas2011",
-    "finalScore": 36.85,
-    "placement": 41,
-    "judgeScores": [
-      [
-        "2.5",
-        "2",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "1.5",
-        "2",
-        "2",
-        "2.25",
-        "2"
-      ],
-      [
-        "2",
-        "1.5",
-        "2",
-        "1.5",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        "2",
-        "1.5",
-        "1.5"
-      ]
-    ],
-    "judgeComments": [
-      "could've been a little longer in my opinion",
-      "saved the cat first try lets go",
-      "Neat speedrun level",
-      "Cute level. Could use a bit more in the decoration department but not bad.",
-      "To be fair, I enjoyed it quite a bit, although a few sections were a little tedious."
-    ],
-    "levelVersion": 1,
-    "updateDate": "12 minutes",
-    "objectCount": 1327,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "k20ZKPE184Y"
-  },
-  {
     "_id": "6a0a9457f0c18265b5ea47e7",
     "levelID": 140627769,
     "levelName": "NAVAL CRUSHER",
@@ -6552,132 +1827,6 @@ db = [
     "showcase": "dmt7WBMdems"
   },
   {
-    "_id": "6a0a9907f0c18265b5ea47ed",
-    "levelID": 140630049,
-    "levelName": "COMPRESSOR",
-    "creators": [
-      "ThiKn",
-      "",
-      ""
-    ],
-    "discordUsername": "thikngd",
-    "finalScore": 82.8,
-    "placement": 2,
-    "judgeScores": [
-      [
-        "5",
-        "5",
-        "2",
-        "4.5",
-        "4"
-      ],
-      [
-        "3.5",
-        "4",
-        "2",
-        "3",
-        "4"
-      ],
-      [
-        "3.5",
-        "4.5",
-        "2",
-        "3.5",
-        "4"
-      ],
-      [
-        "4.5",
-        "5",
-        "2",
-        "4",
-        "5"
-      ],
-      [
-        "4.5",
-        "5",
-        "2",
-        "4.5",
-        "4.5"
-      ]
-    ],
-    "judgeComments": [
-      "VERY good puzzle design and gimmick, well done.",
-      "very fun + very well made!",
-      "Phenomenal gimmick, interesting gameplay with slight flaws but decent decoration.",
-      "Fantastic gimmick that's entirely original. Amazing level and interpretation of the theme",
-      "Not much to say about the level overall that hasn’t already been said, genuinely excellent work!"
-    ],
-    "levelVersion": 2,
-    "updateDate": "19 minutes",
-    "objectCount": 12858,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "AJc7lPa2oQM"
-  },
-  {
-    "_id": "6a0a9a34f0c18265b5ea47f0",
-    "levelID": 140630185,
-    "levelName": "Rateguessr",
-    "creators": [
-      "o0py",
-      "",
-      ""
-    ],
-    "discordUsername": "0gerpon",
-    "finalScore": 54.9,
-    "placement": 23,
-    "judgeScores": [
-      [
-        "3",
-        "5",
-        0,
-        "2.5",
-        "2"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "2.5",
-        "3"
-      ],
-      [
-        "3",
-        "4",
-        0,
-        "3",
-        "3.5"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "3",
-        "3.5",
-        0,
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Neat idea, just wish it had a little bit more time and was randomized instead of being pure muscle memory.",
-      "I wish it was randomized. fun concept!",
-      "Pretty fun stuff, but lacks randomisation, making it a little repetitive.",
-      "Pretty tight time constraint and level requirement. the level relies a bit too much on knowledge of some slightly more obscure levels, but a pretty cool idea!",
-      "Genuinely a really good idea."
-    ],
-    "levelVersion": 1,
-    "updateDate": "22 minutes",
-    "objectCount": 2568,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "GVpem4VOI_w"
-  },
-  {
     "_id": "6a0ab404f0c18265b5ea47f3",
     "levelID": 140633451,
     "levelName": "Second shift",
@@ -6741,130 +1890,1831 @@ db = [
     "showcase": "40NLZ63Qxzs"
   },
   {
-    "_id": "6a0ae411f0c18265b5ea47f9",
-    "levelID": 140638935,
-    "levelName": "Under Pressure",
+    "_id": "6a0b23f2f0c18265b5ea4808",
+    "levelID": 140650085,
+    "levelName": "waterloo",
     "creators": [
-      "Tro6",
+      "smirkymyjens",
       "",
       ""
     ],
-    "discordUsername": "tro05",
-    "finalScore": 64.1,
-    "placement": 14,
+    "discordUsername": "smirkymyjens",
+    "finalScore": 50.4,
+    "placement": 27,
     "judgeScores": [
       [
         "2",
-        "2.5",
-        "3",
         "4",
-        "2.5"
-      ],
-      [
+        0,
         "4",
-        "3",
-        "3",
-        "3",
-        "3"
+        "2"
       ],
       [
-        "3.5",
-        "3.5",
-        "3",
-        "3.5",
-        "3"
-      ],
-      [
-        "3",
-        "3.5",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "2.5",
         "2",
+        "4.25",
+        0,
+        "3.5",
+        "3"
+      ],
+      [
         "3",
         "3",
-        "2.5"
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "2",
+        "2",
+        0,
+        "3",
+        "2"
       ]
     ],
     "judgeComments": [
-      "Some parts feel a little bit hard to see/read, other than that cool level.",
-      "awesome for a first plat. has really good tension and pressure. not a massive fan of how zoomed the camera at the end is.",
-      "Strong platforming gameplay with a decent gimmick and fun routing.",
-      "Pretty fun entry! Nice theming too.",
-      "The atmosphere in this level is definitely solid."
+      "Very funny but unfortunately the controls feel very unresponsive and annoying to use.",
+      "such a vibe. gameplay isn't anything crazy but the atmosphere is really really good.",
+      "Fascinating gameplay and premise, very unique.",
+      "It is simply a vibe",
+      "The atmosphere is definitely the strongest aspect of the level here, very interesting visually."
     ],
     "levelVersion": 1,
-    "updateDate": "6 minutes",
-    "objectCount": 32948,
+    "updateDate": "9 minutes",
+    "objectCount": 3859,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
   },
   {
-    "_id": "6a0aee9df0c18265b5ea47fc",
-    "levelID": 140640347,
-    "levelName": "Beneath The Surface",
+    "_id": "6a0b6f99f0c18265b5ea4823",
+    "levelID": 140606325,
+    "levelName": "lost mind",
     "creators": [
-      "Yestezz",
-      "Cavewater",
+      "2ItalianCats",
+      "",
       ""
     ],
-    "discordUsername": "yestez",
-    "finalScore": 30.15,
-    "placement": 49,
+    "discordUsername": "2ItalianCats",
+    "finalScore": 61.7,
+    "placement": 15,
     "judgeScores": [
       [
-        "1",
+        "3",
+        "4.5",
+        0,
+        "2.5",
+        "3"
+      ],
+      [
+        "3.5",
+        "3",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "3.5",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "4",
+        0,
+        "2.5",
+        "3.5"
+      ]
+    ],
+    "judgeComments": [
+      "Very good atmosphere.",
+      "very cool progression, enjoyed playing through this quite a bit.",
+      "Nicely done, no complaints.",
+      "Nice entry, wish it was longer!",
+      "Very creative in every aspect, especially with the coin routes."
+    ],
+    "levelVersion": 6,
+    "updateDate": "21 minutes",
+    "objectCount": 10588,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "_1l9KyFwR0c"
+  },
+  {
+    "_id": "6a0b7e2b8da3e93e28777da7",
+    "levelID": 140671353,
+    "levelName": "flow",
+    "creators": [
+      "skyeboxuwu",
+      "",
+      ""
+    ],
+    "discordUsername": "skyebox_",
+    "finalScore": 76.3,
+    "placement": 5,
+    "judgeScores": [
+      [
+        "4",
+        "3.5",
+        "3",
+        "4",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "3.5",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "3.5",
+        "3",
+        "3.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Big fan of the level design here, just wish the compression/turning down pressure gimmick was experimented with a little bit more.",
+      "wow this is actually awesome. no notes. ok maybe make the water sounds only play when water is on screen.",
+      "Interesting visuals and fun gameplay.",
+      "Very enjoyable, really like the gameplay in this one!",
+      "This is super cool and creative."
+    ],
+    "levelVersion": 1,
+    "updateDate": "8 minutes",
+    "objectCount": 38308,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b86688da3e93e28777dbc",
+    "levelID": 140673159,
+    "levelName": "Another System",
+    "creators": [
+      "Tryd3nt",
+      "",
+      ""
+    ],
+    "discordUsername": "tryd3ntt_",
+    "finalScore": 38.25,
+    "placement": 39,
+    "judgeScores": [
+      [
+        "2.5",
+        "3.5",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "1.75",
+        "3"
+      ],
+      [
+        "2",
         "2",
         0,
         "1.5",
+        "0.5"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Cool ideas, unfortunately deco seems to be a bit unfinished.",
+      "actually awesome. unpolished but has a ton of cool ideas. huge fan of this, especially as a first level.",
+      "Interesting start but feels very incomplete.",
+      "Some neat ideas here, but needs a lot of polishing.",
+      "Interesting ideas, but I would’ve liked to see more work put into the deco."
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 minutes",
+    "objectCount": 5854,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b8b178da3e93e28777dc2",
+    "levelID": 140674036,
+    "levelName": "YouHave120Sec",
+    "creators": [
+      "GabriV4",
+      "",
+      ""
+    ],
+    "discordUsername": "gabriv4",
+    "finalScore": 58.65,
+    "placement": 19,
+    "judgeScores": [
+      [
+        "3",
+        "4",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "3.5",
+        "2",
+        "3.25",
+        "3"
+      ],
+      [
+        "3.5",
+        "3",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "3.5",
+        "2",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "2.5",
+        "2",
+        "3",
+        "2.5"
+      ]
+    ],
+    "judgeComments": [
+      "Funny idea, pretty good execution.",
+      "enjoyable! cool atmosphere.",
+      "",
+      "Not bad, the end trigger running away is funny.",
+      "This is creative and visually looks very polished, good work."
+    ],
+    "levelVersion": 1,
+    "updateDate": "11 minutes",
+    "objectCount": 23527,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b8df1470c08db94961cbd",
+    "levelID": 140674276,
+    "levelName": "GET PIPED",
+    "creators": [
+      "Artiimann",
+      "ilxyz",
+      "cabriX09"
+    ],
+    "discordUsername": "ilxyz_gd",
+    "finalScore": 34.9,
+    "placement": 42,
+    "judgeScores": [
+      [
+        "2",
+        "2",
+        0,
+        "3.5",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "2.5",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        0,
+        "2.5",
+        "0.5"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "1.5",
+        "1.5",
+        0,
+        "1.5",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Neat theming, unfortunately very short and the gameplay is a bit awkward to play.",
+      "deco looks awesome, and this has some cool ideas.",
+      "Interesting but feels a little incoherent and incomplete.",
+      "A bit short but some nice ideas.",
+      "Quite confusing overall, but has creative ideas."
+    ],
+    "levelVersion": 1,
+    "updateDate": "17 minutes",
+    "objectCount": 4931,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cef2cbd6642fddad7d7",
+    "levelID": 127703627,
+    "levelName": "CAR FILLED JANK",
+    "creators": [
+      "fortayy",
+      "",
+      ""
+    ],
+    "discordUsername": "fortayy",
+    "judgeScores": [
+      [
+        "2",
+        "3",
+        "3",
+        "1",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        "3",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2.5",
+        "2.5",
         "0"
+      ],
+      [
+        "1",
+        "2",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "1.5",
+        "2",
+        "2",
+        "2",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Wish this was finished, has a really cool gimmick.",
+      "cool concept and unique style. seems unfinished but shows potential.",
+      "Pretty creative, and relatively neat, but the gameplay is a little bit 'jank', which may have been intentional given the name",
+      "Has unique ideas but doesn't execute them that well",
+      "Creative ideas, but I'd have liked to see more dynamism in the decoration"
+    ],
+    "levelVersion": 4,
+    "updateDate": "1 day",
+    "objectCount": 6496,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 40.4,
+    "placement": 23,
+    "showcase": ""
+  },
+  {
+    "_id": "695bddc8a6a746a9b2e71846",
+    "levelID": 130846789,
+    "levelName": "Staff Training Cours",
+    "creators": [
+      "MiceEatCheese",
+      "",
+      ""
+    ],
+    "discordUsername": "ditchedmachine",
+    "finalScore": 59.6,
+    "placement": 21,
+    "judgeScores": [
+      [
+        "4",
+        "5",
+        "2",
+        "3.5",
+        "3"
+      ],
+      [
+        "2.25",
+        "3",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "4",
+        "2",
+        "3",
+        "0"
+      ],
+      [
+        "2.5",
+        "2.5",
+        "2",
+        "2.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "very funny, could use some balancing though.",
+      "It can be hard to line up dashes and also land on the guys but overall a cool idea executed well. Excellent metaphors.",
+      "Creative concept.",
+      "I love the aesthetic and the idea of this level but the gamplay is holding it back for me, it can be very confusing and inconsistent at times",
+      "A bit difficult to understand at first time, but once you get the hang of it, becomes very easy to understand."
+    ],
+    "levelVersion": 3,
+    "updateDate": "5 minutes",
+    "objectCount": 14057,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c353f5e974b437653e2ce",
+    "levelID": 130883200,
+    "levelName": "Shiver King",
+    "creators": [
+      "carrotdrizzle",
+      "",
+      ""
+    ],
+    "discordUsername": "carrotdrizzle",
+    "finalScore": 39.3,
+    "placement": 41,
+    "judgeScores": [
+      [
+        "2.5",
+        "3",
+        0,
+        "1.5",
+        "2"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "1.5",
+        "1"
+      ],
+      [
+        "2.5",
+        "2.5",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        0,
+        "2",
+        "1"
       ],
       [
         "2",
         "1.5",
         0,
-        "2.25",
+        "1.5",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Neat gimmick, feels very unfinished unfortunately.",
+      "Has some cool ideas, but sadly is unfinished. Has potential to be finished.",
+      "",
+      "Feels a bit unfinished but ther are a lot of nice ideas here. Going into the background was pretty cool.",
+      "Not bad, although I would have liked more detail in the decoration and theme."
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 11105,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091ce82cbd6642fddad7c8",
+    "levelID": 127645285,
+    "levelName": "Gravity Hammer",
+    "creators": [
+      "12345poop",
+      "",
+      ""
+    ],
+    "discordUsername": "12345poop",
+    "judgeScores": [
+      [
+        "1.5",
+        "3.5",
+        "1.5",
+        "1",
+        "4"
+      ],
+      [
+        "1",
+        "3",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "0",
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "I have no idea what I just played, but I think it's cinema?",
+      "I see the vision of this level. enjoyed. buggy at the end sadly.",
+      "Unfortunately doesn't really go by the theming of the contest, I commend the effort though.",
+      "Confusing but the robot was funny",
+      ""
+    ],
+    "levelVersion": 6,
+    "updateDate": "23 hours",
+    "objectCount": 5889,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 22.9,
+    "placement": 35,
+    "showcase": ""
+  },
+  {
+    "_id": "695c429f843828becdb9cd55",
+    "levelID": 130890669,
+    "levelName": "ROYAL FLUSH",
+    "creators": [
+      "niosy",
+      "xdjoa",
+      ""
+    ],
+    "discordUsername": "zjoa",
+    "finalScore": 58.2,
+    "placement": 25,
+    "judgeScores": [
+      [
+        "3",
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "2",
+        "2.5",
+        "3"
+      ],
+      [
+        "3",
+        "4",
+        "2",
+        "3.5",
+        "3.5"
+      ],
+      [
+        "2",
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      [
+        "2.5",
+        "3.5",
+        "2",
+        "2.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Neat ideas but could use a bit more fleshing out",
+      "Very cool concept, but very confusing to understand and has some bugs. This concept has a lot of potential with stuff like picking which cards to keep, etc.",
+      "",
+      "Interesting idea for an entry, can be very confusing what to do and the gameplay is a bit stale with the same few enemies, but neat ideas.",
+      "Quite creative ideas, although it's a bit hard to read due to the small letters."
+    ],
+    "levelVersion": 2,
+    "updateDate": "57 seconds",
+    "objectCount": 9573,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c1500b3cf2e504b892ef6",
+    "levelID": 130879797,
+    "levelName": "VOLITION",
+    "creators": [
+      "mag",
+      "",
+      ""
+    ],
+    "discordUsername": "magboom.",
+    "finalScore": 73.9,
+    "placement": 8,
+    "judgeScores": [
+      [
+        "4",
+        "5",
+        "2",
+        "2.5",
+        "4"
+      ],
+      [
+        "4.75",
+        "4",
+        "2",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "4",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "5",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "3",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Very very cool and unique gimmick.",
+      "Very unique, and very replayable. Did not have any issues.",
+      "",
+      "I enjoyed this a lot but the gameplay can get a bit confusing sometimes, my first playthrough I found myself taking the wrong path and ending up softlocked but still a pretty enjoyable level, very nice concept as well.",
+      "Interesting mechanics and excellent ideas."
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 15956,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b162b04f0cfa21974f05c",
+    "levelID": 130774201,
+    "levelName": "robot power plant",
+    "creators": [
+      "chickennoob3",
+      "",
+      ""
+    ],
+    "discordUsername": "chickennoob3",
+    "finalScore": 22,
+    "placement": 46,
+    "judgeScores": [
+      [
+        "1.5",
+        "2",
+        0,
+        "0.5",
+        "0"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "0.5",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "0",
+        "0"
+      ],
+      [
+        "1.5",
+        "0.5",
+        0,
+        "0",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Cool needle gameplay, not really my thing personally. Colors and object usage needs work.",
+      "I see the vision and I like what you were going for. The needle gameplay was actually pretty fun.",
+      "",
+      "Gameplay was not bad, I wish the lower power on the robot was a gimmick and not a cutscene.",
+      "Interesting idea to use the main theme, but I'm not a big fan of the final result."
+    ],
+    "levelVersion": 1,
+    "updateDate": "18 hours",
+    "objectCount": 967,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091ce62cbd6642fddad7c2",
+    "levelID": 127670091,
+    "levelName": "GRINDRAIL CITY",
+    "creators": [
+      "Chrispbcn",
+      "",
+      ""
+    ],
+    "discordUsername": "baconinatube",
+    "judgeScores": [
+      [
+        "3.6",
+        "4.5",
+        "3",
+        "2.5",
+        "3"
+      ],
+      [
+        "3",
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "4",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "2.5",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        "3",
+        "2",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Really fun gimmick, just wish it was expanded on a little bit more.",
+      "really cool gimmick. could use more checkpoints. enjoyed quite a bit.",
+      "Really solid gimmick, held back by the visuals but a good level regardless.",
+      "Nice gimmick, gameplay can be a bit janky at times however but still fun",
+      "Really cool mechanic, although could have been even better with more dynamism"
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 hours",
+    "objectCount": 2145,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 61,
+    "placement": 11,
+    "showcase": ""
+  },
+  {
+    "_id": "695bddcea6a746a9b2e71852",
+    "levelID": 130866020,
+    "levelName": "painted factory",
+    "creators": [
+      "Leoalas2011",
+      "",
+      ""
+    ],
+    "discordUsername": "leoalas2011",
+    "finalScore": 37.05,
+    "placement": 42,
+    "judgeScores": [
+      [
+        "2",
+        "3",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "1.75",
+        "2"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "0.5",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "1.5",
+        "2",
+        0,
+        "1.5",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Could do with the camera being more zoomed out in some parts. Also the blocks were kind of confusing at first but that might just be me being dumb.",
+      "fun level!",
+      "Strong gameplay and mechanics but held back by the visuals.",
+      "Nice ideas but needs some polishing, gameplay can be a bit annoying and deco needs some work.",
+      "Not a big fan of the gameplay execution."
+    ],
+    "levelVersion": 1,
+    "updateDate": "22 minutes",
+    "objectCount": 6931,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c353e5e974b437653e2cb",
+    "levelID": 130880238,
+    "levelName": "ExplodaBomb",
+    "creators": [
+      "cardiogrammar",
+      "",
+      ""
+    ],
+    "discordUsername": "oliversveryverytrustableaccount",
+    "finalScore": 59.1,
+    "placement": 22,
+    "judgeScores": [
+      [
+        "3",
+        "3.5",
+        "1",
+        "2.5",
+        "2"
+      ],
+      [
+        "3.5",
+        "4",
+        "1",
+        "2.5",
+        "3"
+      ],
+      [
+        "3",
+        "3",
+        "1",
+        "2.5",
+        "1.5"
+      ],
+      [
+        "3",
+        "3",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "2.5",
+        "1",
+        "2.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool gimmick, wish the hitbox on the explosion was a bit more clear",
+      "Very enjoyable. I found it clear as what to do. Actually decent difficulty curve as well imo.",
+      "Relatively simple but effective.",
+      "Nice level, I enjoyed the gimmick, wish it was explored a bit further.",
+      "Bomberman mode"
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 hours",
+    "objectCount": 2250,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b162e04f0cfa21974f062",
+    "levelID": 130817700,
+    "levelName": "lit by battery",
+    "creators": [
+      "MatejWGD",
+      "",
+      ""
+    ],
+    "discordUsername": "matej._j",
+    "finalScore": 57,
+    "placement": 26,
+    "judgeScores": [
+      [
+        "3",
+        "2.5",
+        0,
+        "3",
+        "1"
+      ],
+      [
+        "4.25",
+        "4",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "3",
+        0,
+        "3.5",
+        "2.5"
+      ],
+      [
+        "4",
+        "2",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "2.5",
+        0,
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Fun, could benefit from having some more checkpoints though in my opinion. Also adding p2 controls for a minimap isn't worth the tradeoff.",
+      "Really fun level. Cool to figure out where to go, and very unique gimmick.",
+      "Well put together",
+      "Pretty nice entry, the gimmick was one I had seen before but it was executed fairly well.",
+      "I've seen this concept before, but it definitely has creativity."
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 12783,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cf92cbd6642fddad7ec",
+    "levelID": 127719354,
+    "levelName": "Food For Thought",
+    "creators": [
+      "TNTking531",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "judgeScores": [
+      [
+        "3",
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      [
+        "4.5",
+        "4",
+        "2",
+        "4.67",
+        "4"
+      ],
+      [
+        "4",
+        "2",
+        "3",
+        "4",
+        "3"
+      ],
+      [
+        "3",
+        "2",
+        "1",
+        "4",
+        "2"
+      ],
+      [
+        "4",
+        "2.5",
+        "3",
+        "3",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Wish the gimmicks were worked into the theme a little bit more. Also would be nice to have more original gimmicks rather than reusing old ones.",
+      "the fantastic deco we all know and love? and love? we all know and love? no gameplay issues, amazing atmosphere. only pitfall is the loose theme.",
+      "Good stuff, decoratively and gameplay wise. Could benefit from more originality in the gimmicks though.",
+      "Nice celeste themed level, difficulty was a bit inconsistent between checkpoints",
+      "The atmosphere is phenomenal, I loved the work put into the decoration."
+    ],
+    "levelVersion": 1,
+    "updateDate": "13 hours",
+    "objectCount": 13480,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 63.568,
+    "placement": 5,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cff2cbd6642fddad7f8",
+    "levelID": 127727708,
+    "levelName": "Stardash tunnels",
+    "creators": [
+      "Taguo",
+      "",
+      ""
+    ],
+    "discordUsername": "taguocintam",
+    "judgeScores": [
+      [
+        "2",
+        "2",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "2",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "2.5",
+        "3",
+        "1",
+        "0",
+        "2.5"
+      ],
+      [
+        "2.5",
+        "1",
+        "2",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Fun gimmick unfortunately really held back by poor balancing and confusing gameplay. Also the custom orbs make it way more confusing than it needs to be in my opinion, coloring regular dash orbs probably would have worked better.",
+      "cool orb concepts.",
+      "Cool dash orb mechanics, just needs a bit more fluid gameplay and some better visuals.",
+      "Pretty fun gameplay once you figure things out although it can be a it unbalanced, deco could also use some work.",
+      "I saw this concept at qalli's level. The result is interesting, but I'd have worked more on the decoration"
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 hours",
+    "objectCount": 7328,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 38.5,
+    "placement": 25,
+    "showcase": ""
+  },
+  {
+    "_id": "695b162f04f0cfa21974f065",
+    "levelID": 130818881,
+    "levelName": "what a heavy feeling",
+    "creators": [
+      "2ItalianCats",
+      "",
+      ""
+    ],
+    "discordUsername": "2ItalianCats",
+    "finalScore": 47.7,
+    "placement": 37,
+    "judgeScores": [
+      [
+        "3",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "2.5",
+        "3"
+      ],
+      [
+        "3",
+        "2",
+        0,
+        "2.5",
+        "1"
+      ],
+      [
+        "3",
+        "1",
+        0,
+        "2.5",
+        "1"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Neat level, definitely too hard for 9 moons though.",
+      "Very cool ideas. I think it should be a little more clear where to go at times. Cool style. Also turn attempt counter off please lol.",
+      "Interesting ideas, would be nice to see some kind of gameplay gimmick, but I do like the reversal section.",
+      "Not bad, sometimes a bit vague, and theming could be a bit more integrated",
+      "Very good way to apply the main theme. I'm not a big fan of the atmosphere, but the rest is decent."
+    ],
+    "levelVersion": 2,
+    "updateDate": "2 hours",
+    "objectCount": 10593,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c72e191453b2a14c74e83",
+    "levelID": 130884037,
+    "levelName": "PRSRV",
+    "creators": [
+      "LongNub",
+      "",
+      ""
+    ],
+    "discordUsername": "longnub",
+    "finalScore": 58.25,
+    "placement": 24,
+    "judgeScores": [
+      [
+        "3",
+        "2.5",
+        "2",
+        "2.5",
+        "1"
+      ],
+      [
+        "3",
+        "3",
+        "2",
+        "2.75",
+        "2"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "3.5",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "2.5",
+        "2",
+        "2.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool idea and good execution, could use some better balancing though. Also the solid blocks being on different parallax layers is really disorienting",
+      "Fun level, but a bit buggy (softlocked on the code part a few times).",
+      "",
+      "Neat level, there is a bug that allows the player to do all of the units at the end at once making it significantly easier, still a cool level though.",
+      "I would have loved more elements in terms of decoration and the main theme, but I found it fun."
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 20001,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c3b377f325ecd7ad0940e",
+    "levelID": 130887287,
+    "levelName": "tears in the snow",
+    "creators": [
+      "NoLifeSadly",
+      "",
+      ""
+    ],
+    "discordUsername": "NoLifeSadly",
+    "finalScore": 50.95,
+    "placement": 33,
+    "judgeScores": [
+      [
+        "3.5",
+        "2.5",
+        0,
+        "4",
+        "3"
+      ],
+      [
+        "4",
+        "2",
+        0,
+        "3.25",
+        "3"
+      ],
+      [
+        "3",
+        "2.5",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "3",
         "2"
       ],
       [
         "2.5",
         "2",
         0,
-        "2.5",
-        "1"
-      ],
-      [
-        "2.5",
-        "0",
-        0,
         "2",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Fun gimmick, ships might be a bit unbalanced though",
+      "I found this very fun. The fast ship is difficult at first but gets consistent. I wish there were more wall jumps between the ships to break it up, as towards the end the level felt like only ship.",
+      "",
+      "Fun ideas, the ship timing was a bit tight and the double jump seems to have broken near the end but still neat.",
+      "Has some very entertaining sections, as well as others that are somewhat uncomfortable to play."
+    ],
+    "levelVersion": 1,
+    "updateDate": "35 minutes",
+    "objectCount": 6399,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695bfd7463b42f40152f2a03",
+    "levelID": 130872998,
+    "levelName": "Jaj ne",
+    "creators": [
+      "NotDarpy",
+      "",
+      ""
+    ],
+    "discordUsername": "darpy__",
+    "finalScore": 61.1,
+    "placement": 20,
+    "judgeScores": [
+      [
+        "3",
+        "3.5",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "3.5",
+        "3",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        "1",
+        "3",
+        "2.5"
+      ],
+      [
+        "3.5",
+        "2.5",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "2",
+        "1",
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool gimmick",
+      "Really cool. The force from the orbs can be inconsistent, but overall good gameplay and deco.",
+      "Creative and well put together",
+      "Nice entry, the gameplay was pretty fun.",
+      "Very fun, it's not something I haven't seen before, but it's still a good job."
+    ],
+    "levelVersion": 1,
+    "updateDate": "24 minutes",
+    "objectCount": 15306,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "690c1cf7c210eb34e0e00c32",
+    "levelID": 127728736,
+    "levelName": "Waybeam",
+    "creators": [
+      "YESEvoi",
+      "GHHH",
+      "Cironix"
+    ],
+    "discordUsername": "yesevoi",
+    "judgeScores": [
+      [
+        "2.9",
+        "4.5",
+        "4",
+        "4",
+        "2"
+      ],
+      [
+        "3",
+        "4.25",
+        "4",
+        "3.75",
+        "3"
+      ],
+      [
+        "4",
+        "4",
+        "4",
+        "3.5",
+        "4"
+      ],
+      [
+        "0",
+        "3",
+        "4",
+        "2.5",
+        "2.5"
+      ],
+      [
+        "3",
+        "3",
+        "3.5",
+        "2.5",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Awesome gimmick, gameplay score would be higher if not for the balancing being a bit subpar",
+      "takes a while to get used to the controls. three very well decorated parts. lengthy and cool.",
+      "Amazing stuff with some very minor bugs, I have basically no critiques here.",
+      "Really neat and fun idea, unfortunately there are a lot major skips, especially in the first part of the level that allow you to skip the entire section, because of that I scored the gameplay significantly lower, still neat though",
+      "I'm not really good at this kind of mechanics, but overall it's good def"
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 days",
+    "objectCount": 29423,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 61.55,
+    "placement": 9,
+    "showcase": "ma39aCW51V8"
+  },
+  {
+    "_id": "695c414b038bc2bf6ee0b44e",
+    "levelID": 130890268,
+    "levelName": "Geometry Workshop",
+    "creators": [
+      "Arcadiac",
+      "",
+      ""
+    ],
+    "discordUsername": "arcadiacmaniac",
+    "finalScore": 85.2,
+    "placement": 2,
+    "judgeScores": [
+      [
+        "4.5",
+        "5",
+        "2",
+        "4.5",
+        "4"
+      ],
+      [
+        "4.5",
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      [
+        "4.5",
+        "4",
+        "2",
+        "4",
+        "4"
+      ],
+      [
+        "4.5",
+        "5",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "4.5",
+        "5",
+        "2",
+        "4",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Incredible.",
+      "Ok yeah this is pretty cool.",
+      "",
+      "Very good entry, loved the puzzle solving and coming up with unique ways to clear the levels, excellent work!",
+      "Absolutely creative!"
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 55783,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c35485e974b437653e2da",
+    "levelID": 130884516,
+    "levelName": "Infinite Power",
+    "creators": [
+      "k0rdian",
+      "",
+      ""
+    ],
+    "discordUsername": "itskordian",
+    "finalScore": 22.4,
+    "placement": 45,
+    "judgeScores": [
+      [
+        "1",
+        "1",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "1",
         "1"
       ],
       [
+        "2",
+        "2",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "0",
+        "0"
+      ],
+      [
         "1.5",
-        "1.5",
+        "0",
         0,
         "1",
         "1"
       ]
     ],
     "judgeComments": [
-      "Way too unforgiving to learn, especially with no practice mode.",
-      "I wish this had some form of practice mode so you can learn it. Cool level though!",
-      "Regular speedrun plat, not bad but doesnt cater much to the theme.",
-      "Very difficult entry, pretty neat speedrun level but lacking a bit in decoration and theming.",
-      "Not bad overall, although I'd have liked more detail in the decoration and theme."
+      "unfinished",
+      "A solid start, hope to see this finished.",
+      "Cool speedrun level that is unfortunately unfinished",
+      "Could be a nice entry if finished.",
+      "Has potential, but I would have liked to see more work put into both the deco and gameplay."
     ],
     "levelVersion": 1,
-    "updateDate": "3 minutes",
-    "objectCount": 19853,
+    "updateDate": "56 minutes",
+    "objectCount": 5665,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0a1a70f0c18265b5ea47d4",
+    "levelID": 140494121,
+    "levelName": "WHIZKID ADVENTURES",
+    "creators": [
+      "hoxxx",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "finalScore": 20.3,
+    "placement": 52,
+    "judgeScores": [
+      [
+        "1",
+        "1",
+        0,
+        "1",
+        "4"
+      ],
+      [
+        "1",
+        "2",
+        0,
+        "1.5",
+        "3"
+      ],
+      [
+        "1",
+        "1",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "1.5",
+        "2",
+        0,
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "0",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "this is really funny",
+      "hell yeah brother",
+      "Interesting premise for a tycoon but a little too basic.",
+      "It gave me a laugh",
+      "Not really a fan"
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 day",
+    "objectCount": 3062,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
+  },
+  {
+    "_id": "6a0a1a77f0c18265b5ea47da",
+    "levelID": 140596053,
+    "levelName": "Thalassionaire",
+    "creators": [
+      "robotnipper",
+      "",
+      ""
+    ],
+    "discordUsername": "robotnipper",
+    "finalScore": 67.3,
+    "placement": 10,
+    "judgeScores": [
+      [
+        "4",
+        "4.5",
+        "1",
+        "4",
+        "4"
+      ],
+      [
+        "3",
+        "3",
+        "1",
+        "4",
+        "3"
+      ],
+      [
+        "3.5",
+        "2.5",
+        "1",
+        "3.5",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        "1",
+        "3.5",
+        "4"
+      ],
+      [
+        "3",
+        "3",
+        "1",
+        "3.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Very fun tycoon/clicker level, just feel like some of the UI could use a bit more contrast.",
+      "awesome! a bit confuising at the start but quickly learnable. really awesome unique art style.",
+      "Fun flashy clicker game",
+      "Very fun tycoon level. Having to travel between several points on different layers of the ocean break up the monotonous feeling a lot of tycoon levels have, the art style is also fantastic.",
+      "This is genuinely really good in terms of subtheme implementation, gameplay, and decoration. Really creative overall!"
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 14362,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "PuNbCqs1wZ8"
+  },
+  {
+    "_id": "6a0a8fa7f0c18265b5ea47e4",
+    "levelID": 140629142,
+    "levelName": "A meowty Rescue",
+    "creators": [
+      "leoalas2011",
+      "",
+      ""
+    ],
+    "discordUsername": "leoalas2011",
+    "finalScore": 36.85,
+    "placement": 41,
+    "judgeScores": [
+      [
+        "2.5",
+        "2",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "1.5",
+        "2",
+        "2",
+        "2.25",
+        "2"
+      ],
+      [
+        "2",
+        "1.5",
+        "2",
+        "1.5",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "1.5",
+        "1.5"
+      ]
+    ],
+    "judgeComments": [
+      "could've been a little longer in my opinion",
+      "saved the cat first try lets go",
+      "Neat speedrun level",
+      "Cute level. Could use a bit more in the decoration department but not bad.",
+      "To be fair, I enjoyed it quite a bit, although a few sections were a little tedious."
+    ],
+    "levelVersion": 1,
+    "updateDate": "12 minutes",
+    "objectCount": 1327,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "k20ZKPE184Y"
   },
   {
     "_id": "6a0b04e1f0c18265b5ea47ff",
@@ -6993,195 +3843,6 @@ db = [
     "showcase": "_22hdYefNVU"
   },
   {
-    "_id": "6a0b23f2f0c18265b5ea4808",
-    "levelID": 140650085,
-    "levelName": "waterloo",
-    "creators": [
-      "smirkymyjens",
-      "",
-      ""
-    ],
-    "discordUsername": "smirkymyjens",
-    "finalScore": 50.4,
-    "placement": 27,
-    "judgeScores": [
-      [
-        "2",
-        "4",
-        0,
-        "4",
-        "2"
-      ],
-      [
-        "2",
-        "4.25",
-        0,
-        "3.5",
-        "3"
-      ],
-      [
-        "3",
-        "3",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "3",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Very funny but unfortunately the controls feel very unresponsive and annoying to use.",
-      "such a vibe. gameplay isn't anything crazy but the atmosphere is really really good.",
-      "Fascinating gameplay and premise, very unique.",
-      "It is simply a vibe",
-      "The atmosphere is definitely the strongest aspect of the level here, very interesting visually."
-    ],
-    "levelVersion": 1,
-    "updateDate": "9 minutes",
-    "objectCount": 3859,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b248ef0c18265b5ea480b",
-    "levelID": 140650384,
-    "levelName": "all this pressure",
-    "creators": [
-      "VulkanoGrinder",
-      "",
-      ""
-    ],
-    "discordUsername": "vulkanogrindergd",
-    "finalScore": 31.25,
-    "placement": 47,
-    "judgeScores": [
-      [
-        "2.5",
-        "1",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "1.5",
-        "2.75",
-        0,
-        "1.75",
-        "3"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "2.5",
-        "1"
-      ],
-      [
-        "2",
-        "2.5",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "1",
-        "1",
-        0,
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Not a fan of the lack of checkpoints.",
-      "love the quiz section unironically. I wish it was a bit longer with the flood gameplay. Cool ideas though.",
-      "Decent base but feels a little unfinished.",
-      "A little short and deco could be improved but not bad.",
-      "Interesting ideas, but I’m not really a fan of the final result."
-    ],
-    "levelVersion": 1,
-    "updateDate": "6 minutes",
-    "objectCount": 4020,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b2f1af0c18265b5ea480e",
-    "levelID": 140652858,
-    "levelName": "Fries in the bag",
-    "creators": [
-      "MrSqueeg",
-      "",
-      ""
-    ],
-    "discordUsername": "mrsqueeg",
-    "finalScore": 60.1,
-    "placement": 18,
-    "judgeScores": [
-      [
-        "4",
-        "5",
-        "3",
-        "2.5",
-        "4"
-      ],
-      [
-        "3",
-        "4.5",
-        "3",
-        "2",
-        "4"
-      ],
-      [
-        "1.5",
-        "2.5",
-        "3",
-        "2",
-        "1"
-      ],
-      [
-        "3",
-        "3.5",
-        "3",
-        "2.5",
-        "3"
-      ],
-      [
-        "1.5",
-        "1.5",
-        "3",
-        "1.5",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Very funny concept and well executed, just way too many orders required.",
-      "average work experience. needs a lot of polish but fun and original. finish this",
-      "Interesting cooking game but introduces too many mechanics at once",
-      "Fun level but the amount of orders required to win is far too many.",
-      "Definitely needs more work, but I’m curious to see the final result."
-    ],
-    "levelVersion": 1,
-    "updateDate": "6 minutes",
-    "objectCount": 4683,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "6a0b455ef0c18265b5ea4811",
     "levelID": 140657791,
     "levelName": "THE WATERWORKS",
@@ -7306,69 +3967,6 @@ db = [
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": "TzQRHGDiUzo"
-  },
-  {
-    "_id": "6a0b5a76f0c18265b5ea4817",
-    "levelID": 140661391,
-    "levelName": "the pressure is here",
-    "creators": [
-      "axelito2012",
-      "ddooms",
-      "lownegd"
-    ],
-    "discordUsername": "axelaxolotl2024_85115",
-    "finalScore": 31.6,
-    "placement": 46,
-    "judgeScores": [
-      [
-        "2.5",
-        "0",
-        "2",
-        "1.5",
-        "0"
-      ],
-      [
-        "1.5",
-        "2.5",
-        "2",
-        "2",
-        "1.5"
-      ],
-      [
-        "2",
-        "1",
-        "2",
-        "1.5",
-        "0.5"
-      ],
-      [
-        "2.5",
-        "0",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "0",
-        "2",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "roomslop",
-      "has some cool ideas.",
-      "Not a bad level, just feels a little forced regarding the theme, timer feels out of place.",
-      "A bit repetitve and not very on theme even with just a timer which is way too lenient.",
-      "Pretty solid overall, but doesn’t stand out much to me in terms of theme and deco."
-    ],
-    "levelVersion": 1,
-    "updateDate": "37 minutes",
-    "objectCount": 11759,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "myx4gZoS7PA"
   },
   {
     "_id": "6a0b5dfaf0c18265b5ea481a",
@@ -7560,132 +4158,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "6a0b6f99f0c18265b5ea4823",
-    "levelID": 140606325,
-    "levelName": "lost mind",
-    "creators": [
-      "2ItalianCats",
-      "",
-      ""
-    ],
-    "discordUsername": "2ItalianCats",
-    "finalScore": 61.7,
-    "placement": 15,
-    "judgeScores": [
-      [
-        "3",
-        "4.5",
-        0,
-        "2.5",
-        "3"
-      ],
-      [
-        "3.5",
-        "3",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "3.5",
-        "3.5",
-        0,
-        "3",
-        "3"
-      ],
-      [
-        "3.5",
-        "4",
-        0,
-        "2.5",
-        "3.5"
-      ]
-    ],
-    "judgeComments": [
-      "Very good atmosphere.",
-      "very cool progression, enjoyed playing through this quite a bit.",
-      "Nicely done, no complaints.",
-      "Nice entry, wish it was longer!",
-      "Very creative in every aspect, especially with the coin routes."
-    ],
-    "levelVersion": 6,
-    "updateDate": "21 minutes",
-    "objectCount": 10588,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "_1l9KyFwR0c"
-  },
-  {
-    "_id": "6a0b71f1f0c18265b5ea4826",
-    "levelID": 140668518,
-    "levelName": "SpectralScuffle Demo",
-    "creators": [
-      "Arcadiac",
-      "Kazmik",
-      "ItsZii"
-    ],
-    "discordUsername": "arcadiacmaniac",
-    "finalScore": 79.1,
-    "placement": 3,
-    "judgeScores": [
-      [
-        "4",
-        "5",
-        "3",
-        "3.5",
-        "4"
-      ],
-      [
-        "2",
-        "4.25",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "5",
-        "4.5",
-        "3",
-        "4",
-        "5"
-      ],
-      [
-        "4",
-        "4",
-        "3",
-        "2",
-        "3.5"
-      ],
-      [
-        "4",
-        "3.5",
-        "3",
-        "3",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Great ideas, just needs some balancing. Basic turrets feel way too powerful, and the stronger towers don't really help all that much.",
-      "cool stuff. looking forward to the finished version.",
-      "Amazing.",
-      "Pretty fun tower defense type of level, I can see the Terraria x Dungeon Defenders inspiration",
-      "I’m excited to see the final version soon, I really enjoyed this level honestly."
-    ],
-    "levelVersion": 2,
-    "updateDate": "4 minutes",
-    "objectCount": 22906,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "6a0b7e298da3e93e28777da4",
     "levelID": 140670107,
     "levelName": "pyroclast",
@@ -7749,258 +4221,6 @@ db = [
     "showcase": "9NIFMp3Pbxw"
   },
   {
-    "_id": "6a0b7e2b8da3e93e28777da7",
-    "levelID": 140671353,
-    "levelName": "flow",
-    "creators": [
-      "skyeboxuwu",
-      "",
-      ""
-    ],
-    "discordUsername": "skyebox_",
-    "finalScore": 76.3,
-    "placement": 5,
-    "judgeScores": [
-      [
-        "4",
-        "3.5",
-        "3",
-        "4",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "3.5",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "4",
-        "3.5",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "3.5",
-        "3",
-        "3.5",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Big fan of the level design here, just wish the compression/turning down pressure gimmick was experimented with a little bit more.",
-      "wow this is actually awesome. no notes. ok maybe make the water sounds only play when water is on screen.",
-      "Interesting visuals and fun gameplay.",
-      "Very enjoyable, really like the gameplay in this one!",
-      "This is super cool and creative."
-    ],
-    "levelVersion": 1,
-    "updateDate": "8 minutes",
-    "objectCount": 38308,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b80828da3e93e28777daa",
-    "levelID": 140671824,
-    "levelName": "Balloon Factory",
-    "creators": [
-      "Pwak",
-      "iCyan",
-      "NotReddish"
-    ],
-    "discordUsername": "pwak1",
-    "finalScore": 78.4,
-    "placement": 4,
-    "judgeScores": [
-      [
-        "3.5",
-        "5",
-        "3",
-        "3",
-        "2"
-      ],
-      [
-        "3.5",
-        "4",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "4.5",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "4",
-        "4.5",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "3.5",
-        "4",
-        "3",
-        "3",
-        "3"
-      ]
-    ],
-    "judgeComments": [
-      "Really cool gimmick and well designed puzzles but my brain is too small for this level.",
-      "awesome concept, deco, and execution. very enjoyable. I wish some walls were easier to seperate from background / deco.",
-      "Really cool mechanic, fun creative gameplay.",
-      "Fantastic idea for a gimmick, the illusion of the size change was pulled off very well and the gameplay was fun!",
-      "Takes a bit to solve, but outside of that, feels pretty creative overall."
-    ],
-    "levelVersion": 1,
-    "updateDate": "9 minutes",
-    "objectCount": 33028,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "gElo-qIDFgg"
-  },
-  {
-    "_id": "6a0b81ae8da3e93e28777dad",
-    "levelID": 140453936,
-    "levelName": "Hydrostatic Pressure",
-    "creators": [
-      "SwiftpawFan12",
-      "bGhan",
-      ""
-    ],
-    "discordUsername": "electric_zeke",
-    "finalScore": 31.7,
-    "placement": 45,
-    "judgeScores": [
-      [
-        "1.5",
-        "1",
-        "2",
-        "1",
-        "1"
-      ],
-      [
-        "2.25",
-        "2",
-        "2",
-        "2.5",
-        "3"
-      ],
-      [
-        "2",
-        "1",
-        "2",
-        "1.5",
-        "0.5"
-      ],
-      [
-        "2",
-        "0",
-        "2",
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "0",
-        "2",
-        "1",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Very unfinished.",
-      "has a lot of charm. enjoyed this a lot!",
-      "Interesting idea but feels a bit incomplete.",
-      "Execution of the pressure theme could be improved and the gameplay had some rough areas.",
-      "I really like the concept, but why does the timer start before the animation even finishes?"
-    ],
-    "levelVersion": 4,
-    "updateDate": "14 minutes",
-    "objectCount": 50005,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b81af8da3e93e28777db0",
-    "levelID": 140671756,
-    "levelName": "Pressure box",
-    "creators": [
-      "Rigrufy",
-      "",
-      ""
-    ],
-    "discordUsername": "vospoy_68211",
-    "finalScore": 48.3,
-    "placement": 30,
-    "judgeScores": [
-      [
-        "2",
-        "3.5",
-        "1",
-        "2.5",
-        "1"
-      ],
-      [
-        "2",
-        "2.5",
-        "1",
-        "1.5",
-        "2"
-      ],
-      [
-        "3.5",
-        "3",
-        "1",
-        "3",
-        "3"
-      ],
-      [
-        "2.5",
-        "3",
-        "1",
-        "2",
-        "2.5"
-      ],
-      [
-        "2",
-        "1.5",
-        "1",
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Box feels very jank, and the level as a whole feels really unfinished. Would be cool to see bugfixed and turned into a full level though.",
-      "very cool idea but unpolished. has potential for sure.",
-      "Unique and pretty fun to solve.",
-      "Feels like a nice proof of concept, would like to see this longer and more ideas expanded upon.",
-      "Has a lot of potential, though I didn’t completely understand the gimmick."
-    ],
-    "levelVersion": 1,
-    "updateDate": "16 minutes",
-    "objectCount": 1267,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": "-B3XaaN3l-o"
-  },
-  {
     "_id": "6a0b82db8da3e93e28777db3",
     "levelID": 140672387,
     "levelName": "heavy lifting",
@@ -8059,195 +4279,6 @@ db = [
     "levelVersion": 1,
     "updateDate": "7 minutes",
     "objectCount": 18006,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b82dc8da3e93e28777db6",
-    "levelID": 140672549,
-    "levelName": "Hydraulic Press",
-    "creators": [
-      "Paga2000",
-      "",
-      ""
-    ],
-    "discordUsername": "Pagajagamagawaga",
-    "finalScore": 45.4,
-    "placement": 32,
-    "judgeScores": [
-      [
-        "0.5",
-        "4",
-        0,
-        "2",
-        "4"
-      ],
-      [
-        "1.5",
-        "4",
-        0,
-        "2.5",
-        "4"
-      ],
-      [
-        "0",
-        "4",
-        0,
-        "3",
-        "4"
-      ],
-      [
-        "2.5",
-        "3",
-        0,
-        "2",
-        "3"
-      ],
-      [
-        "3",
-        "3.5",
-        0,
-        "3",
-        "3.5"
-      ]
-    ],
-    "judgeComments": [
-      "Very funny level.",
-      "peak",
-      "Entertaining and fun to go through",
-      "Pretty funny entry, I like it.",
-      "That spinner made me dizzy a ton."
-    ],
-    "levelVersion": 1,
-    "updateDate": "4 minutes",
-    "objectCount": 2147,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b840f8da3e93e28777db9",
-    "levelID": 140672531,
-    "levelName": "PressureMeasureLimit",
-    "creators": [
-      "GHHH",
-      "Stellar",
-      "RGZ"
-    ],
-    "discordUsername": "ghhhgd",
-    "finalScore": 66.9,
-    "placement": 11,
-    "judgeScores": [
-      [
-        "2",
-        "3.5",
-        "3",
-        "4",
-        "2"
-      ],
-      [
-        "2",
-        "3",
-        "3",
-        "3.5",
-        "2"
-      ],
-      [
-        "3",
-        "4",
-        "3",
-        "3.5",
-        "3.5"
-      ],
-      [
-        "3",
-        "3.5",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "3.5",
-        "4",
-        "3",
-        "4",
-        "4"
-      ]
-    ],
-    "judgeComments": [
-      "Seems like it would be really fun when finished but unfortunately it's VERY unfinished at the moment.",
-      "lots of gimmick ideas and cool stuff, just unfinished. will be awesome when finished tho :)",
-      "Talking to myself was an enlightening experience",
-      "Nice ideas here but definitely needs to be polished up.",
-      "What is this… Absolute cinema."
-    ],
-    "levelVersion": 3,
-    "updateDate": "33 seconds",
-    "objectCount": 48643,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b86688da3e93e28777dbc",
-    "levelID": 140673159,
-    "levelName": "Another System",
-    "creators": [
-      "Tryd3nt",
-      "",
-      ""
-    ],
-    "discordUsername": "tryd3ntt_",
-    "finalScore": 38.25,
-    "placement": 39,
-    "judgeScores": [
-      [
-        "2.5",
-        "3.5",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "1.75",
-        "3"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "1.5",
-        "0.5"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "2",
-        "2"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "1",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Cool ideas, unfortunately deco seems to be a bit unfinished.",
-      "actually awesome. unpolished but has a ton of cool ideas. huge fan of this, especially as a first level.",
-      "Interesting start but feels very incomplete.",
-      "Some neat ideas here, but needs a lot of polishing.",
-      "Interesting ideas, but I would’ve liked to see more work put into the deco."
-    ],
-    "levelVersion": 1,
-    "updateDate": "7 minutes",
-    "objectCount": 5854,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
@@ -8316,195 +4347,6 @@ db = [
     "showcase": "bLw_i_fDnH4"
   },
   {
-    "_id": "6a0b8b178da3e93e28777dc2",
-    "levelID": 140674036,
-    "levelName": "YouHave120Sec",
-    "creators": [
-      "GabriV4",
-      "",
-      ""
-    ],
-    "discordUsername": "gabriv4",
-    "finalScore": 58.65,
-    "placement": 19,
-    "judgeScores": [
-      [
-        "3",
-        "4",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "2",
-        "3.5",
-        "2",
-        "3.25",
-        "3"
-      ],
-      [
-        "3.5",
-        "3",
-        "2",
-        "3",
-        "2"
-      ],
-      [
-        "3.5",
-        "2",
-        "2",
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "2.5",
-        "2",
-        "3",
-        "2.5"
-      ]
-    ],
-    "judgeComments": [
-      "Funny idea, pretty good execution.",
-      "enjoyable! cool atmosphere.",
-      "",
-      "Not bad, the end trigger running away is funny.",
-      "This is creative and visually looks very polished, good work."
-    ],
-    "levelVersion": 1,
-    "updateDate": "11 minutes",
-    "objectCount": 23527,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b8b198da3e93e28777dc5",
-    "levelID": 140674427,
-    "levelName": "First Starting",
-    "creators": [
-      "Zacbanette",
-      "ThatRosey",
-      ""
-    ],
-    "discordUsername": "zacban.",
-    "finalScore": 84.5,
-    "placement": 1,
-    "judgeScores": [
-      [
-        "4.5",
-        "4.5",
-        "3",
-        "4",
-        "5"
-      ],
-      [
-        "4",
-        "5",
-        "3",
-        "3",
-        "5"
-      ],
-      [
-        "4.5",
-        "4",
-        "3",
-        "3.5",
-        "4"
-      ],
-      [
-        "4.5",
-        "5",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "3.5",
-        "3.5",
-        "3",
-        "3.5",
-        "3.5"
-      ]
-    ],
-    "judgeComments": [
-      "Great idea and execution, but I'm WAYY too uncoordinated for this lol.",
-      "exceptionally awesome. this is so well made! enjoyed solving this a ton.",
-      "Complicated and intricate systems, pretty fun to play.",
-      "Phenomenal entry, one of the more fun resource management levels I have played. The codes were very intuitive and it was very satisfying to complete.",
-      "Huge fan of this style of levels."
-    ],
-    "levelVersion": 1,
-    "updateDate": "3 minutes",
-    "objectCount": 0,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b8c458da3e93e28777dc8",
-    "levelID": 140674366,
-    "levelName": "SUBPRESSURE",
-    "creators": [
-      "Jasg51",
-      "",
-      ""
-    ],
-    "discordUsername": "moniker2279",
-    "finalScore": 21.85,
-    "placement": 51,
-    "judgeScores": [
-      [
-        "1",
-        "3",
-        0,
-        "0.5",
-        "0"
-      ],
-      [
-        "1.5",
-        "1",
-        0,
-        "0.25",
-        "1"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "2",
-        "0.5"
-      ],
-      [
-        "1",
-        "0",
-        0,
-        "1",
-        "0"
-      ],
-      [
-        "2",
-        "0",
-        0,
-        "1.5",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Legitimately made me feel sick to play, the static effect is WAY too strong.",
-      "my eyes can't play this at all, the static effect is way too strong.",
-      "Not a bad level, but feels loose regarding theming.",
-      "Not a fan of the static.",
-      "This level really caught my attention, I’d love to see it finished."
-    ],
-    "levelVersion": 1,
-    "updateDate": "9 minutes",
-    "objectCount": 5669,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "6a0b8c468da3e93e28777dcb",
     "levelID": 140674462,
     "levelName": "SmashFactory",
@@ -8563,69 +4405,6 @@ db = [
     "levelVersion": 1,
     "updateDate": "7 minutes",
     "objectCount": 2809,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0b8cbc470c08db94961cb4",
-    "levelID": 140674706,
-    "levelName": "Inflate Isle Demo",
-    "creators": [
-      "YESEvoi",
-      "",
-      ""
-    ],
-    "discordUsername": "yesevoi",
-    "finalScore": 61.2,
-    "placement": 16,
-    "judgeScores": [
-      [
-        "3.5",
-        "4",
-        "3",
-        "3.5",
-        "3"
-      ],
-      [
-        "2",
-        "3",
-        "3",
-        "2.5",
-        "3"
-      ],
-      [
-        "3.5",
-        "3",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "2.5",
-        "3.5",
-        "3",
-        "2.5",
-        "2.5"
-      ],
-      [
-        "2.5",
-        "1.5",
-        "3",
-        "2",
-        "2"
-      ]
-    ],
-    "judgeComments": [
-      "Cool ideas just unfortunately a bit buggy.",
-      "enjoyable. unpolished in many gameplay areas but it is a demo so its chill. hope to see it fixed up and fully released.",
-      "Incomplete, but well done regardless.",
-      "I really like the ideas but it needs some polishing up.",
-      "Not bad, has solid ideas."
-    ],
-    "levelVersion": 1,
-    "updateDate": "4 minutes",
-    "objectCount": 25785,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
@@ -8757,69 +4536,6 @@ db = [
     "showcase": ""
   },
   {
-    "_id": "6a0b8df1470c08db94961cbd",
-    "levelID": 140674276,
-    "levelName": "GET PIPED",
-    "creators": [
-      "Artiimann",
-      "ilxyz",
-      "cabriX09"
-    ],
-    "discordUsername": "ilxyz_gd",
-    "finalScore": 34.9,
-    "placement": 42,
-    "judgeScores": [
-      [
-        "2",
-        "2",
-        0,
-        "3.5",
-        "1"
-      ],
-      [
-        "2",
-        "3",
-        0,
-        "2.5",
-        "2"
-      ],
-      [
-        "2",
-        "2",
-        0,
-        "2.5",
-        "0.5"
-      ],
-      [
-        "2",
-        "1",
-        0,
-        "2",
-        "1"
-      ],
-      [
-        "1.5",
-        "1.5",
-        0,
-        "1.5",
-        "1"
-      ]
-    ],
-    "judgeComments": [
-      "Neat theming, unfortunately very short and the gameplay is a bit awkward to play.",
-      "deco looks awesome, and this has some cool ideas.",
-      "Interesting but feels a little incoherent and incomplete.",
-      "A bit short but some nice ideas.",
-      "Quite confusing overall, but has creative ideas."
-    ],
-    "levelVersion": 1,
-    "updateDate": "17 minutes",
-    "objectCount": 4931,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
     "_id": "6a0b95493e9d773e19f44592",
     "levelID": 140674692,
     "levelName": "overflow",
@@ -8878,6 +4594,4353 @@ db = [
     "levelVersion": 2,
     "updateDate": "17 minutes",
     "objectCount": 13754,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d0b2cbd6642fddad810",
+    "levelID": 127729004,
+    "levelName": "Skycog Express",
+    "creators": [
+      "seannnn",
+      "",
+      ""
+    ],
+    "discordUsername": "seannnn1523",
+    "judgeScores": [
+      [
+        "3",
+        "1",
+        "3",
+        "3.5",
+        "4"
+      ],
+      [
+        "3.75",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      [
+        "3",
+        "2",
+        "2",
+        "3.5",
+        "1.5"
+      ],
+      [
+        "4.5",
+        "3",
+        "4",
+        "4",
+        "4.5"
+      ],
+      [
+        "3",
+        "1",
+        "3",
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Really fun, I like this a lot. Just wish it was a bit more original.",
+      "awesome level. I CANT ESCAPE 67 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.",
+      "Visually appealing, but doesn't lean too hard into the theme and the gameplay is mostly just regular platforming.",
+      "Wonderful theming and gameplay, big fan of this one",
+      "Loco Motive vibes, but I liked how was executed at this level"
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 23948,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 62.5,
+    "placement": 7,
+    "showcase": ""
+  },
+  {
+    "_id": "695bddc9a6a746a9b2e71849",
+    "levelID": 130851301,
+    "levelName": "Static Energy",
+    "creators": [
+      "TheED706",
+      "",
+      ""
+    ],
+    "discordUsername": "theed706",
+    "finalScore": 61.5,
+    "placement": 19,
+    "judgeScores": [
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "2.5",
+        "3"
+      ],
+      [
+        "4",
+        "3",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "2.5",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "2.5",
+        "2",
+        "2",
+        "3",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "neat but some rooms feel much harder than others.",
+      "Very fun level. Cool puzzles and rooms.",
+      "Enjoyable and well thought out",
+      "Nice level, the gimmick works well and it was fun to play.",
+      "Good implementation of the theme, but I see things that could be polished further, such as level balancing and camera borders."
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 hours",
+    "objectCount": 7170,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b162c04f0cfa21974f05f",
+    "levelID": 130807511,
+    "levelName": "battery charge sim",
+    "creators": [
+      "Iel3",
+      "",
+      ""
+    ],
+    "discordUsername": "iel3_3500000",
+    "finalScore": 32.8,
+    "placement": 43,
+    "judgeScores": [
+      [
+        "2.5",
+        "2",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "2",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "1.5",
+        "2",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "1.5",
+        "1.5",
+        "2",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Cool idea, wish it changed it up a little bit as it gets kinda repetitive after the first ~300 power",
+      "It would have been cool to have differetn ways to get more power instead of the same jump over and over. I wish there was more expanded onto it as well.",
+      "An interesting approach to the tycoon genre. just lacks effects or tactile feedback.",
+      "Fairly standard tycoon level, wish the theme was expanded on more.",
+      "Fun to play, but not my type of levels."
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 hours",
+    "objectCount": 348,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b35011f1ba337416957c5",
+    "levelID": 130842957,
+    "levelName": "P W R",
+    "creators": [
+      "Hacepin",
+      "",
+      ""
+    ],
+    "discordUsername": "hacepin",
+    "finalScore": 20.6,
+    "placement": 49,
+    "judgeScores": [
+      [
+        "1.5",
+        "1",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1.5",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "0",
+        "0"
+      ],
+      [
+        "1.5",
+        "1",
+        0,
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Probably very fun but unfortuantely most of the level is offscreen making it REALLY frustrating to play.",
+      "Please fix the camera zoom. Many parts of the level are off screen. There is some cool movement with the orbs.",
+      "Solid gameplay but has camera faults and feels a little uncomfortable to play at times.",
+      "The level could use a lot of work, many unclear paths and confusing level design. Decoration could also be improved.",
+      "Quite improvable overall, although I would have taken camera borders into consideration."
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 5186,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d152cbd6642fddad825",
+    "levelID": 127729428,
+    "levelName": "Cave transport demo",
+    "creators": [
+      "NoLifeSadly2",
+      "",
+      ""
+    ],
+    "discordUsername": "NoLifeSadly",
+    "judgeScores": [
+      [
+        "4",
+        "4.5",
+        "3",
+        "3",
+        "5"
+      ],
+      [
+        "3.5",
+        "2.75",
+        "3",
+        "2.25",
+        "2"
+      ],
+      [
+        "4",
+        "3",
+        "3.5",
+        "3",
+        "2"
+      ],
+      [
+        "1",
+        "3",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "2.5",
+        "1",
+        "2.5",
+        "2",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Really good ideas and game design, PLEASE expand this into a full level it has so much potential.",
+      "awesome demo. please finish and expand this into a full level. excellent celeste ch5 type gameplay.",
+      "Awesome stuff, wish it were longer.",
+      "Really nide idea, only flaw is the length, wish it was a bit longer",
+      "Good concept, if the level were longer would be great"
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 0,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 61.6,
+    "placement": 8,
+    "showcase": ""
+  },
+  {
+    "_id": "695c3b387f325ecd7ad09411",
+    "levelID": 130885937,
+    "levelName": "Mining Exchange ",
+    "creators": [
+      "GDcelta",
+      "",
+      ""
+    ],
+    "discordUsername": "Nuncacelta",
+    "finalScore": 28.8,
+    "placement": 44,
+    "judgeScores": [
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "2.25",
+        "3",
+        "1",
+        "2",
+        "2"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "3",
+        "1",
+        "3",
+        "0"
+      ],
+      [
+        "2.5",
+        "2",
+        "1",
+        "2",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Level doesn't function",
+      "Fully broken on pc, but works on mobile. Cool concept. Please fix for pc.",
+      "Level is not on the servers",
+      "Really neat concept, unfortunately broken on PC",
+      "Not bad, but I would have liked the mechanic to be more dynamic or decisive in the level."
+    ],
+    "levelVersion": 1,
+    "updateDate": "56 minutes",
+    "objectCount": 0,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d102cbd6642fddad819",
+    "levelID": 127729413,
+    "levelName": "Next Stop",
+    "creators": [
+      "RealStyx",
+      "ViperArctarus",
+      ""
+    ],
+    "discordUsername": "realstyx",
+    "judgeScores": [
+      [
+        "2",
+        "4",
+        "3",
+        "5",
+        "2"
+      ],
+      [
+        "3.5",
+        "3",
+        "3",
+        "4.1",
+        "2.5"
+      ],
+      [
+        "2.5",
+        "2",
+        "2",
+        "3.5",
+        "1"
+      ],
+      [
+        "1.5",
+        "3",
+        "3",
+        "5",
+        "2"
+      ],
+      [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4.5"
+      ]
+    ],
+    "judgeComments": [
+      "Incredible deco, unfortunately feels like the gameplay was a bit of an afterthought.",
+      "outstanding visuals. level plays alright. I raged at the ball section.",
+      "Pretty good looking, but brief and a little bit awkward in some of the gameplay.",
+      "The decoration is fantastic but gameplay could really use some cleaning up, lots of confusing sections and hard to see obstacles, very nice looking level though!",
+      "Truly incredible, I really liked the final result."
+    ],
+    "levelVersion": 3,
+    "updateDate": "4 hours",
+    "objectCount": 27685,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 60.04,
+    "placement": 12,
+    "showcase": ""
+  },
+  {
+    "_id": "695c3b357f325ecd7ad0940b",
+    "levelID": 130825985,
+    "levelName": "POWER CONCEPT",
+    "creators": [
+      "greggoEgg0",
+      "",
+      ""
+    ],
+    "discordUsername": "greggo_eggo",
+    "finalScore": 12.75,
+    "placement": -2,
+    "judgeScores": [
+      [
+        "1",
+        "0",
+        0,
+        "3",
+        "0"
+      ],
+      [
+        "0.5",
+        "1",
+        0,
+        "1.25",
+        "0"
+      ],
+      [
+        "0.5",
+        "0",
+        0,
+        "0.5",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "1.5",
+        "0",
+        0,
+        "1.5",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Too short, disqualified.",
+      "Unfinished demo. Hitboxes do not align with obstacles.",
+      "Unfinished",
+      "Very short and unfinished",
+      "Too short to really have an experience at that level."
+    ],
+    "levelVersion": 3,
+    "updateDate": "1 day",
+    "objectCount": 413,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c4360eab25d62f8fc9a4c",
+    "levelID": 130908297,
+    "levelName": "The Lightning Rods",
+    "creators": [
+      "TNTking531",
+      "",
+      ""
+    ],
+    "discordUsername": "tntking531",
+    "finalScore": 67.4,
+    "placement": 12,
+    "judgeScores": [
+      [
+        "3.5",
+        "3",
+        "1",
+        "4.5",
+        "2"
+      ],
+      [
+        "4.5",
+        "4",
+        "1",
+        "3.5",
+        "4"
+      ],
+      [
+        "4",
+        "3",
+        "1",
+        "3.5",
+        "3"
+      ],
+      [
+        "2",
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "2.5",
+        "1",
+        "3.5",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Cool but unfortunately a bit unfinished.",
+      "rod hahahahahahahahahahahaha",
+      "",
+      "Very nice gimmick, but the level is held back by a few sections containing invisible platforms, which make the playing experience very confusing",
+      "Quite entertaining to play, and I really liked the deco. I hope to see the full level soon."
+    ],
+    "levelVersion": 2,
+    "updateDate": "10 seconds",
+    "objectCount": 7553,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c414e038bc2bf6ee0b451",
+    "levelID": 130890333,
+    "levelName": "Pawsome Recruitment",
+    "creators": [
+      "TeamPawsome",
+      "",
+      ""
+    ],
+    "discordUsername": "spycold",
+    "finalScore": 45.3,
+    "placement": 40,
+    "judgeScores": [
+      [
+        "3",
+        "2",
+        "2",
+        "2.5",
+        "1"
+      ],
+      [
+        "1.5",
+        "1.5",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "2",
+        "2",
+        "2.5",
+        "2"
+      ],
+      [
+        "3",
+        "2",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "2.5",
+        "1",
+        "2",
+        "2.5",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Nice well balanced clicker level.",
+      "YYYYAAAAAAAAAAAYYYY",
+      "Solid tycoon.",
+      "Funny entry but a bit tedious at times.",
+      "The way one of the themes is implemented here is interesting; it's entertaining."
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 0,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c429b843828becdb9cd4c",
+    "levelID": 130890655,
+    "levelName": "electricity rooms",
+    "creators": [
+      "dumplyn",
+      "",
+      ""
+    ],
+    "discordUsername": "dumplyn7",
+    "finalScore": 21.7,
+    "placement": 47,
+    "judgeScores": [
+      [
+        "2",
+        "1",
+        0,
+        "2",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        0,
+        "1",
+        "2"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "0",
+        0,
+        "2",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "1.5",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Cool room level",
+      "yuh",
+      "",
+      "They sure are electricity rooms",
+      "Good level rooms, but I don't see much creativity or originality."
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 minutes",
+    "objectCount": 3018,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091ceb2cbd6642fddad7ce",
+    "levelID": 127696892,
+    "levelName": "interrail incident",
+    "creators": [
+      "Iel3",
+      "",
+      ""
+    ],
+    "discordUsername": "Iel3 (iel3_3500000)",
+    "judgeScores": [
+      [
+        "3",
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      [
+        "3.5",
+        "2.5",
+        "3",
+        "3",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "3",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "1.5",
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        "1",
+        "2",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "I wish the attacks related more to the theme, and a lot of the attacks feel really unfair to dodge",
+      "the homing ball attacks and spike attack appear really quick and don't give the player a lot of time to react. polished and looks cool, I like how there is more than one part with the space and night sections but wish there were a few more attacks.",
+      "Super solid visuals but doesn't relate to the theme too well, and just plays functionally as a bossfight.",
+      "A lot of attacks were very hard to read. Constant shaking was also a bit much",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 day",
+    "objectCount": 2400,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 33.5,
+    "placement": 28,
+    "showcase": ""
+  },
+  {
+    "_id": "695c35425e974b437653e2d4",
+    "levelID": 130883784,
+    "levelName": "Mechanical Desert",
+    "creators": [
+      "FakeHATETAG",
+      "",
+      ""
+    ],
+    "discordUsername": "HATETAG",
+    "finalScore": 74.1,
+    "placement": 7,
+    "judgeScores": [
+      [
+        "2.5",
+        "3",
+        "1",
+        "2.5",
+        "1"
+      ],
+      [
+        "5",
+        "3.5",
+        "1",
+        "3",
+        "4"
+      ],
+      [
+        "4.5",
+        "4",
+        "1",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "4",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "5",
+        "4.5",
+        "1",
+        "4",
+        "5"
+      ]
+    ],
+    "judgeComments": [
+      "Neat idea, unfortunately very unbalanced.",
+      "Very fun! Has good gameplay and a good gimmick.",
+      "Very well rounded.",
+      "Very fun entry, the gimmick is really well done, wish it was a bit lomger but still really fun.",
+      "Personally, one of my favorite entries, so good and fun!"
+    ],
+    "levelVersion": 3,
+    "updateDate": "57 minutes",
+    "objectCount": 3999,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cfb2cbd6642fddad7ef",
+    "levelID": 127721300,
+    "levelName": "Lokomotsiya",
+    "creators": [
+      "StyphonTV",
+      "",
+      ""
+    ],
+    "discordUsername": "styphontv",
+    "judgeScores": [
+      [
+        "3",
+        "1",
+        "2",
+        "4",
+        "1"
+      ],
+      [
+        "3.5",
+        "3",
+        "3",
+        "3.5",
+        "2"
+      ],
+      [
+        "3",
+        "1",
+        "2",
+        "4",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        "1",
+        "4",
+        "2"
+      ],
+      [
+        "3",
+        "2",
+        "2.5",
+        "3",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Deco is really good but gameplay unfortunately feels like an afterthought",
+      "looks awesome. theme is loose but works. normal gameplay.",
+      "Visually really solid, but the gameplay doesn't really represent the theme, just the visuals.",
+      "Decoration is great, wish the gameplay deviated more from just being rooms. The foreground was also a bit nauseating",
+      "The decoration is fire, and the gameplay even if it's purely jetpack-based is still good"
+    ],
+    "levelVersion": 1,
+    "updateDate": "11 hours",
+    "objectCount": 15000,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 50.2,
+    "placement": 17,
+    "showcase": ""
+  },
+  {
+    "_id": "690a891925f8088c030dd6af",
+    "levelID": 127726781,
+    "levelName": "Missionterpretation",
+    "creators": [
+      "ChainCh0mp",
+      "nNoctiluca",
+      ""
+    ],
+    "discordUsername": "kall_me_kazz",
+    "judgeScores": [
+      [
+        "3.5",
+        "3.75",
+        "4",
+        "1",
+        "3"
+      ],
+      [
+        "3.5",
+        "4",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "3",
+        "3",
+        "0",
+        "3"
+      ],
+      [
+        "3.5",
+        "2.5",
+        "2.5",
+        "0.5",
+        "3"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Great puzzle design, although I feel like the balancing is a bit off as the last few rooms are considerably harder than the rest of the level.",
+      "really enjoyed this! not much else to say. awesome level.",
+      "Really cool, could be improved with more expansion on the gimmick and deco.",
+      "Pretty fun, I did unfortunately softlock once and got stuck ina death loop, but I really like the gameplay, would be nice to see it more decorated!",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 day",
+    "objectCount": 8143,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 57.85,
+    "placement": 13,
+    "showcase": ""
+  },
+  {
+    "_id": "695c4097a04639c8ebd24f54",
+    "levelID": 130889533,
+    "levelName": "NEON CRUSHER",
+    "creators": [
+      "YoStarYeahya",
+      "",
+      ""
+    ],
+    "discordUsername": ".ysy.",
+    "finalScore": 74.3,
+    "placement": 6,
+    "judgeScores": [
+      [
+        "4.5",
+        "5",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "4",
+        "1",
+        "2.5",
+        "3"
+      ],
+      [
+        "4",
+        "4",
+        "1",
+        "3",
+        "2.5"
+      ],
+      [
+        "3",
+        "4",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "5",
+        "3.5",
+        "1",
+        "3.5",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Very fun arcade-style minigame, could probably do with a bit more i-frames for the player though.",
+      "Very fun minigame.",
+      "",
+      "Very unique and fun gameplay, it can be a bit too flashy and hectic at times but still enjoyable.",
+      "I really liked the visual effects, a very good way to implement both the main theme and sub-theme."
+    ],
+    "levelVersion": 1,
+    "updateDate": "18 minutes",
+    "objectCount": 3359,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d182cbd6642fddad82b",
+    "levelID": 127729537,
+    "levelName": "BuildoStroy",
+    "creators": [
+      "itzcybercube",
+      "itztoret",
+      ""
+    ],
+    "discordUsername": "itzcybercube",
+    "judgeScores": [
+      [
+        "2",
+        "5",
+        "5",
+        "4.5",
+        "1"
+      ],
+      [
+        "3",
+        "4.5",
+        "3.5",
+        "3.5",
+        "3"
+      ],
+      [
+        "5",
+        "4.5",
+        "5",
+        "3.5",
+        "4"
+      ],
+      [
+        "5",
+        "4",
+        "5",
+        "4",
+        "5"
+      ],
+      [
+        "4",
+        "5",
+        "4",
+        "4",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Really unique ideas and cool gameplay mechanic, unfortunately held back by a lot of softlocks and bugs. Has a lot of potential if updated to fix the issues.",
+      "quite buggy but very very cool concept. controls take some getting used to but function well for gd. good puzzles but seems easy to softlock in many cases.",
+      "Fantastic.",
+      "Amazing level, very well made puzzles and amazing mechanic implementation, I love it!",
+      "Simply splendid in every way, excellent work"
+    ],
+    "levelVersion": 5,
+    "updateDate": "5 hours",
+    "objectCount": 29782,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 81.2,
+    "placement": 2,
+    "showcase": "kh_4V4ddXeQ"
+  },
+  {
+    "_id": "695bddcba6a746a9b2e7184c",
+    "levelID": 130856583,
+    "levelName": "SLOPBOOST",
+    "creators": [
+      "JayGol",
+      "",
+      ""
+    ],
+    "discordUsername": "jaygol416",
+    "finalScore": 15.92,
+    "placement": 51,
+    "judgeScores": [
+      [
+        "1",
+        "1",
+        0,
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "1.1",
+        0,
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "slopboost",
+      "slope",
+      "my forearm burns",
+      "Funny challenge level",
+      "I love Slopboosts, but I'm not entirely convinced at this level."
+    ],
+    "levelVersion": 2,
+    "updateDate": "3 hours",
+    "objectCount": 4244,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d142cbd6642fddad822",
+    "levelID": 127729520,
+    "levelName": "Lunar Train",
+    "creators": [
+      "DebicaGames",
+      "",
+      ""
+    ],
+    "discordUsername": "superbartus69",
+    "judgeScores": [
+      [
+        "2",
+        "1",
+        "1",
+        "1.5",
+        "0"
+      ],
+      [
+        "3",
+        "2.5",
+        "3",
+        "1.5",
+        "1"
+      ],
+      [
+        "1",
+        "0.5",
+        "1.5",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        "1.5",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Feels very unoriginal and repetitive, boss could've used more attacks and the actual rooms are very bland and uninspired to play.",
+      "room plat on a train. I enjoyed. I wish the boss had more attacks or some random to it.",
+      "Not a bad start so far, just needs more creativity in terms of gameplay.",
+      "Not bad, just a bit underdeveloped",
+      "More variation would be great in this entry, has a lot of potential."
+    ],
+    "levelVersion": 3,
+    "updateDate": "59 minutes",
+    "objectCount": 6261,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 30.2,
+    "placement": 30,
+    "showcase": ""
+  },
+  {
+    "_id": "695c4298843828becdb9cd46",
+    "levelID": 130890566,
+    "levelName": "Havoc Hollow",
+    "creators": [
+      "justasadgamer",
+      "",
+      ""
+    ],
+    "discordUsername": "kratkoyeh",
+    "finalScore": 47.45,
+    "placement": 38,
+    "judgeScores": [
+      [
+        "1.5",
+        "4",
+        "1",
+        "3",
+        "0"
+      ],
+      [
+        "2",
+        "4",
+        "1",
+        "1.75",
+        "2"
+      ],
+      [
+        "2",
+        "3",
+        "1",
+        "3",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "1",
+        "3",
+        "0"
+      ],
+      [
+        "2",
+        "1.5",
+        "1",
+        "2",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Good idea but feels very very unpolished and buggy. Needs a lot of work.",
+      "Has some cool concepts, but the level lacks polish. Super awesome ideas. The axe feels inconsistent to use.",
+      "",
+      "Nice ideas but very buggy, the axe behaves very unpredictably at times, I would suggest disabling player 2 controls while an attack is happening.",
+      "Not bad, but the execution of the mechanics could have been much better."
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 11050,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d022cbd6642fddad7fe",
+    "levelID": 127689065,
+    "levelName": "transportation devic",
+    "creators": [
+      "jorisen",
+      "",
+      ""
+    ],
+    "discordUsername": "joar0229",
+    "judgeScores": [
+      [
+        "3",
+        "3",
+        "2",
+        "2",
+        "0"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "2",
+        "0"
+      ],
+      [
+        "2",
+        "2.5",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "1.5",
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "A bit on the shorter side, but the gimmick is cool. Definitely could've given a better tutorial for it, as well as expanded on it a bit more.",
+      "hard to navigate with the large amount of spikes and the sliding of the dash orbs. I see the vision though.",
+      "Not bad, but quite simple and quite short.",
+      "Cool idea but the gameplay is a bit rough",
+      ""
+    ],
+    "levelVersion": 2,
+    "updateDate": "6 hours",
+    "objectCount": 2548,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 36.1,
+    "placement": 27,
+    "showcase": ""
+  },
+  {
+    "_id": "695c354d5e974b437653e2e0",
+    "levelID": 130887655,
+    "levelName": "flux",
+    "creators": [
+      "skyeboxuwu",
+      "",
+      ""
+    ],
+    "discordUsername": "skyebox_",
+    "finalScore": 68.4,
+    "placement": 11,
+    "judgeScores": [
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "4",
+        "3"
+      ],
+      [
+        "4",
+        "4",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "3.5",
+        "3",
+        "2",
+        "3",
+        "2.5"
+      ],
+      [
+        "4",
+        "3",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "3",
+        "2",
+        "3",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Very neat, unfortunately a few bugged hitboxes that make it a bit awkward",
+      "Very fun, and awesome deco. Last room was a bit confusing but overall well made.",
+      "",
+      "Very nice entry, enjoyed the gimmick of this one, the puzzles were fun to solve.",
+      "Quite clean and easy to read, very enjoyable to play."
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 36808,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d042cbd6642fddad804",
+    "levelID": 127728652,
+    "levelName": "i like trains",
+    "creators": [
+      "tmoplays",
+      "",
+      ""
+    ],
+    "discordUsername": "tmoplays_62039",
+    "judgeScores": [
+      [
+        "1",
+        "1",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "2",
+        "3",
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Feels extremely unfinished. Also missing an end trigger.",
+      "no end to the level, but I like where this is going.",
+      "Not a bad start, but unfortunately unfinished.",
+      "Level does not have an end trigger",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 3637,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 15.6,
+    "placement": -2,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0a1a6ff0c18265b5ea47d1",
+    "levelID": 140572275,
+    "levelName": "Cloud Harbour",
+    "creators": [
+      "LeonXSTP",
+      "",
+      ""
+    ],
+    "discordUsername": "leonxstp",
+    "finalScore": 49.15,
+    "placement": 29,
+    "judgeScores": [
+      [
+        "3.5",
+        "3",
+        0,
+        "4",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        0,
+        "3.25",
+        "2"
+      ],
+      [
+        "3",
+        "3.5",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "3",
+        "1"
+      ],
+      [
+        "3",
+        "2",
+        0,
+        "2.5",
+        "2.5"
+      ]
+    ],
+    "judgeComments": [
+      "Would benefit a lot from some checkpoints in my opinion, especially after the tutorial section.",
+      "very awesome deco. The gimmick was a bit confusing to me.",
+      "Solid gimmick, strong visuals.",
+      "I like the idea but having three propellers that all serve different functions while looking very similar is a bit confusing and leads to some sections not feeling very intuitive.",
+      "I would’ve liked to see more variety in the deco, but everything else feels really fresh."
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 hours",
+    "objectCount": 5843,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0a1a72f0c18265b5ea47d7",
+    "levelID": 140593925,
+    "levelName": "Pressure Roomslop",
+    "creators": [
+      "Kalash99Kpc",
+      "",
+      ""
+    ],
+    "discordUsername": "kalash99k_yes_its_me",
+    "finalScore": 34.7,
+    "placement": 43,
+    "judgeScores": [
+      [
+        "3",
+        "2",
+        0,
+        "2.5",
+        "2"
+      ],
+      [
+        "2",
+        "2.25",
+        0,
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "2.5",
+        "1"
+      ],
+      [
+        "2.5",
+        "2",
+        0,
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "0",
+        0,
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "pressure roomslop",
+      "solid. I wish it had some color or deco changes but overall cool ideas.",
+      "Regular room plat with loose correlation to the theme",
+      "Fairly fun, the plates in room 9 should be fixed so it does not automatically kill you for standing still too long. Nice ideas though.",
+      "Interesting ideas despite being a room level, but it doesn’t really stand out much beyond the decoration and gimmicks."
+    ],
+    "levelVersion": 2,
+    "updateDate": "1 hour",
+    "objectCount": 3572,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0a4123f0c18265b5ea47e1",
+    "levelID": 140613072,
+    "levelName": "Mythical Seal Cave",
+    "creators": [
+      "Weegio",
+      "",
+      ""
+    ],
+    "discordUsername": "weegio",
+    "finalScore": 32.3,
+    "placement": 44,
+    "judgeScores": [
+      [
+        "3",
+        "3",
+        0,
+        "2",
+        "2"
+      ],
+      [
+        "1.5",
+        "1.5",
+        0,
+        "1.5",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "1.5",
+        "1",
+        0,
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Cool classic platforming level, colors could use some work in my opinion though. Also wish the outside water gimmick was used a bit more.",
+      "seals :)",
+      "Interesting level with some cool basic mechanics.",
+      "The pressure gauge feels a bit like a glorified timer. I think having some way to regain durability or lose it would make it feel a bit more interactive rather than just being a timed level.",
+      "Decent level overall, but it doesn’t really stand out much to me in terms of gameplay and deco."
+    ],
+    "levelVersion": 1,
+    "updateDate": "23 minutes",
+    "objectCount": 12294,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "v81znrgUDOM"
+  },
+  {
+    "_id": "6a0a9907f0c18265b5ea47ed",
+    "levelID": 140630049,
+    "levelName": "COMPRESSOR",
+    "creators": [
+      "ThiKn",
+      "",
+      ""
+    ],
+    "discordUsername": "thikngd",
+    "finalScore": 82.8,
+    "placement": 2,
+    "judgeScores": [
+      [
+        "5",
+        "5",
+        "2",
+        "4.5",
+        "4"
+      ],
+      [
+        "3.5",
+        "4",
+        "2",
+        "3",
+        "4"
+      ],
+      [
+        "3.5",
+        "4.5",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "4.5",
+        "5",
+        "2",
+        "4",
+        "5"
+      ],
+      [
+        "4.5",
+        "5",
+        "2",
+        "4.5",
+        "4.5"
+      ]
+    ],
+    "judgeComments": [
+      "VERY good puzzle design and gimmick, well done.",
+      "very fun + very well made!",
+      "Phenomenal gimmick, interesting gameplay with slight flaws but decent decoration.",
+      "Fantastic gimmick that's entirely original. Amazing level and interpretation of the theme",
+      "Not much to say about the level overall that hasn’t already been said, genuinely excellent work!"
+    ],
+    "levelVersion": 2,
+    "updateDate": "19 minutes",
+    "objectCount": 12858,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "AJc7lPa2oQM"
+  },
+  {
+    "_id": "6a0ae411f0c18265b5ea47f9",
+    "levelID": 140638935,
+    "levelName": "Under Pressure",
+    "creators": [
+      "Tro6",
+      "",
+      ""
+    ],
+    "discordUsername": "tro05",
+    "finalScore": 64.1,
+    "placement": 14,
+    "judgeScores": [
+      [
+        "2",
+        "2.5",
+        "3",
+        "4",
+        "2.5"
+      ],
+      [
+        "4",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "3",
+        "3.5",
+        "3"
+      ],
+      [
+        "3",
+        "3.5",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "2.5",
+        "2",
+        "3",
+        "3",
+        "2.5"
+      ]
+    ],
+    "judgeComments": [
+      "Some parts feel a little bit hard to see/read, other than that cool level.",
+      "awesome for a first plat. has really good tension and pressure. not a massive fan of how zoomed the camera at the end is.",
+      "Strong platforming gameplay with a decent gimmick and fun routing.",
+      "Pretty fun entry! Nice theming too.",
+      "The atmosphere in this level is definitely solid."
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 32948,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0aee9df0c18265b5ea47fc",
+    "levelID": 140640347,
+    "levelName": "Beneath The Surface",
+    "creators": [
+      "Yestezz",
+      "Cavewater",
+      ""
+    ],
+    "discordUsername": "yestez",
+    "finalScore": 30.15,
+    "placement": 49,
+    "judgeScores": [
+      [
+        "1",
+        "2",
+        0,
+        "1.5",
+        "0"
+      ],
+      [
+        "2",
+        "1.5",
+        0,
+        "2.25",
+        "2"
+      ],
+      [
+        "2.5",
+        "2",
+        0,
+        "2.5",
+        "1"
+      ],
+      [
+        "2.5",
+        "0",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "1.5",
+        "1.5",
+        0,
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Way too unforgiving to learn, especially with no practice mode.",
+      "I wish this had some form of practice mode so you can learn it. Cool level though!",
+      "Regular speedrun plat, not bad but doesnt cater much to the theme.",
+      "Very difficult entry, pretty neat speedrun level but lacking a bit in decoration and theming.",
+      "Not bad overall, although I'd have liked more detail in the decoration and theme."
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 19853,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b248ef0c18265b5ea480b",
+    "levelID": 140650384,
+    "levelName": "all this pressure",
+    "creators": [
+      "VulkanoGrinder",
+      "",
+      ""
+    ],
+    "discordUsername": "vulkanogrindergd",
+    "finalScore": 31.25,
+    "placement": 47,
+    "judgeScores": [
+      [
+        "2.5",
+        "1",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "1.5",
+        "2.75",
+        0,
+        "1.75",
+        "3"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "2.5",
+        "1"
+      ],
+      [
+        "2",
+        "2.5",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        0,
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Not a fan of the lack of checkpoints.",
+      "love the quiz section unironically. I wish it was a bit longer with the flood gameplay. Cool ideas though.",
+      "Decent base but feels a little unfinished.",
+      "A little short and deco could be improved but not bad.",
+      "Interesting ideas, but I’m not really a fan of the final result."
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 4020,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b2f1af0c18265b5ea480e",
+    "levelID": 140652858,
+    "levelName": "Fries in the bag",
+    "creators": [
+      "MrSqueeg",
+      "",
+      ""
+    ],
+    "discordUsername": "mrsqueeg",
+    "finalScore": 60.1,
+    "placement": 18,
+    "judgeScores": [
+      [
+        "4",
+        "5",
+        "3",
+        "2.5",
+        "4"
+      ],
+      [
+        "3",
+        "4.5",
+        "3",
+        "2",
+        "4"
+      ],
+      [
+        "1.5",
+        "2.5",
+        "3",
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "3.5",
+        "3",
+        "2.5",
+        "3"
+      ],
+      [
+        "1.5",
+        "1.5",
+        "3",
+        "1.5",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Very funny concept and well executed, just way too many orders required.",
+      "average work experience. needs a lot of polish but fun and original. finish this",
+      "Interesting cooking game but introduces too many mechanics at once",
+      "Fun level but the amount of orders required to win is far too many.",
+      "Definitely needs more work, but I’m curious to see the final result."
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 4683,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b5a76f0c18265b5ea4817",
+    "levelID": 140661391,
+    "levelName": "the pressure is here",
+    "creators": [
+      "axelito2012",
+      "ddooms",
+      "lownegd"
+    ],
+    "discordUsername": "axelaxolotl2024_85115",
+    "finalScore": 31.6,
+    "placement": 46,
+    "judgeScores": [
+      [
+        "2.5",
+        "0",
+        "2",
+        "1.5",
+        "0"
+      ],
+      [
+        "1.5",
+        "2.5",
+        "2",
+        "2",
+        "1.5"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "1.5",
+        "0.5"
+      ],
+      [
+        "2.5",
+        "0",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "0",
+        "2",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "roomslop",
+      "has some cool ideas.",
+      "Not a bad level, just feels a little forced regarding the theme, timer feels out of place.",
+      "A bit repetitve and not very on theme even with just a timer which is way too lenient.",
+      "Pretty solid overall, but doesn’t stand out much to me in terms of theme and deco."
+    ],
+    "levelVersion": 1,
+    "updateDate": "37 minutes",
+    "objectCount": 11759,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "myx4gZoS7PA"
+  },
+  {
+    "_id": "6a0b71f1f0c18265b5ea4826",
+    "levelID": 140668518,
+    "levelName": "SpectralScuffle Demo",
+    "creators": [
+      "Arcadiac",
+      "Kazmik",
+      "ItsZii"
+    ],
+    "discordUsername": "arcadiacmaniac",
+    "finalScore": 79.1,
+    "placement": 3,
+    "judgeScores": [
+      [
+        "4",
+        "5",
+        "3",
+        "3.5",
+        "4"
+      ],
+      [
+        "2",
+        "4.25",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "5",
+        "4.5",
+        "3",
+        "4",
+        "5"
+      ],
+      [
+        "4",
+        "4",
+        "3",
+        "2",
+        "3.5"
+      ],
+      [
+        "4",
+        "3.5",
+        "3",
+        "3",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Great ideas, just needs some balancing. Basic turrets feel way too powerful, and the stronger towers don't really help all that much.",
+      "cool stuff. looking forward to the finished version.",
+      "Amazing.",
+      "Pretty fun tower defense type of level, I can see the Terraria x Dungeon Defenders inspiration",
+      "I’m excited to see the final version soon, I really enjoyed this level honestly."
+    ],
+    "levelVersion": 2,
+    "updateDate": "4 minutes",
+    "objectCount": 22906,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b81ae8da3e93e28777dad",
+    "levelID": 140453936,
+    "levelName": "Hydrostatic Pressure",
+    "creators": [
+      "SwiftpawFan12",
+      "bGhan",
+      ""
+    ],
+    "discordUsername": "electric_zeke",
+    "finalScore": 31.7,
+    "placement": 45,
+    "judgeScores": [
+      [
+        "1.5",
+        "1",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "2.25",
+        "2",
+        "2",
+        "2.5",
+        "3"
+      ],
+      [
+        "2",
+        "1",
+        "2",
+        "1.5",
+        "0.5"
+      ],
+      [
+        "2",
+        "0",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "0",
+        "2",
+        "1",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Very unfinished.",
+      "has a lot of charm. enjoyed this a lot!",
+      "Interesting idea but feels a bit incomplete.",
+      "Execution of the pressure theme could be improved and the gameplay had some rough areas.",
+      "I really like the concept, but why does the timer start before the animation even finishes?"
+    ],
+    "levelVersion": 4,
+    "updateDate": "14 minutes",
+    "objectCount": 50005,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b8cbc470c08db94961cb4",
+    "levelID": 140674706,
+    "levelName": "Inflate Isle Demo",
+    "creators": [
+      "YESEvoi",
+      "",
+      ""
+    ],
+    "discordUsername": "yesevoi",
+    "finalScore": 61.2,
+    "placement": 16,
+    "judgeScores": [
+      [
+        "3.5",
+        "4",
+        "3",
+        "3.5",
+        "3"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "2.5",
+        "3"
+      ],
+      [
+        "3.5",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "2.5",
+        "3.5",
+        "3",
+        "2.5",
+        "2.5"
+      ],
+      [
+        "2.5",
+        "1.5",
+        "3",
+        "2",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Cool ideas just unfortunately a bit buggy.",
+      "enjoyable. unpolished in many gameplay areas but it is a demo so its chill. hope to see it fixed up and fully released.",
+      "Incomplete, but well done regardless.",
+      "I really like the ideas but it needs some polishing up.",
+      "Not bad, has solid ideas."
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 25785,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0bd5370bf02cde7c7eb602",
+    "levelID": 140672800,
+    "levelName": "When i dont have a",
+    "creators": [
+      "Ruletoedus",
+      "",
+      ""
+    ],
+    "discordUsername": "Ruletoedus",
+    "finalScore": 60.3,
+    "placement": 17,
+    "judgeScores": [
+      [
+        "3.5",
+        "3.5",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "2.5",
+        "3.5",
+        "3",
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "1.5",
+        "2",
+        "3",
+        "2",
+        "1.5"
+      ]
+    ],
+    "judgeComments": [
+      "Great atmosphere, just wish that there was a bit more visual indication on how things worked, as well as of the current depth. Really great start here, hope to see it expanded into a full polished level at some point.",
+      "cool concept. needs a tutorial or better explanation really badly. also a bit unpolished, but the ideas are super cool.",
+      "Well-rounded experience, but did take some time to get the hang of it",
+      "Pretty neat, could use some better instructions to make it more understandable.",
+      "Interesting ideas, but the execution would’ve been much better with a clearer sense of the overall objective."
+    ],
+    "levelVersion": 2,
+    "updateDate": "5 hours",
+    "objectCount": 1928,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cea2cbd6642fddad7cb",
+    "levelID": 127696298,
+    "levelName": "Ball Transportation",
+    "creators": [
+      "Miel425",
+      "",
+      ""
+    ],
+    "discordUsername": "miel425",
+    "judgeScores": [
+      [
+        "3.5",
+        "1.5",
+        "5",
+        "1",
+        "3"
+      ],
+      [
+        "2.5",
+        "3",
+        "4",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1.5",
+        "1.5",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "Good theme execution, unfortunately the deco is a bit lackluster and the gimmick isn't the most original",
+      "Ballue. Wind section was hard to navigate. had some gameplay issues but overall very cool concept.",
+      "Cool concept, I have seen similar ideas but it's a neat level.",
+      "Neat idea, course could have been made more intuitive and fun",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 day",
+    "objectCount": 7255,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 42.4,
+    "placement": 22,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cf62cbd6642fddad7e6",
+    "levelID": 127717357,
+    "levelName": "Stuck in Cave HELP",
+    "creators": [
+      "robotnipper",
+      "",
+      ""
+    ],
+    "discordUsername": "robotnipper",
+    "judgeScores": [
+      [
+        "3.75",
+        "4",
+        "4",
+        "3.5",
+        "4"
+      ],
+      [
+        "3.99",
+        "4",
+        "4",
+        "2.75",
+        "2"
+      ],
+      [
+        "4",
+        "2",
+        "3",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "2",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "3",
+        "1",
+        "2",
+        "3",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Really good game design, just wish I was told I had a double jump. Also should use points leaderboard.",
+      "use the points leaderboard. the multipliers and random gameplay made this enjoyable. very swag.",
+      "Neat clicker/tycoon game, would be nice to see even more theme representation here but it's cool still :)",
+      "Very fun tycoon level! The moving platforms add nice variety",
+      "I learned how to mine with this level... fun to play, tbh"
+    ],
+    "levelVersion": 3,
+    "updateDate": "5 hours",
+    "objectCount": 4536,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 65.78,
+    "placement": 4,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cf82cbd6642fddad7e9",
+    "levelID": 127717833,
+    "levelName": "astral Zone",
+    "creators": [
+      "DueConic",
+      "",
+      ""
+    ],
+    "discordUsername": "dueconic",
+    "judgeScores": [
+      [
+        "1",
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "1",
+        "1.5",
+        "0"
+      ],
+      [
+        "2",
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Too short. Also offscreen gameplay.",
+      "short level, I wish it had a bit more. Also a bit unclear as to how the theme ties in.",
+      "Feels a bit too rushed, but I can appreciate the effort.",
+      "A little short and the decoration could use some work",
+      "Not a big fan because the final result could have been polished better, but it's improvable"
+    ],
+    "levelVersion": 1,
+    "updateDate": "15 hours",
+    "objectCount": 1307,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 23.2,
+    "placement": -2,
+    "showcase": ""
+  },
+  {
+    "_id": "695bddc6a6a746a9b2e71843",
+    "levelID": 130844801,
+    "levelName": "Closed Circuit",
+    "creators": [
+      "ratliffigd",
+      "",
+      ""
+    ],
+    "discordUsername": "ratliffi",
+    "finalScore": 61.7,
+    "placement": 18,
+    "judgeScores": [
+      [
+        "3.5",
+        "4",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "3.5",
+        0,
+        "3",
+        "2.5"
+      ],
+      [
+        "3.5",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "3.5",
+        "3",
+        0,
+        "3",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Very fun idea, wish it was longer.",
+      "Fun level. I wish it was a little longer. Very good tradeoff of opening doors vs having to return to power up.",
+      "Really fun and simple but effective gimmick, would love to see an expansion on it.",
+      "Nice level, It's a bit short but I like the gimmick, opening doors with power is a nice idea to make it a bit more challenging.",
+      "One of the most comfortable levels I've played in a long time, quite intuitive and easy to read."
+    ],
+    "levelVersion": 4,
+    "updateDate": "10 hours",
+    "objectCount": 12074,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091cfd2cbd6642fddad7f5",
+    "levelID": 127725271,
+    "levelName": "Last Ending",
+    "creators": [
+      "Zacbanette",
+      "playactionn",
+      ""
+    ],
+    "discordUsername": "\"zacban.\" or \"play.action\"",
+    "judgeScores": [
+      [
+        "3.6",
+        "4",
+        "3",
+        "4",
+        "3"
+      ],
+      [
+        "3.5",
+        "3.25",
+        "3",
+        "3",
+        "0"
+      ],
+      [
+        "3",
+        "2",
+        "3",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "3",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "2",
+        "2",
+        "3",
+        "3",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Really good gimmick and gameplay, unfortunately held back by the main gimmick being a bit finnicky.",
+      "the grabbing mechanic is cool but is quite difficult to use.",
+      "Neat foddian with a solid gimmick- though not the most original idea, I do like the rope pulling mechanic. ",
+      "Good stuff, very nice take on a foddian style level, only complain is that its pretty easy to miss that you need to power the elevator",
+      "Despite being very difficult to play, I liked the final result"
+    ],
+    "levelVersion": 4,
+    "updateDate": "5 hours",
+    "objectCount": 8674,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 61.05,
+    "placement": 10,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d122cbd6642fddad81f",
+    "levelID": 127729461,
+    "levelName": "Orb Deliverman",
+    "creators": [
+      "Tiga3000",
+      "",
+      ""
+    ],
+    "discordUsername": "Tiga_3000",
+    "judgeScores": [
+      [
+        "3",
+        "2",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "2",
+        "3",
+        "1.5",
+        "1"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "1",
+        "1.5"
+      ],
+      [
+        "1",
+        "2",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "1.5",
+        "2",
+        "2.5",
+        "1",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Cool ideas, just wish that the level was a little longer and had some more unique uses for the orbs.",
+      "solid concept",
+      "Cool gimmick, just needs more expansion on the gameplay and more decoration.",
+      "Fun idea, I like the concept of delivering the different orbs, the player feels a bit too fast to control sometimes though. Gameplay and deco could also use some work",
+      "I liked the ideas"
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 3115,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 36.5,
+    "placement": 26,
+    "showcase": ""
+  },
+  {
+    "_id": "695c4363eab25d62f8fc9a52",
+    "levelID": 130890779,
+    "levelName": "Power Temple",
+    "creators": [
+      "MkoMegzz",
+      "",
+      ""
+    ],
+    "discordUsername": "mkomeg",
+    "finalScore": 62.8,
+    "placement": 17,
+    "judgeScores": [
+      [
+        "3",
+        "2.5",
+        "2",
+        "4",
+        "2"
+      ],
+      [
+        "4",
+        "3.5",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "3.5",
+        "4",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "3.5",
+        "3",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "2.5",
+        "2",
+        "2",
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool level, some of the orb/wall colors might be a bit too close together though.",
+      "Only issue is that the colors were similar for the orbs and that made it confusing. Cool rooms and autoscroller at the end. Enjoyed.",
+      "Fun mechanic with engaging gameplay",
+      "Enjoyable entry, it can be a bit confusing to tell which orb does what in the early sections when they share the same color, but still fun.",
+      "Good idea, but I didn't find it that comfortable to play in some sections."
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 0,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c35475e974b437653e2d7",
+    "levelID": 130883830,
+    "levelName": "Night Shift",
+    "creators": [
+      "Xeronin",
+      "",
+      ""
+    ],
+    "discordUsername": "xeronit",
+    "finalScore": 48.25,
+    "placement": 36,
+    "judgeScores": [
+      [
+        "3",
+        "4",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "2.5",
+        "4",
+        0,
+        "2.25",
+        "4"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "2.5",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        0,
+        "3",
+        "0"
+      ],
+      [
+        "3",
+        "2.5",
+        0,
+        "2",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Very fun idea but the power drains way too quickly.",
+      "I enjoyed this quite a bit. The level would be easier with a better power crank as well as maybe randomized tasks. Overall a solid level.",
+      "",
+      "The window to get all the tasks done is very tight and having to constantly return to the generator was not the most fun, needs some balancing.",
+      "Good ideas implemented, both in decoration and theme."
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 3734,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d112cbd6642fddad81c",
+    "levelID": 127729422,
+    "levelName": "lunarham COW",
+    "creators": [
+      "cutefemboyOWO",
+      "",
+      ""
+    ],
+    "discordUsername": "cockmaster4784",
+    "judgeScores": [
+      [
+        "1",
+        "3.5",
+        "2.5",
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "2",
+        "3",
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "1",
+        "1",
+        "2",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Cutscenes take way too long to play out, and also softlock the player half the time.",
+      "cow",
+      "Unusual experience, but entertaining",
+      "Softlocked during two cutscenes, level could use some bugfixing, funny ideas though",
+      "Interesting to play def"
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 3156,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 28.9,
+    "placement": 31,
+    "showcase": ""
+  },
+  {
+    "_id": "695c429c843828becdb9cd4f",
+    "levelID": 130890750,
+    "levelName": "chernobyl",
+    "creators": [
+      "ArrowSlashArrow",
+      "",
+      ""
+    ],
+    "discordUsername": "arrowslasharrow",
+    "finalScore": 46.2,
+    "placement": 39,
+    "judgeScores": [
+      [
+        "2.5",
+        "5",
+        "2",
+        "1.5",
+        "4"
+      ],
+      [
+        "1",
+        "4",
+        "2",
+        "0.5",
+        "2"
+      ],
+      [
+        "2",
+        "3",
+        "2",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "4",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "1.5",
+        "2",
+        "2",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Really really awesome idea, just needs more time and polish to be executed properly. Hope to see this turned into a fully fleshed out level sometime.",
+      "Very cool concept, but very buggy and unfinished. Has potential for sure.",
+      "",
+      "Creative idea but needs some more work.",
+      "Interesting idea, but I didn't really like the execution."
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 minute",
+    "objectCount": 3795,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c4299843828becdb9cd49",
+    "levelID": 130890340,
+    "levelName": "Carnelian",
+    "creators": [
+      "AzurianFX",
+      "OWOSI",
+      "ekisacik"
+    ],
+    "discordUsername": "azurianfx",
+    "finalScore": 87.1,
+    "placement": 1,
+    "judgeScores": [
+      [
+        "4.5",
+        "5",
+        "2",
+        "4",
+        "5"
+      ],
+      [
+        "4.5",
+        "5",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "5",
+        "4.5",
+        "2",
+        "3.5",
+        "5"
+      ],
+      [
+        "5",
+        "5",
+        "2",
+        "4",
+        "5"
+      ],
+      [
+        "4.5",
+        "4",
+        "2",
+        "4.5",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "I LOVE SHELL JUMPING",
+      "Plays super well. Very awesome.",
+      "Amazing gimmick, amazing gameplay, no issues here.",
+      "Absolutely amazing gimmick platformer, one of my favorite gimmick pemons I have ever played, super creative!",
+      "Pretty peak, incredible work!"
+    ],
+    "levelVersion": 1,
+    "updateDate": "9 minutes",
+    "objectCount": 39311,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695bddcfa6a746a9b2e71855",
+    "levelID": 130865928,
+    "levelName": "Watch Out",
+    "creators": [
+      "Torchi20",
+      "",
+      ""
+    ],
+    "discordUsername": "aoyuki9999",
+    "finalScore": 54.8,
+    "placement": 29,
+    "judgeScores": [
+      [
+        "3",
+        "4",
+        "1",
+        "3",
+        "0"
+      ],
+      [
+        "2.5",
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "3.5",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "4",
+        "1",
+        "2",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "1",
+        "2",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Having to wait for the cycles on every checkpoint respawn is really annoying. Also last checkpoint is way too long.",
+      "Quite cool! Maybe make the player start on screen.",
+      "Solid gimmick and gameplay.",
+      "Neat level, I like the ideas just wish it was explored a bit more.",
+      "This type of mechanics is somewhat conventional, but it's not bad, although some sections have been uncomfortable to play."
+    ],
+    "levelVersion": 1,
+    "updateDate": "24 minutes",
+    "objectCount": 3891,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c020208deaafe85d18c2d",
+    "levelID": 130873707,
+    "levelName": "Mirwoar",
+    "creators": [
+      "Zacbanette",
+      "AstraliGD",
+      ""
+    ],
+    "discordUsername": "zacban.",
+    "finalScore": 78.1,
+    "placement": 5,
+    "judgeScores": [
+      [
+        "4.5",
+        "5",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "4.5",
+        "4.5",
+        "2",
+        "3",
+        "5"
+      ],
+      [
+        "4.5",
+        "4",
+        "2",
+        "3.5",
+        "4"
+      ],
+      [
+        "3",
+        "4",
+        "2",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "4.5",
+        "2",
+        "3.5",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Incredibly well designed puzzles. Also ending is funny.",
+      "Exceptional puzzles. A decent bit buggy right now, with some softlocks. Please fix, amazing work.",
+      "Incredibly creative gameplay paired with good visuals and effect work.",
+      "Very nice puzzle level, other than one invisible block making a puzzle a bit needlessly confusing I really enjoyed this.",
+      "This is so insane, excellent job!"
+    ],
+    "levelVersion": 1,
+    "updateDate": "31 minutes",
+    "objectCount": 20581,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091d172cbd6642fddad828",
+    "levelID": 127729464,
+    "levelName": "Space Pilot",
+    "creators": [
+      "Redmond3",
+      "",
+      ""
+    ],
+    "discordUsername": "redmondgd",
+    "judgeScores": [
+      [
+        "3",
+        "2",
+        "2",
+        "2.5",
+        "1"
+      ],
+      [
+        "3",
+        "3",
+        "3.5",
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "2.5",
+        "2.5",
+        "2.5",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2",
+        "1",
+        "1"
+      ],
+      [
+        "2.5",
+        "0",
+        "2",
+        "2",
+        "1.5"
+      ]
+    ],
+    "judgeComments": [
+      "Cool ideas, the boosters are a neat concept. Ending is a bit abrupt though.",
+      "has some cool ideas. cool level.",
+      "Solid, would be good to see it expanded on, and with some of the bugs ironed out too.",
+      "Not a bad idea, just needs a bit more polishing and could be expanded upon a bit more",
+      "Not bad; the gameplay is decent, although I'd like more originality "
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 hours",
+    "objectCount": 4631,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 46.4,
+    "placement": 21,
+    "showcase": ""
+  },
+  {
+    "_id": "695bddcca6a746a9b2e7184f",
+    "levelID": 130864039,
+    "levelName": "I Wanna Be A QUANT",
+    "creators": [
+      "GDvesuvius",
+      "",
+      ""
+    ],
+    "discordUsername": "gdvesuvius",
+    "finalScore": 58.4,
+    "placement": 23,
+    "judgeScores": [
+      [
+        "4.5",
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      [
+        "2.5",
+        "4",
+        "2",
+        "2",
+        "4"
+      ],
+      [
+        "3.5",
+        "3",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "0",
+        "3.5",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "1",
+        "4",
+        "2",
+        "3",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "i made BANK",
+      "LOL",
+      "Stocks",
+      "Cute little auto minigame, was fun to get the coins",
+      "I also wanna to be a QUANT."
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 2687,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b2617f0bedd13768b9d23",
+    "levelID": 130839875,
+    "levelName": "Reach For Greatness",
+    "creators": [
+      "nexter",
+      "",
+      ""
+    ],
+    "discordUsername": "nnexterr",
+    "finalScore": 71.8,
+    "placement": 9,
+    "judgeScores": [
+      [
+        "4",
+        "5",
+        0,
+        "4",
+        "3"
+      ],
+      [
+        "4.5",
+        "5",
+        0,
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "4",
+        0,
+        "3.5",
+        "3"
+      ],
+      [
+        "4.5",
+        "4",
+        0,
+        "3.5",
+        "4"
+      ],
+      [
+        "3.5",
+        "3",
+        0,
+        "3",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Very unique idea, unfortunately suffers from some clicks feeling WAY harder than others.",
+      "Very fun. Good puzzles and exceptionally unique gimmick that adds onto the base gd feel. Swag money.",
+      "Creative and plays very well.",
+      "Very nice level, the gimmick is well executed and the puzzle solving is very fun.",
+      "A good way to use an uncommon mechanic in current levels; I liked the final result."
+    ],
+    "levelVersion": 1,
+    "updateDate": "18 minutes",
+    "objectCount": 24054,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b163304f0cfa21974f06e",
+    "levelID": 130835029,
+    "levelName": "Recharged",
+    "creators": [
+      "thearmyants",
+      "",
+      ""
+    ],
+    "discordUsername": "thearmyants",
+    "finalScore": 56,
+    "placement": 27,
+    "judgeScores": [
+      [
+        "3.5",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "3.5",
+        "3",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "2.5",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool idea with good execution. Last part feels a bit rushed though.",
+      "Balancing is wild but level is fun and gimmick is cool.",
+      "Straight forward, but fun.",
+      "Nice level, gimmick is executed well and the gameplay is fun.",
+      "Very creative overall, quite intuitive, and fun to play."
+    ],
+    "levelVersion": 1,
+    "updateDate": "55 minutes",
+    "objectCount": 16379,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c408fa04639c8ebd24f51",
+    "levelID": 130889512,
+    "levelName": "robot exchangeation",
+    "creators": [
+      "Miel425",
+      "",
+      ""
+    ],
+    "discordUsername": "miel425",
+    "finalScore": 53.4,
+    "placement": 31,
+    "judgeScores": [
+      [
+        "3",
+        "2",
+        "2",
+        "2",
+        "0"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "2",
+        "1.5",
+        "3"
+      ],
+      [
+        "3",
+        "3.5",
+        "2",
+        "2",
+        "2.5"
+      ],
+      [
+        "3",
+        "4",
+        "2",
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        "2",
+        "2",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool idea, a bit unbalanced unfortunately. Some puzzles are really well designed, some need some work though.",
+      "Very cool concept. Once you understand how it works it makes for some cool puzzles. A little buggy but I blame gd.",
+      "Super creative but held back by visuals and some slight bugs/gameplay quirks.",
+      "The gimmick is very fun, definitely fits the theme and subthemes.",
+      "An interesting way to use one of the sub-theme, but I would have preferred a bit more originality. Still, it's not bad."
+    ],
+    "levelVersion": 2,
+    "updateDate": "10 minutes",
+    "objectCount": 6281,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "69091ce72cbd6642fddad7c5",
+    "levelID": 127673833,
+    "levelName": "Unicyclist",
+    "creators": [
+      "Yestezz",
+      "",
+      ""
+    ],
+    "discordUsername": "yestez",
+    "judgeScores": [
+      [
+        "2",
+        "3",
+        "3",
+        "1",
+        "0"
+      ],
+      [
+        "2.5",
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "1",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "2",
+        "1.5",
+        "1",
+        "1"
+      ],
+      [
+        "1",
+        "1",
+        "1",
+        "1",
+        "0"
+      ]
+    ],
+    "judgeComments": [
+      "the hitboxes on what actually kills the player felt really unclear to me, might be bugged",
+      "simple deco with a funny gimmick. needs a lot of polish but has potential.",
+      "Interesting mechanic, but unfortunately unenjoyable to play, decoration wasn't too bad",
+      "Pretty funny idea but the gameplay drags it down",
+      "Quite an interesting idea, but needs a lot more refinement in general terms"
+    ],
+    "levelVersion": 2,
+    "updateDate": "1 day",
+    "objectCount": 5968,
+    "jamNumber": 1,
+    "updateRestricted": 1,
+    "finalScore": 30.6,
+    "placement": 29,
+    "showcase": ""
+  },
+  {
+    "_id": "695c429d843828becdb9cd52",
+    "levelID": 130890728,
+    "levelName": "Night Life",
+    "creators": [
+      "dpoopoop",
+      "",
+      ""
+    ],
+    "discordUsername": "twinkx_",
+    "finalScore": 64.45,
+    "placement": 13,
+    "judgeScores": [
+      [
+        "3",
+        "5",
+        "1",
+        "5",
+        "4"
+      ],
+      [
+        "2",
+        "5",
+        "1",
+        "3.75",
+        "3"
+      ],
+      [
+        "0.5",
+        "3",
+        "1",
+        "4",
+        "3.5"
+      ],
+      [
+        "3",
+        "4",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "4",
+        "1",
+        "3.5",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "I HAVE 15 MILLION POWER IN GEOMETRY DASH",
+      "She lunar on my jam till I build",
+      "Really strong visuals but held back by the lack of gameplay",
+      "Very funny entry, enjoyed watching it",
+      "Creative in every sense of the word, I absolutely love the final result!"
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 minute",
+    "objectCount": 0,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": "abtFrlrYnbs"
+  },
+  {
+    "_id": "695c35405e974b437653e2d1",
+    "levelID": 130882064,
+    "levelName": "When i can do a",
+    "creators": [
+      "Ruletoedus",
+      "",
+      ""
+    ],
+    "discordUsername": "ruletoedus",
+    "finalScore": 49.1,
+    "placement": 35,
+    "judgeScores": [
+      [
+        "2",
+        "3.5",
+        "2",
+        "3",
+        "1"
+      ],
+      [
+        "2.5",
+        "3",
+        "2",
+        "1.5",
+        "1"
+      ],
+      [
+        "3",
+        "2.5",
+        "2",
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "3",
+        "2",
+        "3",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Very cool ideas but unfortunately very unintuitive. Wish there were icons for all the currencies + had the first page on UI instead of being a page you have to scroll to.",
+      "Could be more clear what to do. Also, the menus are unclear when you hit buttons. Having more UI feedback when the player buys something such as sfx or pulses would be very useful.",
+      "Decent town builder/tycoon game",
+      "Cool entry, would be nice if you could see the map at all times and the currencies were a UI element instead, nice level tho.",
+      "It's a bit hard to understand the dynamics of the level at first time, but it's not bad."
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 6156,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695b163004f0cfa21974f068",
+    "levelID": 130821464,
+    "levelName": "Slam Power",
+    "creators": [
+      "GDnewfie",
+      "",
+      ""
+    ],
+    "discordUsername": "gdnewfie",
+    "finalScore": 51.7,
+    "placement": 32,
+    "judgeScores": [
+      [
+        "3.5",
+        "4",
+        "1",
+        "2",
+        "1"
+      ],
+      [
+        "2.5",
+        "3",
+        "1",
+        "1.5",
+        "1"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "1",
+        "1.5",
+        "2.5"
+      ],
+      [
+        "2",
+        "2",
+        "1",
+        "2",
+        "0"
+      ],
+      [
+        "2.5",
+        "2",
+        "1",
+        "2",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool idea, feels a bit too short though",
+      "Cool ideas, I wish it as longer. Slamming into the bats was cool.",
+      "Very fun, wish it was expanded on further.",
+      "Nice entry, the gameplay can get a bit annoying at times because killing enemies is a bit confusiing and not being able to buffer jumps is an unfortunate side effect of the gimmick, not bad though.",
+      "I genuinely liked the mechanics used here, the decoration is acceptable, but in terms of gp it's nice."
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 hours",
+    "objectCount": 4650,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c1483b631c223fa1444dc",
+    "levelID": 130879706,
+    "levelName": "Spider Smash",
+    "creators": [
+      "panap",
+      "",
+      ""
+    ],
+    "discordUsername": "panap",
+    "finalScore": 63.8,
+    "placement": 15,
+    "judgeScores": [
+      [
+        "2",
+        "3",
+        "1",
+        "2.5",
+        "1"
+      ],
+      [
+        "4",
+        "3.5",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "4",
+        "3.5",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "4",
+        "1",
+        "2.5",
+        "2"
+      ],
+      [
+        "4",
+        "3.5",
+        "1",
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Cool gimmick but there should really be a checkpoint after every puzzle. Having to re-do puzzles after already solving them is really annoying.",
+      "Good puzzles and good gimmick. Fun level!",
+      "",
+      "Fun level, deco can improved a bit and the gameplay can get a bit annoying in some areas.",
+      "I have rarely seen this type of mechanic implemented in this way, quite entertaining overall!"
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 minutes",
+    "objectCount": 25432,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "695c4297843828becdb9cd43",
+    "levelID": 130890500,
+    "levelName": "Sacrifice",
+    "creators": [
+      "Astralgi",
+      "",
+      ""
+    ],
+    "discordUsername": "astralgi",
+    "finalScore": 64.3,
+    "placement": 14,
+    "judgeScores": [
+      [
+        "3",
+        "4",
+        "1",
+        "3.5",
+        "2"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "1",
+        "4",
+        "3"
+      ],
+      [
+        "3",
+        "3.5",
+        "1",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "4",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "3",
+        "2",
+        "1",
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Neat, feels a little short though.",
+      "Looks really good, and plays good too.",
+      "",
+      "Great entry, really enjoyed the gimmick of this one",
+      "The atmosphere is phenomenal."
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 15766,
+    "jamNumber": 2,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a08f592dc36c273e8d61b9d",
+    "levelID": 140509153,
+    "levelName": "HIDRAULIC PACMAN",
+    "creators": [
+      "HYPERTR0LLER",
+      "",
+      ""
+    ],
+    "discordUsername": "hypertr0ller",
+    "finalScore": 44.95,
+    "placement": 35,
+    "judgeScores": [
+      [
+        "3.5",
+        "3.5",
+        0,
+        "2.5",
+        "2"
+      ],
+      [
+        "1",
+        "2.5",
+        0,
+        "2.25",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "1.5",
+        0,
+        "2",
+        "1.5"
+      ]
+    ],
+    "judgeComments": [
+      "Very unique idea for a clicker game, unfortunately gets stale very quickly.",
+      "Usual clicker game but plays as you'd expect. No problems.",
+      "Funky tycoon with an interesting gameplay mechanic",
+      "Really fun idea. Just a bit tedious, particularly near the end.",
+      "Didn’t expect a combination of Pac-Man with the current theme of this Jam… very interesting"
+    ],
+    "levelVersion": 4,
+    "updateDate": "3 hours",
+    "objectCount": 1528,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0a1a33aac7d00c87c409ed",
+    "levelID": 140598066,
+    "levelName": "force and demand",
+    "creators": [
+      "sourlimescore",
+      "",
+      ""
+    ],
+    "discordUsername": "speedar435",
+    "finalScore": 45.9,
+    "placement": 31,
+    "judgeScores": [
+      [
+        "3",
+        "2.5",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "2.25",
+        "2.5",
+        0,
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "3",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "3",
+        "3"
+      ],
+      [
+        "2",
+        "1.5",
+        0,
+        "1.5",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Would feel way better if the steam particles weren't invisible 80% of the time. Feels very unfair because of it.",
+      "cool concept! I wish the timed section had an on screen timer, and that the levers to open the doors were more clear.",
+      "Relatively fun level with a pretty solid gimmick.",
+      "Pretty fun! I think the steam lingers for a bit longer than expected and the hitbox is also a bit larger than expected but it was overall a fun level, I enjoyed it!",
+      "Really enjoyable overall, though I don’t really see it as a Harder 7 personally."
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 7152,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0a9a34f0c18265b5ea47f0",
+    "levelID": 140630185,
+    "levelName": "Rateguessr",
+    "creators": [
+      "o0py",
+      "",
+      ""
+    ],
+    "discordUsername": "0gerpon",
+    "finalScore": 54.9,
+    "placement": 23,
+    "judgeScores": [
+      [
+        "3",
+        "5",
+        0,
+        "2.5",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        0,
+        "2.5",
+        "3"
+      ],
+      [
+        "3",
+        "4",
+        0,
+        "3",
+        "3.5"
+      ],
+      [
+        "2",
+        "3",
+        0,
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "3.5",
+        0,
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Neat idea, just wish it had a little bit more time and was randomized instead of being pure muscle memory.",
+      "I wish it was randomized. fun concept!",
+      "Pretty fun stuff, but lacks randomisation, making it a little repetitive.",
+      "Pretty tight time constraint and level requirement. the level relies a bit too much on knowledge of some slightly more obscure levels, but a pretty cool idea!",
+      "Genuinely a really good idea."
+    ],
+    "levelVersion": 1,
+    "updateDate": "22 minutes",
+    "objectCount": 2568,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "GVpem4VOI_w"
+  },
+  {
+    "_id": "6a0b80828da3e93e28777daa",
+    "levelID": 140671824,
+    "levelName": "Balloon Factory",
+    "creators": [
+      "Pwak",
+      "iCyan",
+      "NotReddish"
+    ],
+    "discordUsername": "pwak1",
+    "finalScore": 78.4,
+    "placement": 4,
+    "judgeScores": [
+      [
+        "3.5",
+        "5",
+        "3",
+        "3",
+        "2"
+      ],
+      [
+        "3.5",
+        "4",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "4.5",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "4.5",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "3.5",
+        "4",
+        "3",
+        "3",
+        "3"
+      ]
+    ],
+    "judgeComments": [
+      "Really cool gimmick and well designed puzzles but my brain is too small for this level.",
+      "awesome concept, deco, and execution. very enjoyable. I wish some walls were easier to seperate from background / deco.",
+      "Really cool mechanic, fun creative gameplay.",
+      "Fantastic idea for a gimmick, the illusion of the size change was pulled off very well and the gameplay was fun!",
+      "Takes a bit to solve, but outside of that, feels pretty creative overall."
+    ],
+    "levelVersion": 1,
+    "updateDate": "9 minutes",
+    "objectCount": 33028,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "gElo-qIDFgg"
+  },
+  {
+    "_id": "6a0b81af8da3e93e28777db0",
+    "levelID": 140671756,
+    "levelName": "Pressure box",
+    "creators": [
+      "Rigrufy",
+      "",
+      ""
+    ],
+    "discordUsername": "vospoy_68211",
+    "finalScore": 48.3,
+    "placement": 30,
+    "judgeScores": [
+      [
+        "2",
+        "3.5",
+        "1",
+        "2.5",
+        "1"
+      ],
+      [
+        "2",
+        "2.5",
+        "1",
+        "1.5",
+        "2"
+      ],
+      [
+        "3.5",
+        "3",
+        "1",
+        "3",
+        "3"
+      ],
+      [
+        "2.5",
+        "3",
+        "1",
+        "2",
+        "2.5"
+      ],
+      [
+        "2",
+        "1.5",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "judgeComments": [
+      "Box feels very jank, and the level as a whole feels really unfinished. Would be cool to see bugfixed and turned into a full level though.",
+      "very cool idea but unpolished. has potential for sure.",
+      "Unique and pretty fun to solve.",
+      "Feels like a nice proof of concept, would like to see this longer and more ideas expanded upon.",
+      "Has a lot of potential, though I didn’t completely understand the gimmick."
+    ],
+    "levelVersion": 1,
+    "updateDate": "16 minutes",
+    "objectCount": 1267,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": "-B3XaaN3l-o"
+  },
+  {
+    "_id": "6a0b82dc8da3e93e28777db6",
+    "levelID": 140672549,
+    "levelName": "Hydraulic Press",
+    "creators": [
+      "Paga2000",
+      "",
+      ""
+    ],
+    "discordUsername": "Pagajagamagawaga",
+    "finalScore": 45.4,
+    "placement": 32,
+    "judgeScores": [
+      [
+        "0.5",
+        "4",
+        0,
+        "2",
+        "4"
+      ],
+      [
+        "1.5",
+        "4",
+        0,
+        "2.5",
+        "4"
+      ],
+      [
+        "0",
+        "4",
+        0,
+        "3",
+        "4"
+      ],
+      [
+        "2.5",
+        "3",
+        0,
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "3.5",
+        0,
+        "3",
+        "3.5"
+      ]
+    ],
+    "judgeComments": [
+      "Very funny level.",
+      "peak",
+      "Entertaining and fun to go through",
+      "Pretty funny entry, I like it.",
+      "That spinner made me dizzy a ton."
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 2147,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b840f8da3e93e28777db9",
+    "levelID": 140672531,
+    "levelName": "PressureMeasureLimit",
+    "creators": [
+      "GHHH",
+      "Stellar",
+      "RGZ"
+    ],
+    "discordUsername": "ghhhgd",
+    "finalScore": 66.9,
+    "placement": 11,
+    "judgeScores": [
+      [
+        "2",
+        "3.5",
+        "3",
+        "4",
+        "2"
+      ],
+      [
+        "2",
+        "3",
+        "3",
+        "3.5",
+        "2"
+      ],
+      [
+        "3",
+        "4",
+        "3",
+        "3.5",
+        "3.5"
+      ],
+      [
+        "3",
+        "3.5",
+        "3",
+        "3",
+        "3"
+      ],
+      [
+        "3.5",
+        "4",
+        "3",
+        "4",
+        "4"
+      ]
+    ],
+    "judgeComments": [
+      "Seems like it would be really fun when finished but unfortunately it's VERY unfinished at the moment.",
+      "lots of gimmick ideas and cool stuff, just unfinished. will be awesome when finished tho :)",
+      "Talking to myself was an enlightening experience",
+      "Nice ideas here but definitely needs to be polished up.",
+      "What is this… Absolute cinema."
+    ],
+    "levelVersion": 3,
+    "updateDate": "33 seconds",
+    "objectCount": 48643,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b8b198da3e93e28777dc5",
+    "levelID": 140674427,
+    "levelName": "First Starting",
+    "creators": [
+      "Zacbanette",
+      "ThatRosey",
+      ""
+    ],
+    "discordUsername": "zacban.",
+    "finalScore": 84.5,
+    "placement": 1,
+    "judgeScores": [
+      [
+        "4.5",
+        "4.5",
+        "3",
+        "4",
+        "5"
+      ],
+      [
+        "4",
+        "5",
+        "3",
+        "3",
+        "5"
+      ],
+      [
+        "4.5",
+        "4",
+        "3",
+        "3.5",
+        "4"
+      ],
+      [
+        "4.5",
+        "5",
+        "3",
+        "3",
+        "4"
+      ],
+      [
+        "3.5",
+        "3.5",
+        "3",
+        "3.5",
+        "3.5"
+      ]
+    ],
+    "judgeComments": [
+      "Great idea and execution, but I'm WAYY too uncoordinated for this lol.",
+      "exceptionally awesome. this is so well made! enjoyed solving this a ton.",
+      "Complicated and intricate systems, pretty fun to play.",
+      "Phenomenal entry, one of the more fun resource management levels I have played. The codes were very intuitive and it was very satisfying to complete.",
+      "Huge fan of this style of levels."
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 0,
+    "jamNumber": 3,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6a0b8c458da3e93e28777dc8",
+    "levelID": 140674366,
+    "levelName": "SUBPRESSURE",
+    "creators": [
+      "Jasg51",
+      "",
+      ""
+    ],
+    "discordUsername": "moniker2279",
+    "finalScore": 21.85,
+    "placement": 51,
+    "judgeScores": [
+      [
+        "1",
+        "3",
+        0,
+        "0.5",
+        "0"
+      ],
+      [
+        "1.5",
+        "1",
+        0,
+        "0.25",
+        "1"
+      ],
+      [
+        "2",
+        "1",
+        0,
+        "2",
+        "0.5"
+      ],
+      [
+        "1",
+        "0",
+        0,
+        "1",
+        "0"
+      ],
+      [
+        "2",
+        "0",
+        0,
+        "1.5",
+        "2"
+      ]
+    ],
+    "judgeComments": [
+      "Legitimately made me feel sick to play, the static effect is WAY too strong.",
+      "my eyes can't play this at all, the static effect is way too strong.",
+      "Not a bad level, but feels loose regarding theming.",
+      "Not a fan of the static.",
+      "This level really caught my attention, I’d love to see it finished."
+    ],
+    "levelVersion": 1,
+    "updateDate": "9 minutes",
+    "objectCount": 5669,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
@@ -9004,69 +9067,6 @@ db = [
     "levelVersion": 8,
     "updateDate": "1 hour",
     "objectCount": 9038,
-    "jamNumber": 3,
-    "updateRestricted": 1,
-    "showcase": ""
-  },
-  {
-    "_id": "6a0bd5370bf02cde7c7eb602",
-    "levelID": 140672800,
-    "levelName": "When i dont have a",
-    "creators": [
-      "Ruletoedus",
-      "",
-      ""
-    ],
-    "discordUsername": "Ruletoedus",
-    "finalScore": 60.3,
-    "placement": 17,
-    "judgeScores": [
-      [
-        "3.5",
-        "3.5",
-        "3",
-        "3",
-        "4"
-      ],
-      [
-        "2.5",
-        "3.5",
-        "3",
-        "2",
-        "3"
-      ],
-      [
-        "3",
-        "3",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "3",
-        "3",
-        "3",
-        "3",
-        "3"
-      ],
-      [
-        "1.5",
-        "2",
-        "3",
-        "2",
-        "1.5"
-      ]
-    ],
-    "judgeComments": [
-      "Great atmosphere, just wish that there was a bit more visual indication on how things worked, as well as of the current depth. Really great start here, hope to see it expanded into a full polished level at some point.",
-      "cool concept. needs a tutorial or better explanation really badly. also a bit unpolished, but the ideas are super cool.",
-      "Well-rounded experience, but did take some time to get the hang of it",
-      "Pretty neat, could use some better instructions to make it more understandable.",
-      "Interesting ideas, but the execution would’ve been much better with a clearer sense of the overall objective."
-    ],
-    "levelVersion": 2,
-    "updateDate": "5 hours",
-    "objectCount": 1928,
     "jamNumber": 3,
     "updateRestricted": 1,
     "showcase": ""
@@ -11903,6 +11903,4983 @@ db = [
     "updateDate": "3 minutes",
     "objectCount": 7948,
     "jamNumber": 4,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b26f0a51741e2cd2ef8fe86",
+    "levelID": 154238517,
+    "levelName": "Cognition Scales",
+    "creators": [
+      "LeonXSTP",
+      "",
+      ""
+    ],
+    "discordUsername": "leonxstp",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "24 minutes",
+    "objectCount": 0,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b26fc5d1741e2cd2ef8fe89",
+    "levelID": 154242178,
+    "levelName": "SEESAW CHAOS",
+    "creators": [
+      "MatejWGD",
+      "",
+      ""
+    ],
+    "discordUsername": "matejwgd",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 3559,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b27f75b31e683eb6cfb3b24",
+    "levelID": 154194428,
+    "levelName": "Store Harmony",
+    "creators": [
+      "Ac1dDr0p",
+      "",
+      ""
+    ],
+    "discordUsername": "ac1d_c4ke",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 day",
+    "objectCount": 17809,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b27f75d31e683eb6cfb3b27",
+    "levelID": 154278030,
+    "levelName": "asian bamboo balance",
+    "creators": [
+      "Papa1Destroyer",
+      "",
+      ""
+    ],
+    "discordUsername": "papa1destroyer",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 hours",
+    "objectCount": 6973,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28182831e683eb6cfb3b2a",
+    "levelID": 154294822,
+    "levelName": "Burst Ya Bubble ",
+    "creators": [
+      "GDnewfie",
+      "",
+      ""
+    ],
+    "discordUsername": "gdnewfie",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 9847,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28331d31e683eb6cfb3b2d",
+    "levelID": 154301517,
+    "levelName": "seeing the saws",
+    "creators": [
+      "KSTARVR",
+      "",
+      ""
+    ],
+    "discordUsername": "KSTAR_VR",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "8 minutes",
+    "objectCount": 65535,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2848c6f79efab4bdab2a41",
+    "levelID": 154267534,
+    "levelName": "BalanceYourCheckbook",
+    "creators": [
+      "parrett",
+      "",
+      ""
+    ],
+    "discordUsername": "parrett_ice",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 2,
+    "updateDate": "7 minutes",
+    "objectCount": 4957,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b284b1ef79efab4bdab2a44",
+    "levelID": 154238414,
+    "levelName": "realm of beauty",
+    "creators": [
+      "gimkit38",
+      "",
+      ""
+    ],
+    "discordUsername": "gimkit38",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 6,
+    "updateDate": "9 minutes",
+    "objectCount": 16563,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b284ea3f79efab4bdab2a47",
+    "levelID": 154308064,
+    "levelName": "Get Rich Quick",
+    "creators": [
+      "Billysteak3 ",
+      "",
+      ""
+    ],
+    "discordUsername": "Billysteak3 ",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 364,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b284fcff79efab4bdab2a4a",
+    "levelID": 154308328,
+    "levelName": "Really Fun Balance",
+    "creators": [
+      "Pwak",
+      "TNTking531",
+      "MrSqueeg"
+    ],
+    "discordUsername": "pwak1",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 1042,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28592ff79efab4bdab2a4d",
+    "levelID": 154301157,
+    "levelName": "ShadowScale",
+    "creators": [
+      "owosi",
+      "",
+      ""
+    ],
+    "discordUsername": "owosi",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 2,
+    "updateDate": "2 hours",
+    "objectCount": 22646,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b286037f79efab4bdab2a50",
+    "levelID": 154311329,
+    "levelName": "Dont get fired guys",
+    "creators": [
+      "BigMcSteve",
+      "",
+      ""
+    ],
+    "discordUsername": "mcstevemcsteverson",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 12802,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b286bf0f79efab4bdab2a54",
+    "levelID": 154311867,
+    "levelName": "The Five Box Theorem",
+    "creators": [
+      "YonabiGD",
+      "",
+      ""
+    ],
+    "discordUsername": "superhotpotato",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 6,
+    "updateDate": "20 minutes",
+    "objectCount": 1763,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b287424f79efab4bdab2a57",
+    "levelID": 154314330,
+    "levelName": "disarray",
+    "creators": [
+      "TheSilentCats",
+      "",
+      ""
+    ],
+    "discordUsername": "thesilentcats",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "12 minutes",
+    "objectCount": 1768,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28f0d783d1bac30ebffd5b",
+    "levelID": 154323755,
+    "levelName": "rune 01",
+    "creators": [
+      "Renigma ",
+      "",
+      ""
+    ],
+    "discordUsername": "sejiiii_",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 hours",
+    "objectCount": 3681,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28f0d883d1bac30ebffd5e",
+    "levelID": 154319762,
+    "levelName": "CogworkConstellation",
+    "creators": [
+      "BoTT46",
+      "",
+      ""
+    ],
+    "discordUsername": "bott46",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 hours",
+    "objectCount": 5095,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28f0da83d1bac30ebffd61",
+    "levelID": 154312940,
+    "levelName": "superdupereasyjuggle",
+    "creators": [
+      "smirkymyjens",
+      "",
+      ""
+    ],
+    "discordUsername": "smirkymyjens",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 5,
+    "updateDate": "8 hours",
+    "objectCount": 1636,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28f0db83d1bac30ebffd64",
+    "levelID": 154327715,
+    "levelName": "Island",
+    "creators": [
+      "HumanBeing99999",
+      "",
+      ""
+    ],
+    "discordUsername": "humanbeing33333",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 3,
+    "updateDate": "1 hour",
+    "objectCount": 34031,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28f0dd83d1bac30ebffd67",
+    "levelID": 154328772,
+    "levelName": "Hero Journey",
+    "creators": [
+      "leoalas2011",
+      "",
+      ""
+    ],
+    "discordUsername": "leoalas2011",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 2863,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b28f90b83d1bac30ebffd6a",
+    "levelID": 154331203,
+    "levelName": "Holiday Booze Cruise",
+    "creators": [
+      "iCyan",
+      "NotReddish",
+      ""
+    ],
+    "discordUsername": "bigb4ng3r",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 20776,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29026b83d1bac30ebffd6d",
+    "levelID": 154327728,
+    "levelName": "SomeStringsAttached",
+    "creators": [
+      "thearmyants",
+      "",
+      ""
+    ],
+    "discordUsername": "thearmyants",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 hours",
+    "objectCount": 14073,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29153483d1bac30ebffd70",
+    "levelID": 154334567,
+    "levelName": "Purple winds",
+    "creators": [
+      "Taguo",
+      "",
+      ""
+    ],
+    "discordUsername": "taguocintam",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 43356,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29234683d1bac30ebffd76",
+    "levelID": 154336472,
+    "levelName": "Watch Your Jumps",
+    "creators": [
+      "TheRealTir",
+      "",
+      ""
+    ],
+    "discordUsername": "ivan_tir",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "9 minutes",
+    "objectCount": 8510,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2927f583d1bac30ebffd79",
+    "levelID": 154337322,
+    "levelName": "Reusable Energy",
+    "creators": [
+      "Breadstomp",
+      "",
+      ""
+    ],
+    "discordUsername": "breadstomp",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 8857,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b292b7983d1bac30ebffd7c",
+    "levelID": 154337856,
+    "levelName": "Mushroom Village",
+    "creators": [
+      "Torchi20",
+      "",
+      ""
+    ],
+    "discordUsername": "torchi20",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "8 minutes",
+    "objectCount": 11755,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b292dd183d1bac30ebffd7f",
+    "levelID": 154338321,
+    "levelName": "How To Balance",
+    "creators": [
+      "GDSkele",
+      "",
+      ""
+    ],
+    "discordUsername": "gdskele",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 minutes",
+    "objectCount": 65535,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b293be283d1bac30ebffd82",
+    "levelID": 154340865,
+    "levelName": "Tracklist 000  0 341",
+    "creators": [
+      "TheSac9009",
+      "",
+      ""
+    ],
+    "discordUsername": "kazkazka",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "10 minutes",
+    "objectCount": 10422,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b293e3a83d1bac30ebffd88",
+    "levelID": 154341241,
+    "levelName": "Moral Neutralized",
+    "creators": [
+      "AnaChrony",
+      "",
+      ""
+    ],
+    "discordUsername": "timeless_a",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "12 minutes",
+    "objectCount": 6215,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b293f6e83d1bac30ebffd8b",
+    "levelID": 154341662,
+    "levelName": "Slow and Steady",
+    "creators": [
+      "Porqchop",
+      "",
+      ""
+    ],
+    "discordUsername": "porqchopgd",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "9 minutes",
+    "objectCount": 24221,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29548783d1bac30ebffd8e",
+    "levelID": 154346525,
+    "levelName": "RebalancE",
+    "creators": [
+      "GHHH",
+      "",
+      ""
+    ],
+    "discordUsername": "ghhhgd",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 36462,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2956df83d1bac30ebffd91",
+    "levelID": 154345028,
+    "levelName": "fast food roulette",
+    "creators": [
+      "LettuceIsGood",
+      "",
+      ""
+    ],
+    "discordUsername": "chainsawobake",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 3,
+    "updateDate": "20 minutes",
+    "objectCount": 3399,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29629783d1bac30ebffd94",
+    "levelID": 154347512,
+    "levelName": "Two Pilot Starskiff ",
+    "creators": [
+      "FarAwayLand",
+      "",
+      ""
+    ],
+    "discordUsername": "FarAwayLand",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "47 minutes",
+    "objectCount": 13577,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29661b83d1bac30ebffd97",
+    "levelID": 154302825,
+    "levelName": "Help Jorn",
+    "creators": [
+      "Morrisplayzz",
+      "",
+      ""
+    ],
+    "discordUsername": "bmo0m001_27849",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "21 hours",
+    "objectCount": 872,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b296acb83d1bac30ebffd9a",
+    "levelID": 154351824,
+    "levelName": "Balance Roomslop",
+    "creators": [
+      "Kalash99Kpc",
+      "",
+      ""
+    ],
+    "discordUsername": "kalash99k_yes_its_me",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 4056,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29730083d1bac30ebffd9d",
+    "levelID": 154353694,
+    "levelName": "Mr Beast Rope Event",
+    "creators": [
+      "Kalash99Kpc",
+      "",
+      ""
+    ],
+    "discordUsername": "kalash99k_yes_its_me",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 minutes",
+    "objectCount": 174,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29742b83d1bac30ebffda0",
+    "levelID": 154351023,
+    "levelName": "Iceolated",
+    "creators": [
+      "Arcadiac",
+      "",
+      ""
+    ],
+    "discordUsername": "arcadiacmaniac",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "58 minutes",
+    "objectCount": 42550,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29755783d1bac30ebffda3",
+    "levelID": 154338617,
+    "levelName": "Double Trouble",
+    "creators": [
+      "Junxa",
+      "",
+      ""
+    ],
+    "discordUsername": "junxa_gd",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 3,
+    "updateDate": "4 hours",
+    "objectCount": 6862,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297a1083d1bac30ebffda6",
+    "levelID": 154355436,
+    "levelName": "Stasis",
+    "creators": [
+      "ToastyMilkshake",
+      "",
+      ""
+    ],
+    "discordUsername": "toastymilkshakegd",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 minutes",
+    "objectCount": 4275,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297b3c83d1bac30ebffda9",
+    "levelID": 154354018,
+    "levelName": "Weight of Justice",
+    "creators": [
+      "ZhukaGD",
+      "",
+      ""
+    ],
+    "discordUsername": "zhukagd_88812",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "37 minutes",
+    "objectCount": 10363,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297b3e83d1bac30ebffdac",
+    "levelID": 154355472,
+    "levelName": "Above the Void",
+    "creators": [
+      "MemoriaChan",
+      "",
+      ""
+    ],
+    "discordUsername": "memoria__",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "12 minutes",
+    "objectCount": 5155,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297c6883d1bac30ebffdaf",
+    "levelID": 154355844,
+    "levelName": "a balance beam ",
+    "creators": [
+      "Jasg51",
+      "JoeGamingdud",
+      ""
+    ],
+    "discordUsername": "Moniker2279",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "10 minutes",
+    "objectCount": 1801,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297c6a83d1bac30ebffdb2",
+    "levelID": 154356045,
+    "levelName": "Grand Canyon",
+    "creators": [
+      "ThiKn",
+      "",
+      ""
+    ],
+    "discordUsername": "thikngd",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 8083,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297d9583d1bac30ebffdb5",
+    "levelID": 154356385,
+    "levelName": "Reality Ramp",
+    "creators": [
+      "BehIsReal",
+      "",
+      ""
+    ],
+    "discordUsername": "behisreal",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 7138,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297d9683d1bac30ebffdb8",
+    "levelID": 154356290,
+    "levelName": "corrupted balance",
+    "creators": [
+      "EgalPhoenix",
+      "",
+      ""
+    ],
+    "discordUsername": "egalphoenix",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "7 minutes",
+    "objectCount": 4236,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b297e943e2e937a6120f30e",
+    "levelID": 154356575,
+    "levelName": "flat",
+    "creators": [
+      "skyeboxuwu",
+      "",
+      ""
+    ],
+    "discordUsername": "skyebox_",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 3,
+    "updateDate": "5 minutes",
+    "objectCount": 44888,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29801f9c0976708635af96",
+    "levelID": 154357034,
+    "levelName": "Castle Crushers",
+    "creators": [
+      "kazmik",
+      "",
+      ""
+    ],
+    "discordUsername": "realkazmik",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 18756,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29812d9c0976708635af99",
+    "levelID": 154332288,
+    "levelName": "Lunar  Lab",
+    "creators": [
+      "Rhodochrosite",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 8,
+    "updateDate": "28 minutes",
+    "objectCount": 24785,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29814c9c0976708635af9c",
+    "levelID": 154357234,
+    "levelName": "seabed",
+    "creators": [
+      "MrSqueeg",
+      "",
+      ""
+    ],
+    "discordUsername": "mrsqueeg",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 29852,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29814d9c0976708635af9f",
+    "levelID": 154354901,
+    "levelName": "DENOUEMENTRAUCHKAMER",
+    "creators": [
+      "Hoxx23",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "48 minutes",
+    "objectCount": 18426,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29814f9c0976708635afa2",
+    "levelID": 154357225,
+    "levelName": "Disconsolate",
+    "creators": [
+      "KordianNaMiekko",
+      "",
+      ""
+    ],
+    "discordUsername": "itskordian",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 1373,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2981549c0976708635afa5",
+    "levelID": 154352139,
+    "levelName": "geometry dash police",
+    "creators": [
+      "shinybar",
+      "",
+      ""
+    ],
+    "discordUsername": "shinybar",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 3962,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2983ae9c0976708635afaa",
+    "levelID": 154357094,
+    "levelName": "position of power",
+    "creators": [
+      "Tiga3000",
+      "",
+      ""
+    ],
+    "discordUsername": "tiga_3000",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 2,
+    "updateDate": "14 minutes",
+    "objectCount": 3742,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2983b09c0976708635afad",
+    "levelID": 154355764,
+    "levelName": "Freezy Peasy",
+    "creators": [
+      "Ffreezy",
+      "",
+      ""
+    ],
+    "discordUsername": "penamations",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "42 minutes",
+    "objectCount": 19648,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2983b29c0976708635afb0",
+    "levelID": 154357904,
+    "levelName": "Really Fun Balancing",
+    "creators": [
+      "Stretcho",
+      "",
+      ""
+    ],
+    "discordUsername": "stretcho",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 1670,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2983b59c0976708635afb3",
+    "levelID": 154357969,
+    "levelName": "Plat builder",
+    "creators": [
+      "HarshHere",
+      "",
+      ""
+    ],
+    "discordUsername": "harshhere",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 minutes",
+    "objectCount": 15061,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2984da9c0976708635afb6",
+    "levelID": 154358047,
+    "levelName": "luanr jam layout",
+    "creators": [
+      "TNTking531",
+      "",
+      ""
+    ],
+    "discordUsername": "tntking531",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 3453,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2984dc9c0976708635afb9",
+    "levelID": 154353466,
+    "levelName": "Meritocratie",
+    "creators": [
+      "Zacbanette",
+      "ComodoQC",
+      "AstraliYT"
+    ],
+    "discordUsername": "zacban.",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 0,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2984dd9c0976708635afbc",
+    "levelID": 154358125,
+    "levelName": "lets go golfing",
+    "creators": [
+      "ALEXUNAM777",
+      "V1ewsh0t",
+      ""
+    ],
+    "discordUsername": "alexunam_777",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "3 minutes",
+    "objectCount": 5461,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2984e39c0976708635afc2",
+    "levelID": 154358095,
+    "levelName": "OVERCHARGE",
+    "creators": [
+      "Hewwo26",
+      "",
+      ""
+    ],
+    "discordUsername": "Hewwo26",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 24784,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2984e69c0976708635afc5",
+    "levelID": 154356288,
+    "levelName": "Plearing",
+    "creators": [
+      "dpoopoop",
+      "",
+      ""
+    ],
+    "discordUsername": "harperanna_",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "38 minutes",
+    "objectCount": 19664,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2985fdaf9d2c3ecb1d3e15",
+    "levelID": 154357986,
+    "levelName": "Power it Up",
+    "creators": [
+      "Filipogem",
+      "",
+      ""
+    ],
+    "discordUsername": "filipogem",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "11 minutes",
+    "objectCount": 5573,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2985feaf9d2c3ecb1d3e18",
+    "levelID": 154358226,
+    "levelName": "Layer",
+    "creators": [
+      "cheese548",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "6 minutes",
+    "objectCount": 46928,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b298600af9d2c3ecb1d3e1b",
+    "levelID": 154358322,
+    "levelName": "MAGNITUDE",
+    "creators": [
+      "dumplyn",
+      "",
+      ""
+    ],
+    "discordUsername": "dumplyn7",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "4 minutes",
+    "objectCount": 2436,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b298603af9d2c3ecb1d3e21",
+    "levelID": 154358305,
+    "levelName": "in balance",
+    "creators": [
+      "NoLifeSadly2",
+      "",
+      ""
+    ],
+    "discordUsername": "NoLifeSadly",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "5 minutes",
+    "objectCount": 0,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b298604af9d2c3ecb1d3e24",
+    "levelID": 154358454,
+    "levelName": "The scales",
+    "creators": [
+      "Lol123450r",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 minutes",
+    "objectCount": 1220,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29874b085ed07da17267bc",
+    "levelID": 154358241,
+    "levelName": "Block Bash Bros",
+    "creators": [
+      "YESEvoi",
+      "",
+      ""
+    ],
+    "discordUsername": "yesevoi",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 2,
+    "updateDate": "2 minutes",
+    "objectCount": 65431,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2989a8085ed07da17267bf",
+    "levelID": 154357844,
+    "levelName": "Amplitude",
+    "creators": [
+      "Astralgi",
+      "",
+      ""
+    ],
+    "discordUsername": "astralgi",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "30 minutes",
+    "objectCount": 3784,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b298ad5085ed07da17267c3",
+    "levelID": 154358062,
+    "levelName": "SuperSlopeStability",
+    "creators": [
+      "spycold",
+      "",
+      ""
+    ],
+    "discordUsername": "spycold",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "30 minutes",
+    "objectCount": 2607,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b298ad7085ed07da17267c6",
+    "levelID": 154358344,
+    "levelName": "Elemental Mastery",
+    "creators": [
+      "YoStarYeahya",
+      "koshkamatew",
+      "stanstanmansan"
+    ],
+    "discordUsername": ".ysy.",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "25 minutes",
+    "objectCount": 23569,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2995408b773f13d2ecb2b8",
+    "levelID": 154359323,
+    "levelName": "Scale Of The World",
+    "creators": [
+      "MythicallGd",
+      "",
+      ""
+    ],
+    "discordUsername": "edi069",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "50 minutes",
+    "objectCount": 11033,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b2995bb492eb817f19bb6f2",
+    "levelID": 154360169,
+    "levelName": "Job Simulator",
+    "creators": [
+      "FrontRacer",
+      "",
+      ""
+    ],
+    "discordUsername": "frontracer_00333",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "36 minutes",
+    "objectCount": 2016,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b299cc2492eb817f19bb6f5",
+    "levelID": 154357804,
+    "levelName": "On Thin Ice",
+    "creators": [
+      "DustyBud",
+      "",
+      ""
+    ],
+    "discordUsername": "dustybud13",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 hour",
+    "objectCount": 0,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29a173492eb817f19bb6f8",
+    "levelID": 154358442,
+    "levelName": "UNSTABLE",
+    "creators": [
+      "12345poop",
+      "",
+      ""
+    ],
+    "discordUsername": "12345poop",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "2 hours",
+    "objectCount": 1819,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29f65f8f24c8dd3114cc78",
+    "levelID": 154277051,
+    "levelName": "balance your cube",
+    "creators": [
+      "Retimka",
+      "",
+      ""
+    ],
+    "discordUsername": "",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 2,
+    "updateDate": "1 day",
+    "objectCount": 15767,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29f6698f24c8dd3114cc7b",
+    "levelID": 154303105,
+    "levelName": "TWiB demo",
+    "creators": [
+      "FF4Kthe2st",
+      "",
+      ""
+    ],
+    "discordUsername": "ff4kvi",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "1 day",
+    "objectCount": 701,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29f67e8f24c8dd3114cc7e",
+    "levelID": 154318556,
+    "levelName": "Balanced Castle",
+    "creators": [
+      "Devollion",
+      "",
+      ""
+    ],
+    "discordUsername": "devollion",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 5,
+    "updateDate": "6 hours",
+    "objectCount": 23704,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29f6a88f24c8dd3114cc81",
+    "levelID": 154358599,
+    "levelName": "Unbalance",
+    "creators": [
+      "Amongus54",
+      "ElDiablo31",
+      ""
+    ],
+    "discordUsername": "eldiablo31__98801",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 3,
+    "updateDate": "7 hours",
+    "objectCount": 3220,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29f9182367cdbf0a74190e",
+    "levelID": 154357059,
+    "levelName": "When i cant do a",
+    "creators": [
+      "Ruletoedus",
+      "",
+      ""
+    ],
+    "discordUsername": "ruletoedus",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "8 hours",
+    "objectCount": 3245,
+    "jamNumber": 5,
+    "updateRestricted": 1,
+    "showcase": ""
+  },
+  {
+    "_id": "6b29fb18c6e534387cc98f6f",
+    "levelID": 154358555,
+    "levelName": "gravity jam",
+    "creators": [
+      "ArdeOH",
+      "",
+      ""
+    ],
+    "discordUsername": "oskroh",
+    "finalScore": -1,
+    "placement": -1,
+    "judgeScores": [
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "judgeComments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "levelVersion": 1,
+    "updateDate": "8 hours",
+    "objectCount": 53605,
+    "jamNumber": 5,
     "updateRestricted": 1,
     "showcase": ""
   }
